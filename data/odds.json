@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T07:36:59.261Z",
+  "generated_at": "2026-12-05T20:23:54.154Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 383,
+    "active_sports": 376,
     "updated_this_run": [
-      "soccer_argentina_primera_division_reserves",
-      "soccer_argentina_primera_nacional"
+      "soccer_chile_primera_division",
+      "soccer_china_fa_cup"
     ],
     "region": "eu",
     "markets": [
@@ -511,11 +511,6 @@
       "group": "Cricket"
     },
     {
-      "key": "cricket_international_twenty20_matches",
-      "name": "International Twenty20 Matches",
-      "group": "Cricket"
-    },
-    {
       "key": "cricket_odi",
       "name": "ODI",
       "group": "Cricket"
@@ -581,6 +576,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_andorra_primera_division",
+      "name": "Andorra Primera Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_argentina_copa_argentina",
       "name": "Argentina Copa Argentina",
       "group": "Soccer"
@@ -593,6 +593,11 @@
     {
       "key": "soccer_argentina_primera_b_metropolitana",
       "name": "Argentina Primera B Metropolitana",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_argentina_primera_c",
+      "name": "Argentina Primera C",
       "group": "Soccer"
     },
     {
@@ -616,6 +621,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_aruba_division_di_honor",
+      "name": "Aruba Division Di Honor",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_asia_afc_champions_league_2",
       "name": "Asia AFC Champions League 2",
       "group": "Soccer"
@@ -628,16 +638,6 @@
     {
       "key": "soccer_australian_championship",
       "name": "Australian Championship",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_austria_landesliga",
-      "name": "Austria Landesliga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_azerbaijan_cup",
-      "name": "Azerbaijan Cup",
       "group": "Soccer"
     },
     {
@@ -658,6 +658,11 @@
     {
       "key": "soccer_belgium_cup",
       "name": "Belgium Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_belgium_first_amateur_division",
+      "name": "Belgium First Amateur Division",
       "group": "Soccer"
     },
     {
@@ -688,6 +693,11 @@
     {
       "key": "soccer_brazil_copa_do_brasil",
       "name": "Brazil Copa Do Brasil",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_copa_fares_lopes",
+      "name": "Brazil Copa Fares Lopes",
       "group": "Soccer"
     },
     {
@@ -761,6 +771,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_china_fa_cup",
+      "name": "China FA Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_colombia_primera_b",
       "name": "Colombia Primera B",
       "group": "Soccer"
@@ -791,11 +806,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_croatia_croatia_cup",
-      "name": "Croatia Croatia Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_croatia_druga_nl",
       "name": "Croatia Druga Nl",
       "group": "Soccer"
@@ -806,11 +816,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_croatia_league_u19",
-      "name": "Croatia League U19",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_croatia_prva_nl",
       "name": "Croatia Prva Nl",
       "group": "Soccer"
@@ -818,11 +823,6 @@
     {
       "key": "soccer_cyprus_division_1",
       "name": "Cyprus Division 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_czech_republic_cup",
-      "name": "Czech Republic Cup",
       "group": "Soccer"
     },
     {
@@ -838,16 +838,6 @@
     {
       "key": "soccer_denmark_dbu_pokalen",
       "name": "Denmark Dbu Pokalen",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_denmark_elitedivisionen",
-      "name": "Denmark Elitedivisionen",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_dfb_pokal",
-      "name": "DFB Pokal",
       "group": "Soccer"
     },
     {
@@ -881,6 +871,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_el_salvador_reserve_league",
+      "name": "El Salvador Reserve League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_el_salvador_segunda_division",
       "name": "El Salvador Segunda Division",
       "group": "Soccer"
@@ -891,18 +886,13 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_efl_trophy",
+      "name": "England EFL Trophy",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_fa_cup",
       "name": "England FA Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_league",
-      "name": "England Isthmian League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_league_division_one_south_central",
-      "name": "England Isthmian League Division One South Central",
       "group": "Soccer"
     },
     {
@@ -996,13 +986,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_greece_cup",
-      "name": "Greece Cup",
+      "key": "soccer_greece_gamma_ethniki",
+      "name": "Greece Gamma Ethniki",
       "group": "Soccer"
     },
     {
-      "key": "soccer_greece_gamma_ethniki",
-      "name": "Greece Gamma Ethniki",
+      "key": "soccer_greece_league_u19",
+      "name": "Greece League U19",
       "group": "Soccer"
     },
     {
@@ -1011,13 +1001,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_guatemala_primera_division",
+      "name": "Guatemala Primera Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_honduras_liga_nacional",
       "name": "Honduras Liga Nacional",
       "group": "Soccer"
     },
     {
-      "key": "soccer_hong_kong_premier_league_u22",
-      "name": "Hong Kong Premier League U22",
+      "key": "soccer_hong_kong_1st_division",
+      "name": "Hong Kong 1st Division",
       "group": "Soccer"
     },
     {
@@ -1286,11 +1281,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_north_macedonia_second_league",
-      "name": "North Macedonia Second League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_northern_ireland_championship",
       "name": "Northern Ireland Championship",
       "group": "Soccer"
@@ -1306,6 +1296,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_paraguay_copa_paraguay",
+      "name": "Paraguay Copa Paraguay",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_paraguay_primera_division_reserves",
       "name": "Paraguay Primera Division Reserves",
       "group": "Soccer"
@@ -1313,6 +1308,11 @@
     {
       "key": "soccer_peru_primera_division",
       "name": "Peru Primera Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_peru_segunda_division",
+      "name": "Peru Segunda Division",
       "group": "Soccer"
     },
     {
@@ -1328,11 +1328,6 @@
     {
       "key": "soccer_poland_ii_liga",
       "name": "Poland Ii Liga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_portugal_championship_u19",
-      "name": "Portugal Championship U19",
       "group": "Soccer"
     },
     {
@@ -1361,18 +1356,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_primavera_cup",
-      "name": "Primavera Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_primera_division_rfef",
       "name": "Primera Division RFEF",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_qatar_league_2",
-      "name": "Qatar League 2",
       "group": "Soccer"
     },
     {
@@ -1396,11 +1381,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_romania_liga_1_women",
-      "name": "Romania Liga 1 Women",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_romania_liga_2",
       "name": "Romania Liga 2",
       "group": "Soccer"
@@ -1413,6 +1393,11 @@
     {
       "key": "soccer_rwanda_national_league",
       "name": "Rwanda National League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_saudi_arabia_division_1",
+      "name": "Saudi Arabia Division 1",
       "group": "Soccer"
     },
     {
@@ -1456,11 +1441,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_serbia_serbia_cup",
-      "name": "Serbia Serbia Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_serie_b",
       "name": "Serie B",
       "group": "Soccer"
@@ -1476,11 +1456,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_serie_d_cup",
-      "name": "Serie D Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_seychelles_premier_league",
       "name": "Seychelles Premier League",
       "group": "Soccer"
@@ -1491,23 +1466,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_slovenia_division_2",
-      "name": "Slovenia Division 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_slovenia_mladinska_liga",
-      "name": "Slovenia Mladinska Liga",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_slovenia_prva_liga",
       "name": "Slovenia Prva Liga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_south_africa_fa_cup",
-      "name": "South Africa FA Cup",
       "group": "Soccer"
     },
     {
@@ -1558,6 +1518,11 @@
     {
       "key": "soccer_taiwan_football_league_two",
       "name": "Taiwan Football League Two",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_taiwan_football_premier_league",
+      "name": "Taiwan Football Premier League",
       "group": "Soccer"
     },
     {
@@ -56199,293 +56164,6 @@
       "canonical_event_id": "38cb97871b379060",
       "commence_time_reported": true,
       "sport_name": "Chile Primera B",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "ab227a826e626a25f1481f13b0a29b41",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-20T21:00:00Z",
-      "home_team": "Cobresal",
-      "away_team": "Audax Italiano",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Cobresal",
-                  "price": 2.25
-                },
-                {
-                  "name": "Audax Italiano",
-                  "price": 2.72
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.3
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "86e5ffa3cb1683d4",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "30679fe20afe074b4190c5bdc7e9b37f",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-20T23:30:00Z",
-      "home_team": "Palestino",
-      "away_team": "Union La Calera",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Palestino",
-                  "price": 1.752
-                },
-                {
-                  "name": "Union La Calera",
-                  "price": 3.9
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "4856cb5ad6854659",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "d01a2cf2a82fde3f2701cebb83a11b52",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-21T15:00:00Z",
-      "home_team": "Coquimbo Unido",
-      "away_team": "Everton de Vina del Mar",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Coquimbo Unido",
-                  "price": 1.971
-                },
-                {
-                  "name": "Everton de Vina del Mar",
-                  "price": 3.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.3
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "0ab427fdfc4dd4a7",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "4919a575571c4ae83c925e4ea07406f6",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-21T21:00:00Z",
-      "home_team": "O'Higgins",
-      "away_team": "Universidad de Chile",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "O'Higgins",
-                  "price": 3.5
-                },
-                {
-                  "name": "Universidad de Chile",
-                  "price": 1.847
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "b07b213e2fd11889",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "8216ecbf6d00606cdf8e9f2bf40a2c9e",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-21T23:30:00Z",
-      "home_team": "Universidad de Concepcion",
-      "away_team": "Nublense",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Universidad de Concepcion",
-                  "price": 2.45
-                },
-                {
-                  "name": "Nublense",
-                  "price": 2.57
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.15
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "ff330aff9418578f",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "0db26c7218d7e8f98b081bec2d3bfced",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-22T23:30:00Z",
-      "home_team": "Deportes Limache",
-      "away_team": "Deportes La Serena",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Deportes Limache",
-                  "price": 2.07
-                },
-                {
-                  "name": "Deportes La Serena",
-                  "price": 2.95
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "b59fda6ba2abc125",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "8634c3f5bc9630e2a4dbc18621e1f4dd",
-      "sport_key": "soccer_chile_primera_division",
-      "sport_title": "soccer_chile_primera_division",
-      "commence_time": "2026-11-22T15:00:00Z",
-      "home_team": "Huachipato",
-      "away_team": "Deportes Concepcion",
-      "bookmakers": [
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-14T06:12:20Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-14T06:12:20Z",
-              "outcomes": [
-                {
-                  "name": "Huachipato",
-                  "price": 2.42
-                },
-                {
-                  "name": "Deportes Concepcion",
-                  "price": 2.57
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.15
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794636740905,
-          "stale_seconds": 20.28
-        }
-      ],
-      "canonical_event_id": "9b0f951743da1739",
-      "commence_time_reported": true,
-      "sport_name": "Chile Primera Division",
       "sport_group": "Soccer"
     },
     {
