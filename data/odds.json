@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T20:44:02.994Z",
+  "generated_at": "2026-12-05T07:36:59.261Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 359,
+    "active_sports": 383,
     "updated_this_run": [
-      "soccer_argentina_primera_nacional",
-      "soccer_argentina_u20"
+      "soccer_argentina_primera_division_reserves",
+      "soccer_argentina_primera_nacional"
     ],
     "region": "eu",
     "markets": [
@@ -736,6 +736,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_cambodia_premier_league",
+      "name": "Cambodia Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_cameroon_elite_one",
       "name": "Cameroon Elite One",
       "group": "Soccer"
@@ -846,6 +851,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_division_de_honor_juvenil",
+      "name": "Division de Honor Juvenil",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_ecuador_serie_a",
       "name": "Ecuador Serie A",
       "group": "Soccer"
@@ -896,6 +906,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_isthmian_premier_division",
+      "name": "England Isthmian Premier Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_league_one",
       "name": "England League One",
       "group": "Soccer"
@@ -921,8 +936,23 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_northern_premier_league",
+      "name": "England Northern Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_premier_league_cup_u21",
       "name": "England Premier League Cup U21",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_southern_central_league",
+      "name": "England Southern Central League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_southern_south_league",
+      "name": "England Southern South League",
       "group": "Soccer"
     },
     {
@@ -1061,6 +1091,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_jamaica_premier_league",
+      "name": "Jamaica Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_japan_football_league",
       "name": "Japan Football League",
       "group": "Soccer"
@@ -1101,6 +1136,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_kosovo_superliga",
+      "name": "Kosovo Superliga",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_kuwait_1st_division",
       "name": "Kuwait 1st Division",
       "group": "Soccer"
@@ -1136,8 +1176,23 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_luxembourg_national_division",
+      "name": "Luxembourg National Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_malawi_super_league",
+      "name": "Malawi Super League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_malaysia_super_league",
       "name": "Malaysia Super League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_malta_challenge_league",
+      "name": "Malta Challenge League",
       "group": "Soccer"
     },
     {
@@ -1156,6 +1211,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_moldova_super_liga",
+      "name": "Moldova Super Liga",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_montenegro_druga_liga",
       "name": "Montenegro Druga Liga",
       "group": "Soccer"
@@ -1163,6 +1223,16 @@
     {
       "key": "soccer_montenegro_prva_liga",
       "name": "Montenegro Prva Liga",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_morocco_botola_2",
+      "name": "Morocco Botola 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_morocco_botola_pro",
+      "name": "Morocco Botola Pro",
       "group": "Soccer"
     },
     {
@@ -1183,6 +1253,16 @@
     {
       "key": "soccer_netherlands_knvb_cup",
       "name": "Netherlands Knvb Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_netherlands_tweede_divisie",
+      "name": "Netherlands Tweede Divisie",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_new_zealand_premiership",
+      "name": "New Zealand Premiership",
       "group": "Soccer"
     },
     {
@@ -1276,6 +1356,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_primavera_championship",
+      "name": "Primavera Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_primavera_cup",
       "name": "Primavera Cup",
       "group": "Soccer"
@@ -1358,6 +1443,16 @@
     {
       "key": "soccer_segunda",
       "name": "Segunda",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_segunda_division_rfef",
+      "name": "Segunda Division RFEF",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_serbia_prva_liga",
+      "name": "Serbia Prva Liga",
       "group": "Soccer"
     },
     {
@@ -1461,6 +1556,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_taiwan_football_league_two",
+      "name": "Taiwan Football League Two",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_tanzania_premier_league",
       "name": "Tanzania Premier League",
       "group": "Soccer"
@@ -1491,6 +1591,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_tunisia_ligue_1",
+      "name": "Tunisia Ligue 1",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_turkey_cup",
       "name": "Turkey Cup",
       "group": "Soccer"
@@ -1498,6 +1603,16 @@
     {
       "key": "soccer_turkey_tff_first_league",
       "name": "Turkey Tff First League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_turkey_tff_second_league",
+      "name": "Turkey Tff Second League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_turkey_tff_third_league",
+      "name": "Turkey Tff Third League",
       "group": "Soccer"
     },
     {
@@ -1556,6 +1671,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uruguay_cup",
+      "name": "Uruguay Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uruguay_primera_division",
       "name": "Uruguay Primera Division",
       "group": "Soccer"
@@ -1571,8 +1691,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_venezuela_copa_venezuela",
-      "name": "Venezuela Copa Venezuela",
+      "key": "soccer_venezuela_primera_division",
+      "name": "Venezuela Primera Division",
       "group": "Soccer"
     },
     {
