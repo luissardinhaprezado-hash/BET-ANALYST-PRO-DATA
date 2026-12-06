@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T07:24:03.255Z",
+  "generated_at": "2026-12-06T20:24:44.240Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 389,
+    "active_sports": 384,
     "updated_this_run": [
-      "soccer_malta_premier_league",
-      "soccer_mauritania_premier_league"
+      "soccer_spain_segunda_division",
+      "soccer_sweden_allsvenskan"
     ],
     "region": "eu",
     "markets": [
@@ -606,8 +606,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_argentina_u20",
-      "name": "Argentina U20",
+      "key": "soccer_argentina_torneo_federal",
+      "name": "Argentina Torneo Federal",
       "group": "Soccer"
     },
     {
@@ -618,11 +618,6 @@
     {
       "key": "soccer_aruba_division_di_honor",
       "name": "Aruba Division Di Honor",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_asia_afc_champions_league_2",
-      "name": "Asia AFC Champions League 2",
       "group": "Soccer"
     },
     {
@@ -698,6 +693,11 @@
     {
       "key": "soccer_brazil_copa_fares_lopes",
       "name": "Brazil Copa Fares Lopes",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_sergipano_serie_a3",
+      "name": "Brazil Sergipano Serie A3",
       "group": "Soccer"
     },
     {
@@ -801,8 +801,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_copa_del_rey",
-      "name": "Copa Del Rey",
+      "key": "soccer_copa_paraiba",
+      "name": "Copa Paraiba",
       "group": "Soccer"
     },
     {
@@ -851,13 +851,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_denmark_dbu_pokalen",
-      "name": "Denmark Dbu Pokalen",
+      "key": "soccer_division_de_honor_juvenil",
+      "name": "Division de Honor Juvenil",
       "group": "Soccer"
     },
     {
-      "key": "soccer_division_de_honor_juvenil",
-      "name": "Division de Honor Juvenil",
+      "key": "soccer_dominican_republic_liga_dominicana_de_futbol",
+      "name": "Dominican Republic Liga Dominicana de Futbol",
       "group": "Soccer"
     },
     {
@@ -868,11 +868,6 @@
     {
       "key": "soccer_egypt_2nd_division",
       "name": "Egypt 2nd Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_egypt_league_cup",
-      "name": "Egypt League Cup",
       "group": "Soccer"
     },
     {
@@ -1026,6 +1021,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_guatemala_segunda_division",
+      "name": "Guatemala Segunda Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_honduras_liga_nacional",
       "name": "Honduras Liga Nacional",
       "group": "Soccer"
@@ -1041,11 +1041,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_india_bangalore_super_division",
-      "name": "India Bangalore Super Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_india_delhi_senior_division",
       "name": "India Delhi Senior Division",
       "group": "Soccer"
@@ -1058,11 +1053,6 @@
     {
       "key": "soccer_india_womens_league",
       "name": "India Womens League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_indonesia_cup",
-      "name": "Indonesia Cup",
       "group": "Soccer"
     },
     {
@@ -1111,6 +1101,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ivory_coast_ligue_2",
+      "name": "Ivory Coast Ligue 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_jamaica_premier_league",
       "name": "Jamaica Premier League",
       "group": "Soccer"
@@ -1141,11 +1136,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_jordan_1st_division",
-      "name": "Jordan 1st Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_jordan_premier_league",
       "name": "Jordan Premier League",
       "group": "Soccer"
@@ -1171,11 +1161,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kuwait_1st_division",
-      "name": "Kuwait 1st Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_kuwait_premier_league",
       "name": "Kuwait Premier League",
       "group": "Soccer"
@@ -1188,11 +1173,6 @@
     {
       "key": "soccer_leinster_senior_league",
       "name": "Leinster Senior League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_liberia_premier_league",
-      "name": "Liberia Premier League",
       "group": "Soccer"
     },
     {
@@ -1233,11 +1213,6 @@
     {
       "key": "soccer_malta_premier_league",
       "name": "Malta Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_mauritania_premier_league",
-      "name": "Mauritania Premier League",
       "group": "Soccer"
     },
     {
@@ -1283,11 +1258,6 @@
     {
       "key": "soccer_national",
       "name": "National",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_netherlands_knvb_cup",
-      "name": "Netherlands Knvb Cup",
       "group": "Soccer"
     },
     {
@@ -1346,6 +1316,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_peru_liga_3",
+      "name": "Peru Liga 3",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_peru_primera_division",
       "name": "Peru Primera Division",
       "group": "Soccer"
@@ -1353,11 +1328,6 @@
     {
       "key": "soccer_peru_segunda_division",
       "name": "Peru Segunda Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_poland_cup",
-      "name": "Poland Cup",
       "group": "Soccer"
     },
     {
@@ -1391,11 +1361,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_premier_league_international_cup",
-      "name": "Premier League International Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_primavera_championship",
       "name": "Primavera Championship",
       "group": "Soccer"
@@ -1413,11 +1378,6 @@
     {
       "key": "soccer_regionalliga",
       "name": "Regionalliga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_romania_cupa_romaniei",
-      "name": "Romania Cupa Romaniei",
       "group": "Soccer"
     },
     {
@@ -1481,6 +1441,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_senegal_ligue_2",
+      "name": "Senegal Ligue 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_serbia_prva_liga",
       "name": "Serbia Prva Liga",
       "group": "Soccer"
@@ -1503,6 +1468,11 @@
     {
       "key": "soccer_seychelles_premier_league",
       "name": "Seychelles Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_sierra_leone_premier_league",
+      "name": "Sierra Leone Premier League",
       "group": "Soccer"
     },
     {
@@ -1556,11 +1526,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_switzerland_cup",
-      "name": "Switzerland Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_switzerland_super_league",
       "name": "Switzerland Super League",
       "group": "Soccer"
@@ -1611,11 +1576,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_turkey_cup",
-      "name": "Turkey Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_turkey_tff_first_league",
       "name": "Turkey Tff First League",
       "group": "Soccer"
@@ -1636,11 +1596,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_u20_leagues",
-      "name": "U20 Leagues",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_uae_arabian_gulf_league",
       "name": "UAE Arabian Gulf League",
       "group": "Soccer"
@@ -1653,11 +1608,6 @@
     {
       "key": "soccer_uae_reserve_league",
       "name": "UAE Reserve League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uae_u21_league",
-      "name": "UAE U21 League",
       "group": "Soccer"
     },
     {
@@ -1696,6 +1646,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uruguay_primera_division_amateur",
+      "name": "Uruguay Primera Division Amateur",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uruguay_segunda_division",
       "name": "Uruguay Segunda Division",
       "group": "Soccer"
@@ -1708,6 +1663,11 @@
     {
       "key": "soccer_venezuela_primera_division",
       "name": "Venezuela Primera Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_venezuela_segunda_division",
+      "name": "Venezuela Segunda Division",
       "group": "Soccer"
     },
     {
@@ -1776,8 +1736,18 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_atp_challenger_monastir_2026",
+      "name": "ATP Challenger Monastir 2026",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_atp_challenger_nonthaburi_2026",
       "name": "ATP Challenger Nonthaburi 2026",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_atp_challenger_rio_de_janeiro_2026",
+      "name": "ATP Challenger Rio de Janeiro 2026",
       "group": "Tennis"
     },
     {
@@ -1943,6 +1913,11 @@
     {
       "key": "tennis_itf_w50_punta_cana_dom",
       "name": "ITF W50 Punta Cana Dom",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w50_punta_cana_dom_q",
+      "name": "ITF W50 Punta Cana Dom Q",
       "group": "Tennis"
     },
     {
@@ -11398,550 +11373,6 @@
       "canonical_event_id": "f22e0d6ea16e23ce",
       "commence_time_reported": true,
       "sport_name": "Switzerland Super League Women",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "6828465b0e10e185a4a1e5f667349291",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-21T14:00:00Z",
-      "home_team": "AIK",
-      "away_team": "Degerfors IF",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "AIK",
-                  "price": 1.971
-                },
-                {
-                  "name": "Degerfors IF",
-                  "price": 3
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "AIK",
-                  "price": 2.07
-                },
-                {
-                  "name": "Degerfors IF",
-                  "price": 3.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "72f5a7f5e8a95ec9",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "2c139e4fa59e0a05fc7ac3e7994b1693",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-21T16:30:00Z",
-      "home_team": "GAIS",
-      "away_team": "Västerås SK FK",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "GAIS",
-                  "price": 1.806
-                },
-                {
-                  "name": "Västerås SK FK",
-                  "price": 3.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "GAIS",
-                  "price": 1.885
-                },
-                {
-                  "name": "Västerås SK FK",
-                  "price": 3.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.65
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "1bd2ce9a8602d101",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "7ddb49483a1c43f0c908b229ef9dfc04",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-21T14:00:00Z",
-      "home_team": "Mjällby AIF",
-      "away_team": "Malmö FF",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "Mjällby AIF",
-                  "price": 3
-                },
-                {
-                  "name": "Malmö FF",
-                  "price": 2.06
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.2
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "Mjällby AIF",
-                  "price": 3.15
-                },
-                {
-                  "name": "Malmö FF",
-                  "price": 2.15
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.35
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "0451b3741ad1f037",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "528b9b031360afe1c3822580a6cd8a5a",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-22T13:00:00Z",
-      "home_team": "BK Häcken",
-      "away_team": "IF Elfsborg",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "BK Häcken",
-                  "price": 1.758
-                },
-                {
-                  "name": "IF Elfsborg",
-                  "price": 3.65
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "BK Häcken",
-                  "price": 1.826
-                },
-                {
-                  "name": "IF Elfsborg",
-                  "price": 3.9
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.7
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "3a00ef4e93c3bbd8",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "9ea616d417a216c6bd9a2df44982b742",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-22T15:30:00Z",
-      "home_team": "IF Brommapojkarna",
-      "away_team": "Halmstads BK",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "IF Brommapojkarna",
-                  "price": 2
-                },
-                {
-                  "name": "Halmstads BK",
-                  "price": 3.05
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "IF Brommapojkarna",
-                  "price": 2.08
-                },
-                {
-                  "name": "Halmstads BK",
-                  "price": 3.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "525856d74174dd2a",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "74950373caeda636fb8d4b58494b6a1a",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-22T13:00:00Z",
-      "home_team": "IK Sirius FK",
-      "away_team": "Djurgårdens IF",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "IK Sirius FK",
-                  "price": 2.2
-                },
-                {
-                  "name": "Djurgårdens IF",
-                  "price": 2.63
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:43Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:43Z",
-              "outcomes": [
-                {
-                  "name": "IK Sirius FK",
-                  "price": 2.32
-                },
-                {
-                  "name": "Djurgårdens IF",
-                  "price": 2.75
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294643085,
-          "stale_seconds": 12.36
-        }
-      ],
-      "canonical_event_id": "5ff7555372fc2b17",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "559f84014ba1a2ca43090e90ebcd774b",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-23T18:00:00Z",
-      "home_team": "Hammarby IF",
-      "away_team": "IFK Göteborg",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "Hammarby IF",
-                  "price": 1.2
-                },
-                {
-                  "name": "IFK Göteborg",
-                  "price": 9.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "Hammarby IF",
-                  "price": 1.25
-                },
-                {
-                  "name": "IFK Göteborg",
-                  "price": 10.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 6
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        }
-      ],
-      "canonical_event_id": "85b893470d9647d1",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "075507ea0775b5da27107fdfb05985ae",
-      "sport_key": "soccer_sweden_allsvenskan",
-      "sport_title": "Allsvenskan",
-      "commence_time": "2026-11-23T18:00:00Z",
-      "home_team": "Örgryte IS",
-      "away_team": "Kalmar FF",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "Örgryte IS",
-                  "price": 3.05
-                },
-                {
-                  "name": "Kalmar FF",
-                  "price": 2.02
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-10T07:10:42Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-10T07:10:42Z",
-              "outcomes": [
-                {
-                  "name": "Örgryte IS",
-                  "price": 3.25
-                },
-                {
-                  "name": "Kalmar FF",
-                  "price": 2.12
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1794294642235,
-          "stale_seconds": 13.21
-        }
-      ],
-      "canonical_event_id": "2f28c0ea2a9d8a89",
-      "commence_time_reported": true,
-      "sport_name": "Allsvenskan",
       "sport_group": "Soccer"
     },
     {
@@ -75148,6 +74579,1067 @@
       "commence_time_reported": true,
       "sport_name": "NBA",
       "sport_group": "Basketball"
+    },
+    {
+      "id": "aa75d6605554badbf5e92327ae53ca7a",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-07T15:15:00Z",
+      "home_team": "Burgos",
+      "away_team": "Cadiz",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-06T20:23:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:56Z",
+              "outcomes": [
+                {
+                  "name": "Burgos",
+                  "price": 1.926
+                },
+                {
+                  "name": "Cadiz",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796588639495,
+          "stale_seconds": 44.25
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Burgos",
+                  "price": 1.699
+                },
+                {
+                  "name": "Cadiz",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Burgos",
+                  "price": 2
+                },
+                {
+                  "name": "Cadiz",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Burgos",
+                  "price": 1.787
+                },
+                {
+                  "name": "Cadiz",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "b8c590d76762a42d",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1a9decb00b097d57371566124f227d09",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-07T17:30:00Z",
+      "home_team": "Córdoba CF",
+      "away_team": "UD Las Palmas",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-06T20:23:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:56Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 1.73
+                },
+                {
+                  "name": "UD Las Palmas",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796588639495,
+          "stale_seconds": 44.25
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 1.565
+                },
+                {
+                  "name": "UD Las Palmas",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 1.8
+                },
+                {
+                  "name": "UD Las Palmas",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 1.658
+                },
+                {
+                  "name": "UD Las Palmas",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "72ea87b06bbb24f7",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1872fbc3d578cc53431820d398301924",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-11T19:30:00Z",
+      "home_team": "Almeria",
+      "away_team": "Albacete Balompié",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-06T20:23:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:56Z",
+              "outcomes": [
+                {
+                  "name": "Almeria",
+                  "price": 1.699
+                },
+                {
+                  "name": "Albacete Balompié",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588639495,
+          "stale_seconds": 44.25
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Almeria",
+                  "price": 1.476
+                },
+                {
+                  "name": "Albacete Balompié",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Almeria",
+                  "price": 1.719
+                },
+                {
+                  "name": "Albacete Balompié",
+                  "price": 4.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Almeria",
+                  "price": 1.556
+                },
+                {
+                  "name": "Albacete Balompié",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "20442db9681cf078",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "794a39787c84cd8b7d810b580babaa1c",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-12T15:15:00Z",
+      "home_team": "Cadiz",
+      "away_team": "Sabadell FC",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Cadiz",
+                  "price": 2.6
+                },
+                {
+                  "name": "Sabadell FC",
+                  "price": 2.33
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.8
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Cadiz",
+                  "price": 2.77
+                },
+                {
+                  "name": "Sabadell FC",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Cadiz",
+                  "price": 2.75
+                },
+                {
+                  "name": "Sabadell FC",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 2.95
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "5a8a959a7f0874d6",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "eb131d7a1c614855c50c42410a26da80",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-12T13:00:00Z",
+      "home_team": "Leganés",
+      "away_team": "AD Ceuta FC",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-06T20:23:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:56Z",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 1.8
+                },
+                {
+                  "name": "AD Ceuta FC",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796588639495,
+          "stale_seconds": 44.25
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 1.599
+                },
+                {
+                  "name": "AD Ceuta FC",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 1.82
+                },
+                {
+                  "name": "AD Ceuta FC",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Leganés",
+                  "price": 1.699
+                },
+                {
+                  "name": "AD Ceuta FC",
+                  "price": 4.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "967cdb715d9053dd",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "49ceb54f36ca2b4a0f965b023f7425e1",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-13T17:30:00Z",
+      "home_team": "Córdoba CF",
+      "away_team": "CD Castellon",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 2.55
+                },
+                {
+                  "name": "CD Castellon",
+                  "price": 2.07
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 2.7
+                },
+                {
+                  "name": "CD Castellon",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Córdoba CF",
+                  "price": 2.7
+                },
+                {
+                  "name": "CD Castellon",
+                  "price": 2.18
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "296ea9d92c6e8ca6",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "4a7e98c4a77c5652af8a1475226da63a",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-13T13:00:00Z",
+      "home_team": "Eibar",
+      "away_team": "Sporting de Gijón",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Eibar",
+                  "price": 1.637
+                },
+                {
+                  "name": "Sporting de Gijón",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Eibar",
+                  "price": 1.8
+                },
+                {
+                  "name": "Sporting de Gijón",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Eibar",
+                  "price": 1.73
+                },
+                {
+                  "name": "Sporting de Gijón",
+                  "price": 4.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "05f46a0001cfefea",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "d9158efc6af8808aef78088869d4e52b",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-13T15:15:00Z",
+      "home_team": "Granada",
+      "away_team": "Girona",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Granada",
+                  "price": 2.4
+                },
+                {
+                  "name": "Girona",
+                  "price": 2.38
+                },
+                {
+                  "name": "Draw",
+                  "price": 3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Granada",
+                  "price": 2.55
+                },
+                {
+                  "name": "Girona",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Granada",
+                  "price": 2.55
+                },
+                {
+                  "name": "Girona",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "882824e5cf8d2b8e",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "6815607202f16652ad39b8cb9f8ba05c",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-13T17:30:00Z",
+      "home_team": "Mallorca",
+      "away_team": "Burgos",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Mallorca",
+                  "price": 1.513
+                },
+                {
+                  "name": "Burgos",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Mallorca",
+                  "price": 1.621
+                },
+                {
+                  "name": "Burgos",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Mallorca",
+                  "price": 1.599
+                },
+                {
+                  "name": "Burgos",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "3cc22db3861e2612",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "94cdad1d9940bca57b7e2c3d180654c9",
+      "sport_key": "soccer_spain_segunda_division",
+      "sport_title": "La Liga 2",
+      "commence_time": "2026-12-13T20:00:00Z",
+      "home_team": "Valladolid",
+      "away_team": "CD Tenerife",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-06T20:24:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:24:07Z",
+              "outcomes": [
+                {
+                  "name": "Valladolid",
+                  "price": 1.775
+                },
+                {
+                  "name": "CD Tenerife",
+                  "price": 3.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588648257,
+          "stale_seconds": 35.49
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-06T20:23:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:23:48Z",
+              "outcomes": [
+                {
+                  "name": "Valladolid",
+                  "price": 1.917
+                },
+                {
+                  "name": "CD Tenerife",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588629009,
+          "stale_seconds": 54.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-06T20:22:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-06T20:22:45Z",
+              "outcomes": [
+                {
+                  "name": "Valladolid",
+                  "price": 1.877
+                },
+                {
+                  "name": "CD Tenerife",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796588565984,
+          "stale_seconds": 117.76
+        }
+      ],
+      "canonical_event_id": "f545c5aa4b6de71d",
+      "commence_time_reported": true,
+      "sport_name": "La Liga 2",
+      "sport_group": "Soccer"
     }
   ],
   "errors": []
