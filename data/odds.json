@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T07:57:59.686Z",
+  "generated_at": "2026-12-08T01:55:12.406Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 384,
+    "active_sports": 404,
     "updated_this_run": [
-      "soccer_ukraine_premier_league",
-      "soccer_other"
+      "soccer_tercera_division_rfef",
+      "soccer_thailand_division_2"
     ],
     "region": "eu",
     "markets": [
@@ -526,11 +526,6 @@
       "group": "Cricket"
     },
     {
-      "key": "darts_modus",
-      "name": "Modus",
-      "group": "Darts"
-    },
-    {
       "key": "golf_other",
       "name": "Golf (other competitions)",
       "group": "Golf"
@@ -576,6 +571,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_algeria_championnat_national_feminin",
+      "name": "Algeria Championnat National Feminin",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_andorra_primera_division",
       "name": "Andorra Primera Division",
       "group": "Soccer"
@@ -606,6 +606,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_argentina_u20",
+      "name": "Argentina U20",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_armenia_premier_league",
       "name": "Armenia Premier League",
       "group": "Soccer"
@@ -613,6 +618,11 @@
     {
       "key": "soccer_aruba_division_di_honor",
       "name": "Aruba Division Di Honor",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_asia_afc_champions_league_2",
+      "name": "Asia AFC Champions League 2",
       "group": "Soccer"
     },
     {
@@ -631,6 +641,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_azerbaijan_first_division",
+      "name": "Azerbaijan First Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_azerbaijan_premier_league",
       "name": "Azerbaijan Premier League",
       "group": "Soccer"
@@ -638,6 +653,11 @@
     {
       "key": "soccer_bahrain_premier_league",
       "name": "Bahrain Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_bangladesh_federation_cup",
+      "name": "Bangladesh Federation Cup",
       "group": "Soccer"
     },
     {
@@ -658,11 +678,6 @@
     {
       "key": "soccer_belgium_first_division_b",
       "name": "Belgium First Division B",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_belgium_reserves_league",
-      "name": "Belgium Reserves League",
       "group": "Soccer"
     },
     {
@@ -841,6 +856,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_denmark_dbu_pokalen",
+      "name": "Denmark Dbu Pokalen",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_division_de_honor_juvenil",
       "name": "Division de Honor Juvenil",
       "group": "Soccer"
@@ -856,11 +876,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_egypt_2nd_division",
-      "name": "Egypt 2nd Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_egypt_premier_league",
       "name": "Egypt Premier League",
       "group": "Soccer"
@@ -873,6 +888,16 @@
     {
       "key": "soccer_el_salvador_reserve_league",
       "name": "El Salvador Reserve League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_elite_international_friendlies",
+      "name": "Elite International Friendlies",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_development_league",
+      "name": "England Development League",
       "group": "Soccer"
     },
     {
@@ -976,8 +1001,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_georgia_erovnuli_liga_2",
-      "name": "Georgia Erovnuli Liga 2",
+      "key": "soccer_ghana_division_one",
+      "name": "Ghana Division One",
       "group": "Soccer"
     },
     {
@@ -1016,8 +1041,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_gulf_club_championship",
+      "name": "Gulf Club Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_honduras_liga_nacional",
       "name": "Honduras Liga Nacional",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_honduras_reserve_league",
+      "name": "Honduras Reserve League",
       "group": "Soccer"
     },
     {
@@ -1038,6 +1073,11 @@
     {
       "key": "soccer_india_i_league",
       "name": "India I League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_india_mumbai_elite_division",
+      "name": "India Mumbai Elite Division",
       "group": "Soccer"
     },
     {
@@ -1063,6 +1103,11 @@
     {
       "key": "soccer_indonesia_liga_3",
       "name": "Indonesia Liga 3",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_iran_azadegan_league",
+      "name": "Iran Azadegan League",
       "group": "Soccer"
     },
     {
@@ -1106,6 +1151,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_japan_emperors_cup",
+      "name": "Japan Emperors Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_japan_football_league",
       "name": "Japan Football League",
       "group": "Soccer"
@@ -1126,8 +1176,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_jordan_premier_league",
-      "name": "Jordan Premier League",
+      "key": "soccer_jordan_league_u20",
+      "name": "Jordan League U20",
       "group": "Soccer"
     },
     {
@@ -1163,6 +1213,11 @@
     {
       "key": "soccer_leinster_senior_league",
       "name": "Leinster Senior League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_liberia_premier_league",
+      "name": "Liberia Premier League",
       "group": "Soccer"
     },
     {
@@ -1238,11 +1293,6 @@
     {
       "key": "soccer_munster_senior_league",
       "name": "Munster Senior League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_league_2",
-      "name": "Myanmar League 2",
       "group": "Soccer"
     },
     {
@@ -1326,6 +1376,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_poland_cup",
+      "name": "Poland Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_poland_i_liga",
       "name": "Poland I Liga",
       "group": "Soccer"
@@ -1383,11 +1438,6 @@
     {
       "key": "soccer_romania_liga_2",
       "name": "Romania Liga 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_romania_liga_3",
-      "name": "Romania Liga 3",
       "group": "Soccer"
     },
     {
@@ -1476,6 +1526,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_slovenia_mladinska_liga",
+      "name": "Slovenia Mladinska Liga",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_slovenia_prva_liga",
       "name": "Slovenia Prva Liga",
       "group": "Soccer"
@@ -1498,6 +1553,11 @@
     {
       "key": "soccer_south_korea_k_league_2",
       "name": "South Korea K League 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_spain_primera_division",
+      "name": "Spain Primera Division",
       "group": "Soccer"
     },
     {
@@ -1551,13 +1611,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_premier_league",
-      "name": "Thailand Premier League",
+      "key": "soccer_thailand_league_cup",
+      "name": "Thailand League Cup",
       "group": "Soccer"
     },
     {
-      "key": "soccer_trinidad_tobago_pro_league",
-      "name": "Trinidad Tobago Pro League",
+      "key": "soccer_thailand_premier_league",
+      "name": "Thailand Premier League",
       "group": "Soccer"
     },
     {
@@ -1626,6 +1686,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uefa_youth_league",
+      "name": "UEFA Youth League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uganda_premier_league",
       "name": "Uganda Premier League",
       "group": "Soccer"
@@ -1691,18 +1756,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_women_international_euro_championship_u19_qualifiers",
-      "name": "Women International Euro Championship U19 Qualifiers",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_women_international_friendlies",
       "name": "Women International Friendlies",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_women_international_friendlies_u23",
-      "name": "Women International Friendlies U23",
       "group": "Soccer"
     },
     {
@@ -1716,11 +1771,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_zanzibar_premier_league",
-      "name": "Zanzibar Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "tennis_atp_challenger_bogota_2026",
       "name": "ATP Challenger Bogota 2026",
       "group": "Tennis"
@@ -1731,8 +1781,18 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_atp_challenger_copenhagen_2026",
+      "name": "ATP Challenger Copenhagen 2026",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_atp_challenger_hersonissos_2026",
       "name": "ATP Challenger Hersonissos 2026",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_atp_challenger_la_paz_2026",
+      "name": "ATP Challenger La Paz 2026",
       "group": "Tennis"
     },
     {
@@ -1786,6 +1846,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_m15_hamilton_nzl",
+      "name": "ITF M15 Hamilton Nzl",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_m15_hamilton_nzl_q",
       "name": "ITF M15 Hamilton Nzl Q",
       "group": "Tennis"
@@ -1796,8 +1861,18 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_m15_islamabad_pak_q",
+      "name": "ITF M15 Islamabad Pak Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_m15_lima_per",
       "name": "ITF M15 Lima Per",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_m15_lima_per_q",
+      "name": "ITF M15 Lima Per Q",
       "group": "Tennis"
     },
     {
@@ -1851,6 +1926,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_m25_punta_cana_dom_q",
+      "name": "ITF M25 Punta Cana Dom Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_m25_singapore_sgp_q",
       "name": "ITF M25 Singapore Sgp Q",
       "group": "Tennis"
@@ -1863,6 +1943,11 @@
     {
       "key": "tennis_itf_w15_gurugram_ind",
       "name": "ITF W15 Gurugram IND",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w15_hamilton_nzl",
+      "name": "ITF W15 Hamilton Nzl",
       "group": "Tennis"
     },
     {
@@ -1881,6 +1966,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_w15_lima_per_q",
+      "name": "ITF W15 Lima Per Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_w15_lousada_por",
       "name": "ITF W15 Lousada POR",
       "group": "Tennis"
@@ -1888,6 +1978,11 @@
     {
       "key": "tennis_itf_w15_melilla_esp",
       "name": "ITF W15 Melilla ESP",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w15_mogi_das_cruzes_bra_q",
+      "name": "ITF W15 Mogi Das Cruzes BRA Q",
       "group": "Tennis"
     },
     {
@@ -1903,6 +1998,11 @@
     {
       "key": "tennis_itf_w35_boca_raton_usa",
       "name": "ITF W35 Boca Raton USA",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w35_sharm_elsheikh_egy_q",
+      "name": "ITF W35 Sharm Elsheikh EGY Q",
       "group": "Tennis"
     },
     {
