@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T18:11:48.603Z",
+  "generated_at": "2026-12-09T03:43:16.500Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 416,
+    "active_sports": 406,
     "updated_this_run": [
-      "tennis_itf_m15_sharm_elsheikh_egy_q",
-      "tennis_itf_m15_tallahassee_usa"
+      "soccer_thailand_division_2",
+      "soccer_thailand_division_3_cup"
     ],
     "region": "eu",
     "markets": [
@@ -511,6 +511,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_international_twenty20_matches_women",
+      "name": "International Twenty20 Matches Women",
+      "group": "Cricket"
+    },
+    {
       "key": "cricket_odi",
       "name": "ODI",
       "group": "Cricket"
@@ -534,11 +539,6 @@
       "key": "golf_other",
       "name": "Golf (other competitions)",
       "group": "Golf"
-    },
-    {
-      "key": "icehockey_sweden_shl",
-      "name": "Sweden Shl",
-      "group": "Ice Hockey"
     },
     {
       "key": "mma",
@@ -621,6 +621,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_asean_club_championship",
+      "name": "Asean Club Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_asia_afc_champions_league_2",
       "name": "Asia AFC Champions League 2",
       "group": "Soccer"
@@ -686,8 +691,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_brazil_copa_fares_lopes",
-      "name": "Brazil Copa Fares Lopes",
+      "key": "soccer_brazil_cups_u20",
+      "name": "Brazil Cups U20",
       "group": "Soccer"
     },
     {
@@ -751,6 +756,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_chile_cup",
+      "name": "Chile Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_chile_primera_b",
       "name": "Chile Primera B",
       "group": "Soccer"
@@ -776,18 +786,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_concacaf_caribbean_cup",
-      "name": "Concacaf Caribbean Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_concacaf_central_american_cup",
       "name": "Concacaf Central American Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_concacaf_championship_women",
-      "name": "Concacaf Championship Women",
       "group": "Soccer"
     },
     {
@@ -876,13 +876,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_egypt_premier_league",
-      "name": "Egypt Premier League",
+      "key": "soccer_egypt_2nd_division",
+      "name": "Egypt 2nd Division",
       "group": "Soccer"
     },
     {
-      "key": "soccer_el_salvador_primera_division",
-      "name": "El Salvador Primera Division",
+      "key": "soccer_egypt_premier_league",
+      "name": "Egypt Premier League",
       "group": "Soccer"
     },
     {
@@ -1051,11 +1051,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_guatemala_primera_division",
-      "name": "Guatemala Primera Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_guatemala_segunda_division",
       "name": "Guatemala Segunda Division",
       "group": "Soccer"
@@ -1201,11 +1196,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_japan_university_championship",
-      "name": "Japan University Championship",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_jordan_league_u20",
       "name": "Jordan League U20",
       "group": "Soccer"
@@ -1258,6 +1248,11 @@
     {
       "key": "soccer_ligue_2",
       "name": "Ligue 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ligue_3",
+      "name": "Ligue 3",
       "group": "Soccer"
     },
     {
@@ -1326,18 +1321,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_national",
-      "name": "National",
+      "key": "soccer_netherlands_eredivisie_u19",
+      "name": "Netherlands Eredivisie U19",
       "group": "Soccer"
     },
     {
       "key": "soccer_netherlands_u21",
       "name": "Netherlands U21",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_new_zealand_premiership",
-      "name": "New Zealand Premiership",
       "group": "Soccer"
     },
     {
@@ -1361,18 +1351,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_panama_liga_panamena",
-      "name": "Panama Liga Panamena",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_paraguay_copa_paraguay",
       "name": "Paraguay Copa Paraguay",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_paraguay_primera_division_reserves",
-      "name": "Paraguay Primera Division Reserves",
       "group": "Soccer"
     },
     {
@@ -1513,6 +1493,11 @@
     {
       "key": "soccer_serie_d",
       "name": "Serie D",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_serie_d_cup",
+      "name": "Serie D Cup",
       "group": "Soccer"
     },
     {
@@ -1716,11 +1701,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_uruguay_cup",
-      "name": "Uruguay Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_uruguay_primera_division",
       "name": "Uruguay Primera Division",
       "group": "Soccer"
@@ -1731,18 +1711,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_uruguay_segunda_division",
-      "name": "Uruguay Segunda Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_uzbekistan_pfl",
       "name": "Uzbekistan Pfl",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_venezuela_primera_division",
-      "name": "Venezuela Primera Division",
       "group": "Soccer"
     },
     {
@@ -1766,24 +1736,9 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_women_international_friendlies",
-      "name": "Women International Friendlies",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_women_international_world_cup_qualification",
-      "name": "Women International World Cup Qualification",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_zambia_super_league",
       "name": "Zambia Super League",
       "group": "Soccer"
-    },
-    {
-      "key": "tennis_atp_challenger_bogota_2026",
-      "name": "ATP Challenger Bogota 2026",
-      "group": "Tennis"
     },
     {
       "key": "tennis_atp_challenger_chisinau_2026",
@@ -1906,11 +1861,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_santa_cruz_bol",
-      "name": "ITF M15 Santa Cruz Bol",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_santiago_chi",
       "name": "ITF M15 Santiago CHI",
       "group": "Tennis"
@@ -1943,11 +1893,6 @@
     {
       "key": "tennis_itf_m25_monastir_tun",
       "name": "ITF M25 Monastir TUN",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_m25_port_st_lucie_usa",
-      "name": "ITF M25 Port St Lucie USA",
       "group": "Tennis"
     },
     {
@@ -2063,6 +2008,11 @@
     {
       "key": "tennis_itf_w35_singapore_sgp",
       "name": "ITF W35 Singapore Sgp",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w35_weston_usa",
+      "name": "ITF W35 Weston USA",
       "group": "Tennis"
     },
     {
