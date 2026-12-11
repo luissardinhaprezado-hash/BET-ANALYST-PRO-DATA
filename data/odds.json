@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T14:22:44.383Z",
+  "generated_at": "2026-12-11T09:10:47.804Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 361,
+    "active_sports": 380,
     "updated_this_run": [
-      "tennis_atp_challenger_monastir_2026",
-      "tennis_atp_challenger_nonthaburi_2026"
+      "soccer_uefa_europa_league",
+      "soccer_uefa_nations_league"
     ],
     "region": "eu",
     "markets": [
@@ -511,6 +511,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_international_twenty20_matches",
+      "name": "International Twenty20 Matches",
+      "group": "Cricket"
+    },
+    {
       "key": "cricket_international_twenty20_matches_women",
       "name": "International Twenty20 Matches Women",
       "group": "Cricket"
@@ -518,11 +523,6 @@
     {
       "key": "cricket_odi",
       "name": "ODI",
-      "group": "Cricket"
-    },
-    {
-      "key": "cricket_one_day_internationals",
-      "name": "One Day Internationals",
       "group": "Cricket"
     },
     {
@@ -556,13 +556,23 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_albania_super_league",
-      "name": "Albania Super League",
+      "key": "soccer_algeria_1st_division",
+      "name": "Algeria 1st Division",
       "group": "Soccer"
     },
     {
-      "key": "soccer_algeria_1st_division",
-      "name": "Algeria 1st Division",
+      "key": "soccer_algeria_2nd_division",
+      "name": "Algeria 2nd Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_algerian_cup",
+      "name": "Algerian Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_angola_girabola",
+      "name": "Angola Girabola",
       "group": "Soccer"
     },
     {
@@ -576,11 +586,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_argentina_u20",
-      "name": "Argentina U20",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_argentina_womens_league",
       "name": "Argentina Womens League",
       "group": "Soccer"
@@ -588,11 +593,6 @@
     {
       "key": "soccer_armenia_premier_league",
       "name": "Armenia Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_aruba_division_di_honor",
-      "name": "Aruba Division Di Honor",
       "group": "Soccer"
     },
     {
@@ -636,8 +636,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bangladesh_federation_cup",
-      "name": "Bangladesh Federation Cup",
+      "key": "soccer_bangladesh_premier_league",
+      "name": "Bangladesh Premier League",
       "group": "Soccer"
     },
     {
@@ -651,8 +651,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_belgium_super_league",
+      "name": "Belgium Super League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_bolivia_professional_football_league",
       "name": "Bolivia Professional Football League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_bosnia_herzegovina_premier_liga",
+      "name": "Bosnia Herzegovina Premier Liga",
       "group": "Soccer"
     },
     {
@@ -691,6 +701,16 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_burkina_faso_superdivision",
+      "name": "Burkina Faso Superdivision",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_caf_confederations_cup",
+      "name": "Caf Confederations Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_cameroon_elite_one",
       "name": "Cameroon Elite One",
       "group": "Soccer"
@@ -708,6 +728,11 @@
     {
       "key": "soccer_chile_primera_b",
       "name": "Chile Primera B",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_club_friendlies",
+      "name": "Club Friendlies",
       "group": "Soccer"
     },
     {
@@ -751,6 +776,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_cyprus_division_2",
+      "name": "Cyprus Division 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_czech_republic_first_league",
       "name": "Czech Republic First League",
       "group": "Soccer"
@@ -763,6 +793,11 @@
     {
       "key": "soccer_denmark_elitedivisionen",
       "name": "Denmark Elitedivisionen",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_division_de_honor_juvenil",
+      "name": "Division de Honor Juvenil",
       "group": "Soccer"
     },
     {
@@ -803,11 +838,6 @@
     {
       "key": "soccer_england_efl_trophy",
       "name": "England EFL Trophy",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_fa_cup",
-      "name": "England FA Cup",
       "group": "Soccer"
     },
     {
@@ -906,6 +936,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ethiopia_premier_league",
+      "name": "Ethiopia Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_euro_league_2026",
       "name": "Euro League 2026",
       "group": "Soccer"
@@ -916,6 +951,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_france_division_1_women",
+      "name": "France Division 1 Women",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_georgia_erovnuli_liga",
       "name": "Georgia Erovnuli Liga",
       "group": "Soccer"
@@ -923,6 +963,11 @@
     {
       "key": "soccer_georgia_erovnuli_liga_2",
       "name": "Georgia Erovnuli Liga 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ghana_division_one",
+      "name": "Ghana Division One",
       "group": "Soccer"
     },
     {
@@ -956,13 +1001,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_honduras_reserve_league",
-      "name": "Honduras Reserve League",
+      "key": "soccer_hong_kong_premier_league",
+      "name": "Hong Kong Premier League",
       "group": "Soccer"
     },
     {
       "key": "soccer_hong_kong_premier_league_u22",
       "name": "Hong Kong Premier League U22",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_india_bangalore_super_division",
+      "name": "India Bangalore Super Division",
       "group": "Soccer"
     },
     {
@@ -991,6 +1041,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_india_u21_development_league",
+      "name": "India U21 Development League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_india_womens_league",
       "name": "India Womens League",
       "group": "Soccer"
@@ -1011,11 +1066,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iran_azadegan_league",
-      "name": "Iran Azadegan League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_iran_pro_league",
       "name": "Iran Pro League",
       "group": "Soccer"
@@ -1031,6 +1081,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_israel_liga_al",
+      "name": "Israel Liga Al",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_israel_liga_bet_north_south",
       "name": "Israel Liga Bet North South",
       "group": "Soccer"
@@ -1043,11 +1098,6 @@
     {
       "key": "soccer_israel_premier_league",
       "name": "Israel Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_jamaica_premier_league",
-      "name": "Jamaica Premier League",
       "group": "Soccer"
     },
     {
@@ -1086,6 +1136,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_kenya_premier_league",
+      "name": "Kenya Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_kenya_super_league",
       "name": "Kenya Super League",
       "group": "Soccer"
@@ -1106,6 +1161,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_kuwait_premier_league",
+      "name": "Kuwait Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_lebanon_premier_league",
       "name": "Lebanon Premier League",
       "group": "Soccer"
@@ -1118,6 +1178,11 @@
     {
       "key": "soccer_liberia_premier_league",
       "name": "Liberia Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_liberia_second_division",
+      "name": "Liberia Second Division",
       "group": "Soccer"
     },
     {
@@ -1211,6 +1276,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_new_zealand_premiership",
+      "name": "New Zealand Premiership",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_nigeria_premier_league",
       "name": "Nigeria Premier League",
       "group": "Soccer"
@@ -1223,6 +1293,11 @@
     {
       "key": "soccer_north_macedonia_first_league",
       "name": "North Macedonia First League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_northern_ireland_championship",
+      "name": "Northern Ireland Championship",
       "group": "Soccer"
     },
     {
@@ -1281,6 +1356,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_primavera_championship",
+      "name": "Primavera Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_primera_division_rfef",
       "name": "Primera Division RFEF",
       "group": "Soccer"
@@ -1308,6 +1388,11 @@
     {
       "key": "soccer_romania_liga_2",
       "name": "Romania Liga 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_romania_liga_3",
+      "name": "Romania Liga 3",
       "group": "Soccer"
     },
     {
@@ -1341,8 +1426,23 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_scotland_league_one",
+      "name": "Scotland League One",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_scotland_league_two",
+      "name": "Scotland League Two",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_scotland_lowland_league",
       "name": "Scotland Lowland League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_scotland_premier_league",
+      "name": "Scotland Premier League",
       "group": "Soccer"
     },
     {
@@ -1358,11 +1458,6 @@
     {
       "key": "soccer_senegal_fa_cup",
       "name": "Senegal FA Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_senegal_ligue_2",
-      "name": "Senegal Ligue 2",
       "group": "Soccer"
     },
     {
@@ -1416,8 +1511,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_slovenia_mladinska_liga",
-      "name": "Slovenia Mladinska Liga",
+      "key": "soccer_south_africa_abc_motsepe_league",
+      "name": "South Africa Abc Motsepe League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_south_africa_first_division",
+      "name": "South Africa First Division",
       "group": "Soccer"
     },
     {
@@ -1536,6 +1636,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uae_u21_league",
+      "name": "UAE U21 League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uefa_conference_league",
       "name": "UEFA Conference League",
       "group": "Soccer"
@@ -1583,6 +1688,16 @@
     {
       "key": "soccer_uzbekistan_pfl",
       "name": "Uzbekistan Pfl",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_venezuela_primera_division",
+      "name": "Venezuela Primera Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_vietnam_second_division",
+      "name": "Vietnam Second Division",
       "group": "Soccer"
     },
     {
@@ -1661,11 +1776,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_lima_per_q",
-      "name": "ITF M15 Lima Per Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_monastir_tun",
       "name": "ITF M15 Monastir TUN",
       "group": "Tennis"
@@ -1711,11 +1821,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m25_punta_cana_dom_q",
-      "name": "ITF M25 Punta Cana Dom Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m25_singapore_sgp",
       "name": "ITF M25 Singapore Sgp",
       "group": "Tennis"
@@ -1743,11 +1848,6 @@
     {
       "key": "tennis_itf_w15_lima_per",
       "name": "ITF W15 Lima Per",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_lima_per_q",
-      "name": "ITF W15 Lima Per Q",
       "group": "Tennis"
     },
     {
@@ -1803,11 +1903,6 @@
     {
       "key": "tennis_itf_w50_punta_cana_dom",
       "name": "ITF W50 Punta Cana Dom",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w50_punta_cana_dom_q",
-      "name": "ITF W50 Punta Cana Dom Q",
       "group": "Tennis"
     },
     {
@@ -59452,6 +59547,558 @@
       "canonical_event_id": "fd9a3df915502e40",
       "commence_time_reported": true,
       "sport_name": "Other Soccer",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "7f3a7c2afb9d656ca3f191397a450b28",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-25T19:45:00Z",
+      "home_team": "Belgium",
+      "away_team": "Germany",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Belgium",
+                  "price": 2.48
+                },
+                {
+                  "name": "Germany",
+                  "price": 2.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Belgium",
+                  "price": 2.65
+                },
+                {
+                  "name": "Germany",
+                  "price": 2.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "80c8eb063dd9beed",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "cb0772a4e61c72302263e738911ced82",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-25T19:45:00Z",
+      "home_team": "Bosnia & Herzegovina",
+      "away_team": "Denmark",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Bosnia & Herzegovina",
+                  "price": 3
+                },
+                {
+                  "name": "Denmark",
+                  "price": 2.02
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Bosnia & Herzegovina",
+                  "price": 3.2
+                },
+                {
+                  "name": "Denmark",
+                  "price": 2.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "bfa85ab88a31e72e",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "d967c23c82ae7297e69602e4233fe372",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-25T19:45:00Z",
+      "home_team": "Hungary",
+      "away_team": "Serbia",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Hungary",
+                  "price": 2.4
+                },
+                {
+                  "name": "Serbia",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Hungary",
+                  "price": 2.55
+                },
+                {
+                  "name": "Serbia",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "daa0b370ba5991b0",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1886774414783059a10bce701eae23dd",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-25T19:45:00Z",
+      "home_team": "Spain",
+      "away_team": "France",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Spain",
+                  "price": 2.07
+                },
+                {
+                  "name": "France",
+                  "price": 2.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Spain",
+                  "price": 2.2
+                },
+                {
+                  "name": "France",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "a8d9453fa7f1f52d",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f15da2e68dd5946eb125a490a5197c41",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-27T19:45:00Z",
+      "home_team": "Netherlands",
+      "away_team": "Portugal",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Netherlands",
+                  "price": 2.23
+                },
+                {
+                  "name": "Portugal",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Netherlands",
+                  "price": 2.38
+                },
+                {
+                  "name": "Portugal",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "9edecad971b86623",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "62ce2860a96c1a048453ef875a4f7c14",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-27T17:00:00Z",
+      "home_team": "Norway",
+      "away_team": "England",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Norway",
+                  "price": 2.85
+                },
+                {
+                  "name": "England",
+                  "price": 2.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Norway",
+                  "price": 3.05
+                },
+                {
+                  "name": "England",
+                  "price": 2.18
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "597e0f39a86e87bd",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "e09edbc9c7ea08f529483ea9a4bf47b8",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-27T19:45:00Z",
+      "home_team": "Republic of Ireland",
+      "away_team": "Croatia",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Republic of Ireland",
+                  "price": 3.6
+                },
+                {
+                  "name": "Croatia",
+                  "price": 1.746
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Republic of Ireland",
+                  "price": 3.85
+                },
+                {
+                  "name": "Croatia",
+                  "price": 1.855
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "41f2310556ec6854",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "bd5d54d9b2b8f172190043025bcddbcc",
+      "sport_key": "soccer_uefa_nations_league",
+      "sport_title": "soccer_uefa_nations_league",
+      "commence_time": "2027-03-27T19:45:00Z",
+      "home_team": "Slovenia",
+      "away_team": "Wales",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-11T09:10:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:10:37Z",
+              "outcomes": [
+                {
+                  "name": "Slovenia",
+                  "price": 2.43
+                },
+                {
+                  "name": "Wales",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1796980239009,
+          "stale_seconds": 8.74
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-11T09:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-11T09:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Slovenia",
+                  "price": 2.6
+                },
+                {
+                  "name": "Wales",
+                  "price": 2.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1796980183923,
+          "stale_seconds": 63.82
+        }
+      ],
+      "canonical_event_id": "dd2d3fc5531b2ee4",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Nations League",
       "sport_group": "Soccer"
     }
   ],
