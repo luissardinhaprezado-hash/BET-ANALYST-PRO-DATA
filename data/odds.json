@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T13:18:22.572Z",
+  "generated_at": "2026-12-14T07:47:08.058Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 393,
+    "active_sports": 406,
     "updated_this_run": [
-      "soccer_dfb_cup_u19",
-      "soccer_division_de_honor_juvenil"
+      "soccer_uefa_conference_league",
+      "soccer_uefa_europa_league"
     ],
     "region": "eu",
     "markets": [
@@ -551,6 +551,11 @@
       "group": "Golf"
     },
     {
+      "key": "icehockey_sweden_shl",
+      "name": "Sweden Shl",
+      "group": "Ice Hockey"
+    },
+    {
       "key": "mma",
       "name": "Mixed Martial Arts (all competitions)",
       "group": "Mixed Martial Arts"
@@ -656,13 +661,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_azerbaijan_first_division",
-      "name": "Azerbaijan First Division",
+      "key": "soccer_azerbaijan_premier_league",
+      "name": "Azerbaijan Premier League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_azerbaijan_premier_league",
-      "name": "Azerbaijan Premier League",
+      "key": "soccer_bahrain_2nd_division",
+      "name": "Bahrain 2nd Division",
       "group": "Soccer"
     },
     {
@@ -703,6 +708,11 @@
     {
       "key": "soccer_botswana_premier_league",
       "name": "Botswana Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_women_cups",
+      "name": "Brazil Women Cups",
       "group": "Soccer"
     },
     {
@@ -801,6 +811,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_coupe_de_france",
+      "name": "Coupe de France",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_croatia_hnl",
       "name": "Croatia Hnl",
       "group": "Soccer"
@@ -853,11 +868,6 @@
     {
       "key": "soccer_dominican_republic_liga_dominicana_de_futbol",
       "name": "Dominican Republic Liga Dominicana de Futbol",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_ecuador_copa_ecuador",
-      "name": "Ecuador Copa Ecuador",
       "group": "Soccer"
     },
     {
@@ -1081,8 +1091,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_hong_kong_premier_league_u22",
+      "name": "Hong Kong Premier League U22",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_india_bangalore_super_division",
       "name": "India Bangalore Super Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_india_delhi_senior_division",
+      "name": "India Delhi Senior Division",
       "group": "Soccer"
     },
     {
@@ -1111,6 +1131,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_india_womens_league",
+      "name": "India Womens League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_indonesia_liga_1",
       "name": "Indonesia Liga 1",
       "group": "Soccer"
@@ -1136,13 +1161,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iraq_iraqi_stars_league",
-      "name": "Iraq Iraqi Stars League",
+      "key": "soccer_iraq_fa_cup",
+      "name": "Iraq FA Cup",
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_liga_al",
-      "name": "Israel Liga Al",
+      "key": "soccer_iraq_iraqi_stars_league",
+      "name": "Iraq Iraqi Stars League",
       "group": "Soccer"
     },
     {
@@ -1206,6 +1231,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_jordan_women_league",
+      "name": "Jordan Women League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_kenya_premier_league",
       "name": "Kenya Premier League",
       "group": "Soccer"
@@ -1226,11 +1256,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kuwait_1st_division",
-      "name": "Kuwait 1st Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_kuwait_premier_league",
       "name": "Kuwait Premier League",
       "group": "Soccer"
@@ -1243,6 +1268,11 @@
     {
       "key": "soccer_leinster_senior_league",
       "name": "Leinster Senior League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_liberia_premier_league",
+      "name": "Liberia Premier League",
       "group": "Soccer"
     },
     {
@@ -1296,11 +1326,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_malta_first_division",
-      "name": "Malta First Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_malta_premier_league",
       "name": "Malta Premier League",
       "group": "Soccer"
@@ -1326,6 +1351,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_morocco_championnat_national_de_football",
+      "name": "Morocco Championnat National de Football",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_munster_senior_league",
       "name": "Munster Senior League",
       "group": "Soccer"
@@ -1333,6 +1363,11 @@
     {
       "key": "soccer_myanmar_league_2",
       "name": "Myanmar League 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_myanmar_league_women",
+      "name": "Myanmar League Women",
       "group": "Soccer"
     },
     {
@@ -1411,11 +1446,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_poland_ii_liga",
-      "name": "Poland Ii Liga",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_portugal_campeonato_de_portugal",
       "name": "Portugal Campeonato de Portugal",
       "group": "Soccer"
@@ -1456,8 +1486,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_puerto_rico_national_football_league",
+      "name": "Puerto Rico National Football League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_qatar_league_2",
       "name": "Qatar League 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_qatar_stars_cup",
+      "name": "Qatar Stars Cup",
       "group": "Soccer"
     },
     {
@@ -1493,6 +1533,11 @@
     {
       "key": "soccer_saudi_arabia_division_1",
       "name": "Saudi Arabia Division 1",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_saudi_arabia_division_2",
+      "name": "Saudi Arabia Division 2",
       "group": "Soccer"
     },
     {
@@ -1538,6 +1583,11 @@
     {
       "key": "soccer_senegal_premier_league",
       "name": "Senegal Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_serbia_prva_liga",
+      "name": "Serbia Prva Liga",
       "group": "Soccer"
     },
     {
@@ -1686,6 +1736,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_tunisia_2nd_league",
+      "name": "Tunisia 2nd League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
       "group": "Soccer"
@@ -1766,11 +1821,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_uzbekistan_cup",
-      "name": "Uzbekistan Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_uzbekistan_pfl",
       "name": "Uzbekistan Pfl",
       "group": "Soccer"
@@ -1809,6 +1859,11 @@
       "key": "soccer_zambia_super_league",
       "name": "Zambia Super League",
       "group": "Soccer"
+    },
+    {
+      "key": "tennis_atp_challenger_blumenau_2026",
+      "name": "ATP Challenger Blumenau 2026",
+      "group": "Tennis"
     },
     {
       "key": "tennis_atp_challenger_copenhagen_2026",
@@ -1901,6 +1956,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_m25_tauranga_nzl_q",
+      "name": "ITF M25 Tauranga Nzl Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_w15_antalya_tur",
       "name": "ITF W15 Antalya TUR",
       "group": "Tennis"
@@ -1963,6 +2023,11 @@
     {
       "key": "tennis_itf_w50_punta_cana_dom",
       "name": "ITF W50 Punta Cana Dom",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w50_punta_cana_dom_q",
+      "name": "ITF W50 Punta Cana Dom Q",
       "group": "Tennis"
     },
     {
@@ -60164,6 +60229,1248 @@
       "canonical_event_id": "dd2d3fc5531b2ee4",
       "commence_time_reported": true,
       "sport_name": "UEFA Nations League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1673be8ad2c8fb9d2ce389a6cffbe5cb",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "AZ Alkmaar",
+      "away_team": "Dinamo Zagreb",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "AZ Alkmaar",
+                  "price": 1.565
+                },
+                {
+                  "name": "Dinamo Zagreb",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "AZ Alkmaar",
+                  "price": 1.645
+                },
+                {
+                  "name": "Dinamo Zagreb",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "bc83a8f038f9e194",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "e37b65085dae5dee0091288d46cbf862",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Anderlecht",
+      "away_team": "Sunderland",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Anderlecht",
+                  "price": 2.48
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Anderlecht",
+                  "price": 2.63
+                },
+                {
+                  "name": "Sunderland",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "7c3bbf80ed994288",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "50fbefd677b1c1d2671b1aaabed0eb69",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Ararat-Armenia FC",
+      "away_team": "NK Celje",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Ararat-Armenia FC",
+                  "price": 3.1
+                },
+                {
+                  "name": "NK Celje",
+                  "price": 1.943
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Ararat-Armenia FC",
+                  "price": 3.3
+                },
+                {
+                  "name": "NK Celje",
+                  "price": 2.06
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "2e839de46c49fbd2",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "66dcc82d2675a29a9a3c184b87fd2a8a",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Red Bull Salzburg",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.208
+                },
+                {
+                  "name": "Red Bull Salzburg",
+                  "price": 9
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.4
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.26
+                },
+                {
+                  "name": "Red Bull Salzburg",
+                  "price": 10.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "b51d23d695dc9701",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "dbfe982b73ac1a8fe10dee2e0b41af5d",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Beşiktaş",
+      "away_team": "Union Saint-Gilloise",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş",
+                  "price": 1.833
+                },
+                {
+                  "name": "Union Saint-Gilloise",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş",
+                  "price": 1.935
+                },
+                {
+                  "name": "Union Saint-Gilloise",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "fa9cca9298c50dbc",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a4b502eceb969cb4328a2b0d35378335",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Celtic",
+      "away_team": "Marseille",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Celtic",
+                  "price": 2.4
+                },
+                {
+                  "name": "Marseille",
+                  "price": 2.48
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.2
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Celtic",
+                  "price": 2.55
+                },
+                {
+                  "name": "Marseille",
+                  "price": 2.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "2b729b43fa14a3bc",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1fe4fc691a8d58fab6cc5e7659a5e16a",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Crystal Palace",
+      "away_team": "Sparta Prague",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.26
+                },
+                {
+                  "name": "Sparta Prague",
+                  "price": 8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Crystal Palace",
+                  "price": 1.317
+                },
+                {
+                  "name": "Sparta Prague",
+                  "price": 9
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.3
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "bb9842120d0c691e",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "9905bacec89b2c176c93773c4b04af74",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Ferencváros",
+      "away_team": "Juventus",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Ferencváros",
+                  "price": 3.85
+                },
+                {
+                  "name": "Juventus",
+                  "price": 1.758
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Ferencváros",
+                  "price": 4.1
+                },
+                {
+                  "name": "Juventus",
+                  "price": 1.847
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "c083e111ba2fa23c",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "6432549341e2a1e63a759139900a4c05",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Hapoel Beer Sheva",
+      "away_team": "Celta Vigo",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Hapoel Beer Sheva",
+                  "price": 4.7
+                },
+                {
+                  "name": "Celta Vigo",
+                  "price": 1.549
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Hapoel Beer Sheva",
+                  "price": 5
+                },
+                {
+                  "name": "Celta Vigo",
+                  "price": 1.629
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "0fb78ebcc230f3e1",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "e44c2759adc9cdb5360b5085decac13e",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Jagiellonia Białystok",
+      "away_team": "Lyon",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Jagiellonia Białystok",
+                  "price": 3.6
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.769
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Jagiellonia Białystok",
+                  "price": 3.85
+                },
+                {
+                  "name": "Lyon",
+                  "price": 1.855
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "cb2304665406ab4b",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1b9c0d1dae70d5b54313105df3441eb7",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Lech Poznań",
+      "away_team": "Torreense",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Lech Poznań",
+                  "price": 1.513
+                },
+                {
+                  "name": "Torreense",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Lech Poznań",
+                  "price": 1.599
+                },
+                {
+                  "name": "Torreense",
+                  "price": 5.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "eb523672b796c087",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1c0ad323a5533c37712fb22bcf9bcccd",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Levski Sofia",
+      "away_team": "AC Milan",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Levski Sofia",
+                  "price": 5.3
+                },
+                {
+                  "name": "AC Milan",
+                  "price": 1.488
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Levski Sofia",
+                  "price": 5.75
+                },
+                {
+                  "name": "AC Milan",
+                  "price": 1.565
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "71b13b55bd86989a",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "eefb144df6c001271c7341e887df2d4d",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Lillestrøm",
+      "away_team": "Bournemouth",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Lillestrøm",
+                  "price": 10.5
+                },
+                {
+                  "name": "Bournemouth",
+                  "price": 1.189
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Lillestrøm",
+                  "price": 12
+                },
+                {
+                  "name": "Bournemouth",
+                  "price": 1.238
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "27b104c430e6e0e7",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "aac15badb575574dc387672b01f28ff6",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "NEC Nijmegen",
+      "away_team": "Benfica",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "NEC Nijmegen",
+                  "price": 3.9
+                },
+                {
+                  "name": "Benfica",
+                  "price": 1.676
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "NEC Nijmegen",
+                  "price": 4.2
+                },
+                {
+                  "name": "Benfica",
+                  "price": 1.775
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "8bf954de46953326",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "0f9c28d1aab44b3794017820f7c5becd",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Olympiakos Piraeus",
+      "away_team": "TSG Hoffenheim",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Olympiakos Piraeus",
+                  "price": 2.28
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Olympiakos Piraeus",
+                  "price": 2.4
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 2.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "bf2dc7e421c8c347",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "3de54eef831736ecc398b9ca74661311",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Real Sociedad",
+      "away_team": "Viktoria Plzeň",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Real Sociedad",
+                  "price": 1.4
+                },
+                {
+                  "name": "Viktoria Plzeň",
+                  "price": 5.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Real Sociedad",
+                  "price": 1.455
+                },
+                {
+                  "name": "Viktoria Plzeň",
+                  "price": 6.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "307f1b9578e4c53c",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1dc70a6a8e673a9e5df793f34a64abe6",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T20:00:00Z",
+      "home_team": "Rennes",
+      "away_team": "Omonia Nicosia",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Rennes",
+                  "price": 1.417
+                },
+                {
+                  "name": "Omonia Nicosia",
+                  "price": 5.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Rennes",
+                  "price": 1.488
+                },
+                {
+                  "name": "Omonia Nicosia",
+                  "price": 6.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.25
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "4f6100427d6ae065",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "d8de745aafcc7d9b37cc2e8e53af4db9",
+      "sport_key": "soccer_uefa_europa_league",
+      "sport_title": "soccer_uefa_europa_league",
+      "commence_time": "2027-01-21T17:45:00Z",
+      "home_team": "Sturm Graz",
+      "away_team": "OFI Crete",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:39Z",
+              "outcomes": [
+                {
+                  "name": "Sturm Graz",
+                  "price": 1.599
+                },
+                {
+                  "name": "OFI Crete",
+                  "price": 4.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-14T07:45:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-14T07:45:40Z",
+              "outcomes": [
+                {
+                  "name": "Sturm Graz",
+                  "price": 1.676
+                },
+                {
+                  "name": "OFI Crete",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797234341651,
+          "stale_seconds": 86.34
+        }
+      ],
+      "canonical_event_id": "d243bd5c11af71b8",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Europa League",
       "sport_group": "Soccer"
     }
   ],
