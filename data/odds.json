@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T05:53:35.903Z",
+  "generated_at": "2026-12-16T17:06:29.807Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 394,
+    "active_sports": 351,
     "updated_this_run": [
-      "soccer_costa_rica_primera_division_women",
-      "soccer_coupe_de_france"
+      "soccer_germany_bundesliga",
+      "soccer_germany_bundesliga2"
     ],
     "region": "eu",
     "markets": [
@@ -566,18 +566,18 @@
       "group": "Mixed Martial Arts"
     },
     {
-      "key": "soccer_albania_super_league",
-      "name": "Albania Super League",
+      "key": "other_cricket",
+      "name": "Cricket",
+      "group": "Other"
+    },
+    {
+      "key": "soccer_alan_turvey_trophy",
+      "name": "Alan Turvey Trophy",
       "group": "Soccer"
     },
     {
       "key": "soccer_algeria_1st_division",
       "name": "Algeria 1st Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_andorra_second_division",
-      "name": "Andorra Second Division",
       "group": "Soccer"
     },
     {
@@ -666,8 +666,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bahrain_premier_league",
-      "name": "Bahrain Premier League",
+      "key": "soccer_bahrain_super_cup",
+      "name": "Bahrain Super Cup",
       "group": "Soccer"
     },
     {
@@ -693,11 +693,6 @@
     {
       "key": "soccer_bolivia_professional_football_league",
       "name": "Bolivia Professional Football League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_bosnia_herzegovina_premier_liga",
-      "name": "Bosnia Herzegovina Premier Liga",
       "group": "Soccer"
     },
     {
@@ -731,18 +726,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_burkina_faso_superdivision",
-      "name": "Burkina Faso Superdivision",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_cambodia_cup",
       "name": "Cambodia Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_cambodia_premier_league",
-      "name": "Cambodia Premier League",
       "group": "Soccer"
     },
     {
@@ -778,6 +763,11 @@
     {
       "key": "soccer_colombia_cup",
       "name": "Colombia Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_copa_de_catalunya",
+      "name": "Copa de Catalunya",
       "group": "Soccer"
     },
     {
@@ -821,13 +811,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_cyprus_division_1",
-      "name": "Cyprus Division 1",
+      "key": "soccer_cyprus_cup",
+      "name": "Cyprus Cup",
       "group": "Soccer"
     },
     {
-      "key": "soccer_cyprus_division_2",
-      "name": "Cyprus Division 2",
+      "key": "soccer_cyprus_division_1",
+      "name": "Cyprus Division 1",
       "group": "Soccer"
     },
     {
@@ -838,11 +828,6 @@
     {
       "key": "soccer_denmark_dbu_pokalen",
       "name": "Denmark Dbu Pokalen",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_dfb_cup_u19",
-      "name": "DFB Cup U19",
       "group": "Soccer"
     },
     {
@@ -981,11 +966,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_ethiopia_premier_league_women",
-      "name": "Ethiopia Premier League Women",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_euro_league_2026",
       "name": "Euro League 2026",
       "group": "Soccer"
@@ -1001,13 +981,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_georgia_erovnuli_liga",
-      "name": "Georgia Erovnuli Liga",
+      "key": "soccer_gambia_division_2",
+      "name": "Gambia Division 2",
       "group": "Soccer"
     },
     {
-      "key": "soccer_georgia_erovnuli_liga_2",
-      "name": "Georgia Erovnuli Liga 2",
+      "key": "soccer_georgia_erovnuli_liga",
+      "name": "Georgia Erovnuli Liga",
       "group": "Soccer"
     },
     {
@@ -1016,8 +996,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_ghana_premier_league",
-      "name": "Ghana Premier League",
+      "key": "soccer_ghana_premier_league_women",
+      "name": "Ghana Premier League Women",
       "group": "Soccer"
     },
     {
@@ -1031,11 +1011,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_greece_gamma_ethniki",
-      "name": "Greece Gamma Ethniki",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_greece_super_league_2",
       "name": "Greece Super League 2",
       "group": "Soccer"
@@ -1046,11 +1021,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_guatemala_segunda_division",
-      "name": "Guatemala Segunda Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_honduras_liga_nacional",
       "name": "Honduras Liga Nacional",
       "group": "Soccer"
@@ -1058,21 +1028,6 @@
     {
       "key": "soccer_honduras_reserve_league",
       "name": "Honduras Reserve League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_hong_kong_1st_division",
-      "name": "Hong Kong 1st Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_hong_kong_2nd_division",
-      "name": "Hong Kong 2nd Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_hong_kong_premier_league",
-      "name": "Hong Kong Premier League",
       "group": "Soccer"
     },
     {
@@ -1106,6 +1061,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_india_u21_development_league",
+      "name": "India U21 Development League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_india_womens_league",
       "name": "India Womens League",
       "group": "Soccer"
@@ -1113,16 +1073,6 @@
     {
       "key": "soccer_indonesia_liga_1",
       "name": "Indonesia Liga 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_indonesia_liga_1_u20",
-      "name": "Indonesia Liga 1 U20",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_indonesia_liga_2",
-      "name": "Indonesia Liga 2",
       "group": "Soccer"
     },
     {
@@ -1151,11 +1101,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iraq_iraqi_stars_league",
-      "name": "Iraq Iraqi Stars League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_israel_liga_leumit",
       "name": "Israel Liga Leumit",
       "group": "Soccer"
@@ -1171,18 +1116,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_italy_serie_b_women",
-      "name": "Italy Serie B Women",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_jamaica_premier_league",
       "name": "Jamaica Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_japan_cup",
-      "name": "Japan Cup",
       "group": "Soccer"
     },
     {
@@ -1193,11 +1128,6 @@
     {
       "key": "soccer_jordan_jordan_cup",
       "name": "Jordan Jordan Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_jordan_premier_league",
-      "name": "Jordan Premier League",
       "group": "Soccer"
     },
     {
@@ -1216,11 +1146,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kosovo_superliga",
-      "name": "Kosovo Superliga",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_kuwait_premier_league",
       "name": "Kuwait Premier League",
       "group": "Soccer"
@@ -1233,11 +1158,6 @@
     {
       "key": "soccer_leinster_senior_league",
       "name": "Leinster Senior League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_liberia_premier_league",
-      "name": "Liberia Premier League",
       "group": "Soccer"
     },
     {
@@ -1261,28 +1181,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_malawi_super_league",
-      "name": "Malawi Super League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_malaysia_super_league",
-      "name": "Malaysia Super League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mali_premier_division",
       "name": "Mali Premier Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_malta_challenge_league",
-      "name": "Malta Challenge League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_malta_premier_league",
-      "name": "Malta Premier League",
       "group": "Soccer"
     },
     {
@@ -1351,16 +1251,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_north_macedonia_first_league",
-      "name": "North Macedonia First League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_oman_professional_league",
-      "name": "Oman Professional League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_oman_sultan_cup",
       "name": "Oman Sultan Cup",
       "group": "Soccer"
@@ -1386,11 +1276,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_portugal_campeonato_de_portugal",
-      "name": "Portugal Campeonato de Portugal",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_portugal_championship_u19",
       "name": "Portugal Championship U19",
       "group": "Soccer"
@@ -1398,16 +1283,6 @@
     {
       "key": "soccer_portugal_championship_u23",
       "name": "Portugal Championship U23",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_portugal_cup",
-      "name": "Portugal Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_portugal_liga_portugal_3",
-      "name": "Portugal Liga Portugal 3",
       "group": "Soccer"
     },
     {
@@ -1446,8 +1321,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_regionalliga",
-      "name": "Regionalliga",
+      "key": "soccer_qatar_uae_super_cup",
+      "name": "Qatar UAE Super Cup",
       "group": "Soccer"
     },
     {
@@ -1486,11 +1361,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_scotland_league_cup",
-      "name": "Scotland League Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_scotland_league_one",
       "name": "Scotland League One",
       "group": "Soccer"
@@ -1498,11 +1368,6 @@
     {
       "key": "soccer_scotland_league_two",
       "name": "Scotland League Two",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_scotland_premier_league",
-      "name": "Scotland Premier League",
       "group": "Soccer"
     },
     {
@@ -1551,11 +1416,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_singapore_nfl_division_1",
-      "name": "Singapore NFL Division 1",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_singapore_premier_league_2",
       "name": "Singapore Premier League 2",
       "group": "Soccer"
@@ -1576,13 +1436,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_spain_primera_division",
-      "name": "Spain Primera Division",
+      "key": "soccer_south_africa_womens_league",
+      "name": "South Africa Womens League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_spain_primera_federacion",
-      "name": "Spain Primera Federacion",
+      "key": "soccer_spain_primera_division",
+      "name": "Spain Primera Division",
       "group": "Soccer"
     },
     {
@@ -1596,18 +1456,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_switzerland_challenge_league",
-      "name": "Switzerland Challenge League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_switzerland_super_league",
       "name": "Switzerland Super League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_taiwan_football_premier_league",
-      "name": "Taiwan Football Premier League",
       "group": "Soccer"
     },
     {
@@ -1626,28 +1476,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_division_3_cup",
-      "name": "Thailand Division 3 Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_thailand_fa_cup",
       "name": "Thailand FA Cup",
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_premier_league",
-      "name": "Thailand Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_tunisia_2nd_league",
       "name": "Tunisia 2nd League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_tunisia_ligue_1",
-      "name": "Tunisia Ligue 1",
       "group": "Soccer"
     },
     {
@@ -1666,28 +1501,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_turkey_tff_second_league",
-      "name": "Turkey Tff Second League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_tff_third_league",
-      "name": "Turkey Tff Third League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_turkey_u19_league",
       "name": "Turkey U19 League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uae_arabian_gulf_league",
-      "name": "UAE Arabian Gulf League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uae_division_1",
-      "name": "UAE Division 1",
       "group": "Soccer"
     },
     {
@@ -1726,11 +1541,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_vietnam_second_division",
-      "name": "Vietnam Second Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_vietnam_v_league",
       "name": "Vietnam V League",
       "group": "Soccer"
@@ -1756,11 +1566,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_atp_challenger_copenhagen_2026",
-      "name": "ATP Challenger Copenhagen 2026",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_atp_challenger_guanzate_2026",
       "name": "ATP Challenger Guanzate 2026",
       "group": "Tennis"
@@ -1768,11 +1573,6 @@
     {
       "key": "tennis_atp_challenger_la_paz_2026",
       "name": "ATP Challenger La Paz 2026",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_atp_challenger_monastir_2026",
-      "name": "ATP Challenger Monastir 2026",
       "group": "Tennis"
     },
     {
@@ -1786,18 +1586,13 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_atp_challenger_trnava_2026",
-      "name": "ATP Challenger Trnava 2026",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_antalya_tur",
       "name": "ITF M15 Antalya TUR",
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_islamabad_pak",
-      "name": "ITF M15 Islamabad Pak",
+      "key": "tennis_itf_m15_antalya_tur_q",
+      "name": "ITF M15 Antalya TUR Q",
       "group": "Tennis"
     },
     {
@@ -1833,11 +1628,6 @@
     {
       "key": "tennis_itf_m15_santiago_chi_q",
       "name": "ITF M15 Santiago CHI Q",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_m15_sharm_elsheikh_egy",
-      "name": "ITF M15 Sharm Elsheikh EGY",
       "group": "Tennis"
     },
     {
@@ -1886,6 +1676,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_w15_antalya_tur_q",
+      "name": "ITF W15 Antalya TUR Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_w15_astana_kaz",
       "name": "ITF W15 Astana KAZ",
       "group": "Tennis"
@@ -1898,11 +1693,6 @@
     {
       "key": "tennis_itf_w15_hua_hin_tha_q",
       "name": "ITF W15 Hua Hin THA Q",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_lima_per",
-      "name": "ITF W15 Lima Per",
       "group": "Tennis"
     },
     {
@@ -1943,11 +1733,6 @@
     {
       "key": "tennis_itf_w35_lima_per",
       "name": "ITF W35 Lima Per",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w35_sharm_elsheikh_egy",
-      "name": "ITF W35 Sharm Elsheikh EGY",
       "group": "Tennis"
     },
     {
@@ -61411,6 +61196,2816 @@
       "canonical_event_id": "d243bd5c11af71b8",
       "commence_time_reported": true,
       "sport_name": "UEFA Europa League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "4c85f6cc5ec308850c470820433b2fbb",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "home_team": "Bayern Munich",
+      "away_team": "Werder Bremen",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.34
+                },
+                {
+                  "name": "Werder Bremen",
+                  "price": 7
+                },
+                {
+                  "name": "Draw",
+                  "price": 6
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.26
+                },
+                {
+                  "name": "Werder Bremen",
+                  "price": 6.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.321
+                },
+                {
+                  "name": "Werder Bremen",
+                  "price": 7.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.8
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.317
+                },
+                {
+                  "name": "Werder Bremen",
+                  "price": 8
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "766119671ef552f9",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "450befd1a8b0ae3c68a4a9f2a800e0b4",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "home_team": "Bayer Leverkusen",
+      "away_team": "Eintracht Frankfurt",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.49
+                },
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 5.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.25
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.4
+                },
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.469
+                },
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 5.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "Bayer Leverkusen",
+                  "price": 1.476
+                },
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 5.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "d2e3aff5b85ea88c",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "3a0add6df984e8d260d00a4a7ccbd16a",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "Hamburger SV",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 1.735
+                },
+                {
+                  "name": "Hamburger SV",
+                  "price": 3.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 1.847
+                },
+                {
+                  "name": "Hamburger SV",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 1.82
+                },
+                {
+                  "name": "Hamburger SV",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 1.82
+                },
+                {
+                  "name": "Hamburger SV",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "a3a32ed1c62dc8ef",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "57256eecf47ee0614d1dcb2b709ab091",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "home_team": "FC Augsburg",
+      "away_team": "SC Paderborn 07",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "FC Augsburg",
+                  "price": 1.649
+                },
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "FC Augsburg",
+                  "price": 1.571
+                },
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "FC Augsburg",
+                  "price": 1.621
+                },
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.45
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "FC Augsburg",
+                  "price": 1.676
+                },
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "91e6a46e87dd4ced",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "150f6a519fa872061f93b5a8c02ae08e",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "home_team": "Mainz 05",
+      "away_team": "1. FC Köln",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Mainz 05",
+                  "price": 1.901
+                },
+                {
+                  "name": "1. FC Köln",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "Mainz 05",
+                  "price": 1.806
+                },
+                {
+                  "name": "1. FC Köln",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Mainz 05",
+                  "price": 1.901
+                },
+                {
+                  "name": "1. FC Köln",
+                  "price": 3.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "Mainz 05",
+                  "price": 1.926
+                },
+                {
+                  "name": "1. FC Köln",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "22b4aef27cc77eeb",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "14c627a0104ace5a45cfa54e2bb274af",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-19T17:30:00Z",
+      "home_team": "RB Leipzig",
+      "away_team": "Borussia Dortmund",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 2.2
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 2.12
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 2.63
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 2.2
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 2.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 2.25
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "06fdd2eaa569dcad",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "0c8578e0a5ed1203acc492511fcc0130",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-20T16:30:00Z",
+      "home_team": "1. FC Union Berlin",
+      "away_team": "TSG Hoffenheim",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 3.8
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 3.65
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.699
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 3.75
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.769
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 4
+                },
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "6703b0bcf4000ff6",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "0e8ce5b913b6bdd23623f42a0a8de703",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Mönchengladbach",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "FC Schalke 04",
+                  "price": 2.15
+                },
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "FC Schalke 04",
+                  "price": 2.07
+                },
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "FC Schalke 04",
+                  "price": 2.12
+                },
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "FC Schalke 04",
+                  "price": 2.23
+                },
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "7cbc6f4192bc77dc",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "7df164999ffcc5584c4b2792b14bf82d",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2026-12-20T14:30:00Z",
+      "home_team": "SC Freiburg",
+      "away_team": "VfB Stuttgart",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.98
+                },
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 3.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:57Z",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.855
+                },
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.952
+                },
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 3.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:06:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:59Z",
+              "outcomes": [
+                {
+                  "name": "SC Freiburg",
+                  "price": 1.971
+                },
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440760158,
+          "stale_seconds": 28.94
+        }
+      ],
+      "canonical_event_id": "29cb3a15a8a97aaa",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "33507c43ecccc5ac6d6817d2d04e3952",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-08T19:30:00Z",
+      "home_team": "Borussia Dortmund",
+      "away_team": "1. FSV Mainz 05",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 1.621
+                },
+                {
+                  "name": "1. FSV Mainz 05",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 1.571
+                },
+                {
+                  "name": "1. FSV Mainz 05",
+                  "price": 4.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "7a0949effb7ee224",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "e34f54a78fac2df509b62a7989062038",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T14:30:00Z",
+      "home_team": "1. FC Köln",
+      "away_team": "SC Freiburg",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Köln",
+                  "price": 2.9
+                },
+                {
+                  "name": "SC Freiburg",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Köln",
+                  "price": 2.92
+                },
+                {
+                  "name": "SC Freiburg",
+                  "price": 2.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "94bc7c694111e3e0",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f57bdb18b496cdeaa472178262be7fe0",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T17:30:00Z",
+      "home_team": "Borussia Mönchengladbach",
+      "away_team": "FC Bayern München",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 7.25
+                },
+                {
+                  "name": "FC Bayern München",
+                  "price": 1.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Borussia Mönchengladbach",
+                  "price": 6.3
+                },
+                {
+                  "name": "FC Bayern München",
+                  "price": 1.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.45
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "dd33cbe97b8ba02b",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "247768f32c9fa003d4bbaafdd24fdd6d",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T14:30:00Z",
+      "home_team": "Eintracht Frankfurt",
+      "away_team": "FC Schalke 04",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 1.621
+                },
+                {
+                  "name": "FC Schalke 04",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Eintracht Frankfurt",
+                  "price": 1.559
+                },
+                {
+                  "name": "FC Schalke 04",
+                  "price": 4.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "7965004dfa6f21bc",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "db5ef091661dc0a14c2a05ff256c9007",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T14:30:00Z",
+      "home_team": "SC Paderborn 07",
+      "away_team": "RB Leipzig",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4.2
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.68
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "SC Paderborn 07",
+                  "price": 4.1
+                },
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.621
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "9174ccca8d866f25",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "43bec9d7c8012cd7acbff20037024c6e",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T14:30:00Z",
+      "home_team": "TSG Hoffenheim",
+      "away_team": "SV 07 Elversberg",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.68
+                },
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "TSG Hoffenheim",
+                  "price": 1.641
+                },
+                {
+                  "name": "SV 07 Elversberg",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "4a27a40fea2262d0",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "218623e786c434f764fe442f600719e1",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-09T14:30:00Z",
+      "home_team": "VfB Stuttgart",
+      "away_team": "FC Augsburg",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 1.82
+                },
+                {
+                  "name": "FC Augsburg",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 1.781
+                },
+                {
+                  "name": "FC Augsburg",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "352ca620cf4cbbfe",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "dcc2118740883e2566eba6988388a36c",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-10T16:30:00Z",
+      "home_team": "Hamburger SV",
+      "away_team": "Bayer 04 Leverkusen",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 5.25
+                },
+                {
+                  "name": "Bayer 04 Leverkusen",
+                  "price": 1.549
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Hamburger SV",
+                  "price": 4.75
+                },
+                {
+                  "name": "Bayer 04 Leverkusen",
+                  "price": 1.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "fd9432747b95638c",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "352c6d503699462024df9ab1a7d87f5e",
+      "sport_key": "soccer_germany_bundesliga",
+      "sport_title": "Bundesliga",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "SV Werder Bremen",
+      "away_team": "1. FC Union Berlin",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "SV Werder Bremen",
+                  "price": 1.667
+                },
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 4.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 0.46
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "SV Werder Bremen",
+                  "price": 1.599
+                },
+                {
+                  "name": "1. FC Union Berlin",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.08
+        }
+      ],
+      "canonical_event_id": "5bcadb13d8b62445",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a0c7f62bb22ee61fa6e8ef66d80e36b3",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "home_team": "1. FC Nürnberg",
+      "away_team": "VfL Osnabrück",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Nürnberg",
+                  "price": 1.82
+                },
+                {
+                  "name": "VfL Osnabrück",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Nürnberg",
+                  "price": 1.645
+                },
+                {
+                  "name": "VfL Osnabrück",
+                  "price": 3.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Nürnberg",
+                  "price": 1.82
+                },
+                {
+                  "name": "VfL Osnabrück",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Nürnberg",
+                  "price": 1.73
+                },
+                {
+                  "name": "VfL Osnabrück",
+                  "price": 4.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "d6d57a3015d52cdd",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "95a043cc06e71893ae6a43a7e989f8bc",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "home_team": "Energie Cottbus",
+      "away_team": "Holstein Kiel",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Energie Cottbus",
+                  "price": 3.5
+                },
+                {
+                  "name": "Holstein Kiel",
+                  "price": 1.952
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "Energie Cottbus",
+                  "price": 3.35
+                },
+                {
+                  "name": "Holstein Kiel",
+                  "price": 1.775
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Energie Cottbus",
+                  "price": 3.35
+                },
+                {
+                  "name": "Holstein Kiel",
+                  "price": 2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "Energie Cottbus",
+                  "price": 3.55
+                },
+                {
+                  "name": "Holstein Kiel",
+                  "price": 1.877
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "51d6cd345e47f38b",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "7df567286341f390e08ca41abba506ce",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-19T12:00:00Z",
+      "home_team": "FC St. Pauli",
+      "away_team": "Hertha BSC",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "FC St. Pauli",
+                  "price": 2.8
+                },
+                {
+                  "name": "Hertha BSC",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "FC St. Pauli",
+                  "price": 2.48
+                },
+                {
+                  "name": "Hertha BSC",
+                  "price": 2.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "FC St. Pauli",
+                  "price": 2.63
+                },
+                {
+                  "name": "Hertha BSC",
+                  "price": 2.43
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "4afe352e72a74a9a",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "7142d7681d52c9e80f6bba6710d4928d",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-19T12:00:00Z",
+      "home_team": "Karlsruher SC",
+      "away_team": "Dynamo Dresden",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Karlsruher SC",
+                  "price": 2.65
+                },
+                {
+                  "name": "Dynamo Dresden",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "Karlsruher SC",
+                  "price": 2.33
+                },
+                {
+                  "name": "Dynamo Dresden",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Karlsruher SC",
+                  "price": 2.62
+                },
+                {
+                  "name": "Dynamo Dresden",
+                  "price": 2.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "Karlsruher SC",
+                  "price": 2.48
+                },
+                {
+                  "name": "Dynamo Dresden",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "eaf1092baa2d24c3",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "ad96cdf9419bc736c008e08f9f394223",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-19T19:30:00Z",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Magdeburg",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "VfL Bochum",
+                  "price": 2.45
+                },
+                {
+                  "name": "1. FC Magdeburg",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "VfL Bochum",
+                  "price": 2.35
+                },
+                {
+                  "name": "1. FC Magdeburg",
+                  "price": 2.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "VfL Bochum",
+                  "price": 2.47
+                },
+                {
+                  "name": "1. FC Magdeburg",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "VfL Bochum",
+                  "price": 2.48
+                },
+                {
+                  "name": "1. FC Magdeburg",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "4793b0a57e118673",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "014c5ca7a7d90362bd40ab052eef2dd6",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-19T12:00:00Z",
+      "home_team": "VfL Wolfsburg",
+      "away_team": "Arminia Bielefeld",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "VfL Wolfsburg",
+                  "price": 1.926
+                },
+                {
+                  "name": "Arminia Bielefeld",
+                  "price": 3.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "VfL Wolfsburg",
+                  "price": 1.73
+                },
+                {
+                  "name": "Arminia Bielefeld",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "VfL Wolfsburg",
+                  "price": 1.971
+                },
+                {
+                  "name": "Arminia Bielefeld",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "VfL Wolfsburg",
+                  "price": 1.82
+                },
+                {
+                  "name": "Arminia Bielefeld",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "ec04e9454e7b5e79",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "c8582cc526431d6f7264e419a5de6121",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "home_team": "1. FC Heidenheim",
+      "away_team": "Eintracht Braunschweig",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Heidenheim",
+                  "price": 1.781
+                },
+                {
+                  "name": "Eintracht Braunschweig",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Heidenheim",
+                  "price": 1.599
+                },
+                {
+                  "name": "Eintracht Braunschweig",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Heidenheim",
+                  "price": 1.8
+                },
+                {
+                  "name": "Eintracht Braunschweig",
+                  "price": 3.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "1. FC Heidenheim",
+                  "price": 1.676
+                },
+                {
+                  "name": "Eintracht Braunschweig",
+                  "price": 4.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "44814c84f3291ef3",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "12d264f7fa937e45d90d6b1989d232bc",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "home_team": "Darmstadt 98",
+      "away_team": "Greuther Fürth",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Darmstadt 98",
+                  "price": 2.4
+                },
+                {
+                  "name": "Greuther Fürth",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "Darmstadt 98",
+                  "price": 2.28
+                },
+                {
+                  "name": "Greuther Fürth",
+                  "price": 2.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Darmstadt 98",
+                  "price": 2.37
+                },
+                {
+                  "name": "Greuther Fürth",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "Darmstadt 98",
+                  "price": 2.4
+                },
+                {
+                  "name": "Greuther Fürth",
+                  "price": 2.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "97e86476bc0550cd",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "8cfc30a3ac34ace26f06cec4a3b3704a",
+      "sport_key": "soccer_germany_bundesliga2",
+      "sport_title": "Bundesliga 2",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-16T17:06:28Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:57Z",
+              "outcomes": [
+                {
+                  "name": "Hannover 96",
+                  "price": 2.15
+                },
+                {
+                  "name": "1. FC Kaiserslautern",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ]
+            }
+          ],
+          "topped_up": true,
+          "last_update_ms": 1797440788640,
+          "stale_seconds": 1.07
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-16T17:06:10Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:06:08Z",
+              "outcomes": [
+                {
+                  "name": "Hannover 96",
+                  "price": 1.971
+                },
+                {
+                  "name": "1. FC Kaiserslautern",
+                  "price": 3.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440770531,
+          "stale_seconds": 19.18
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-16T17:05:45Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:04:44Z",
+              "outcomes": [
+                {
+                  "name": "Hannover 96",
+                  "price": 2.2
+                },
+                {
+                  "name": "1. FC Kaiserslautern",
+                  "price": 3.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440745019,
+          "stale_seconds": 44.69
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-16T17:05:37Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-16T17:05:36Z",
+              "outcomes": [
+                {
+                  "name": "Hannover 96",
+                  "price": 2.1
+                },
+                {
+                  "name": "1. FC Kaiserslautern",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ],
+          "last_update_ms": 1797440737465,
+          "stale_seconds": 52.24
+        }
+      ],
+      "canonical_event_id": "1b8237f686ddda2f",
+      "commence_time_reported": true,
+      "sport_name": "Bundesliga 2",
       "sport_group": "Soccer"
     }
   ],
