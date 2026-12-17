@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T05:43:49.969Z",
+  "generated_at": "2026-12-17T12:54:07.214Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 332,
+    "active_sports": 328,
     "updated_this_run": [
-      "cricket_international_twenty20_matches",
-      "cricket_international_twenty20_matches_grade_b"
+      "soccer_chile_primera_division",
+      "soccer_club_friendlies"
     ],
     "region": "eu",
     "markets": [
@@ -601,11 +601,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_armenia_premier_league",
-      "name": "Armenia Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_aruba_division_di_honor",
       "name": "Aruba Division Di Honor",
       "group": "Soccer"
@@ -698,6 +693,11 @@
     {
       "key": "soccer_bundesliga_3",
       "name": "Bundesliga 3",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_caf_champions_league",
+      "name": "Caf Champions League",
       "group": "Soccer"
     },
     {
@@ -916,6 +916,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_friendlies_u20",
+      "name": "Friendlies U20",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_gambia_division_2",
       "name": "Gambia Division 2",
       "group": "Soccer"
@@ -971,11 +976,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_india_delhi_senior_division",
-      "name": "India Delhi Senior Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_india_guwahati_premier_league",
       "name": "India Guwahati Premier League",
       "group": "Soccer"
@@ -983,11 +983,6 @@
     {
       "key": "soccer_india_i_league",
       "name": "India I League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_india_mumbai_elite_division",
-      "name": "India Mumbai Elite Division",
       "group": "Soccer"
     },
     {
@@ -1046,6 +1041,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_israel_liga_bet_north_south",
+      "name": "Israel Liga Bet North South",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_israel_liga_leumit",
       "name": "Israel Liga Leumit",
       "group": "Soccer"
@@ -1101,6 +1101,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_league_u19",
+      "name": "League U19",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_lebanon_premier_league",
       "name": "Lebanon Premier League",
       "group": "Soccer"
@@ -1128,11 +1133,6 @@
     {
       "key": "soccer_ligue_2",
       "name": "Ligue 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_malawi_premiership",
-      "name": "Malawi Premiership",
       "group": "Soccer"
     },
     {
@@ -1168,11 +1168,6 @@
     {
       "key": "soccer_myanmar_league_women",
       "name": "Myanmar League Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_national_league",
-      "name": "Myanmar National League",
       "group": "Soccer"
     },
     {
@@ -1401,11 +1396,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_division_2",
-      "name": "Thailand Division 2",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_thailand_fa_cup",
       "name": "Thailand FA Cup",
       "group": "Soccer"
@@ -1561,11 +1551,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_singapore_sgp_q",
-      "name": "ITF M15 Singapore Sgp Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m25_monastir_tun",
       "name": "ITF M25 Monastir TUN",
       "group": "Tennis"
@@ -1608,11 +1593,6 @@
     {
       "key": "tennis_itf_w15_hua_hin_tha",
       "name": "ITF W15 Hua Hin THA",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_hua_hin_tha_q",
-      "name": "ITF W15 Hua Hin THA Q",
       "group": "Tennis"
     },
     {
