@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T21:59:22.791Z",
+  "generated_at": "2026-12-18T05:12:11.090Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 320,
+    "active_sports": 323,
     "updated_this_run": [
-      "soccer_chile_campeonato",
-      "soccer_china_superleague"
+      "cricket_ilt20",
+      "cricket_international"
     ],
     "region": "eu",
     "markets": [
@@ -581,13 +581,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_angola_girabola",
-      "name": "Angola Girabola",
+      "key": "soccer_algeria_2nd_division",
+      "name": "Algeria 2nd Division",
       "group": "Soccer"
     },
     {
-      "key": "soccer_antigua_and_barbuda_premier_division",
-      "name": "Antigua and Barbuda Premier Division",
+      "key": "soccer_angola_girabola",
+      "name": "Angola Girabola",
       "group": "Soccer"
     },
     {
@@ -603,11 +603,6 @@
     {
       "key": "soccer_argentina_trofeo_de_campeones_de_la_liga_profesional",
       "name": "Argentina Trofeo de Campeones de La Liga Profesional",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_aruba_division_di_honor",
-      "name": "Aruba Division Di Honor",
       "group": "Soccer"
     },
     {
@@ -638,6 +633,11 @@
     {
       "key": "soccer_bahrain_2nd_division",
       "name": "Bahrain 2nd Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_bahrain_kings_cup",
+      "name": "Bahrain Kings Cup",
       "group": "Soccer"
     },
     {
@@ -676,6 +676,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_botswana_premier_league",
+      "name": "Botswana Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_brazil_women_leagues",
       "name": "Brazil Women Leagues",
       "group": "Soccer"
@@ -701,6 +706,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_burkina_faso_superdivision",
+      "name": "Burkina Faso Superdivision",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_caf_champions_league",
       "name": "Caf Champions League",
       "group": "Soccer"
@@ -723,11 +733,6 @@
     {
       "key": "soccer_cameroon_national_championship",
       "name": "Cameroon National Championship",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_chile_primera_division",
-      "name": "Chile Primera Division",
       "group": "Soccer"
     },
     {
@@ -798,6 +803,11 @@
     {
       "key": "soccer_egypt_premier_league",
       "name": "Egypt Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_el_salvador_primera_division",
+      "name": "El Salvador Primera Division",
       "group": "Soccer"
     },
     {
@@ -963,6 +973,11 @@
     {
       "key": "soccer_honduras_liga_nacional",
       "name": "Honduras Liga Nacional",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_honduras_reserve_league",
+      "name": "Honduras Reserve League",
       "group": "Soccer"
     },
     {
@@ -1301,6 +1316,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_serie_d",
+      "name": "Serie D",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_sierra_leone_premier_league",
       "name": "Sierra Leone Premier League",
       "group": "Soccer"
@@ -1401,6 +1421,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uae_u21_league",
+      "name": "UAE U21 League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uae_youth_league_u19",
       "name": "UAE Youth League U19",
       "group": "Soccer"
@@ -1496,11 +1521,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_lima_per_q",
-      "name": "ITF M15 Lima Per Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_monastir_tun",
       "name": "ITF M15 Monastir TUN",
       "group": "Tennis"
@@ -1593,11 +1613,6 @@
     {
       "key": "tennis_itf_w50_punta_cana_dom",
       "name": "ITF W50 Punta Cana Dom",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w50_punta_cana_dom_q",
-      "name": "ITF W50 Punta Cana Dom Q",
       "group": "Tennis"
     },
     {
