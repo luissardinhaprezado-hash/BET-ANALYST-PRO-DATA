@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T12:34:43.107Z",
+  "generated_at": "2026-12-18T21:53:58.713Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 340,
+    "active_sports": 329,
     "updated_this_run": [
-      "soccer_euro_league_2026",
-      "soccer_fifa_intercontinental_cup"
+      "soccer_women_uefa_champions_league",
+      "soccer_zambia_super_league"
     ],
     "region": "eu",
     "markets": [
@@ -516,11 +516,6 @@
       "group": "Cricket"
     },
     {
-      "key": "cricket_international_twenty20_matches",
-      "name": "International Twenty20 Matches",
-      "group": "Cricket"
-    },
-    {
       "key": "cricket_international_twenty20_matches_grade_b",
       "name": "International Twenty20 Matches Grade B",
       "group": "Cricket"
@@ -566,6 +561,11 @@
       "group": "Other"
     },
     {
+      "key": "soccer_afc_champions_league_elite",
+      "name": "AFC Champions League Elite",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_alan_turvey_trophy",
       "name": "Alan Turvey Trophy",
       "group": "Soccer"
@@ -591,6 +591,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_argentina_primera_b_metropolitana",
+      "name": "Argentina Primera B Metropolitana",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_argentina_primera_division_reserves",
       "name": "Argentina Primera Division Reserves",
       "group": "Soccer"
@@ -603,6 +608,11 @@
     {
       "key": "soccer_argentina_trofeo_de_campeones_de_la_liga_profesional",
       "name": "Argentina Trofeo de Campeones de La Liga Profesional",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_aruba_division_di_honor",
+      "name": "Aruba Division Di Honor",
       "group": "Soccer"
     },
     {
@@ -631,11 +641,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bahrain_2nd_division",
-      "name": "Bahrain 2nd Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_bahrain_kings_cup",
       "name": "Bahrain Kings Cup",
       "group": "Soccer"
@@ -643,11 +648,6 @@
     {
       "key": "soccer_bahrain_super_cup",
       "name": "Bahrain Super Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_bangladesh_federation_cup",
-      "name": "Bangladesh Federation Cup",
       "group": "Soccer"
     },
     {
@@ -688,11 +688,6 @@
     {
       "key": "soccer_brazil_women_leagues",
       "name": "Brazil Women Leagues",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_bulgaria_cup",
-      "name": "Bulgaria Cup",
       "group": "Soccer"
     },
     {
@@ -821,6 +816,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_el_salvador_reserve_league",
+      "name": "El Salvador Reserve League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_development_league",
       "name": "England Development League",
       "group": "Soccer"
@@ -843,11 +843,6 @@
     {
       "key": "soccer_england_fa_wsl_cup",
       "name": "England FA Wsl Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_league",
-      "name": "England Isthmian League",
       "group": "Soccer"
     },
     {
@@ -898,21 +893,6 @@
     {
       "key": "soccer_england_premier_league_2",
       "name": "England Premier League 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_premier_league_cup_u21",
-      "name": "England Premier League Cup U21",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_southern_central_league",
-      "name": "England Southern Central League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_southern_league_division_one_central",
-      "name": "England Southern League Division One Central",
       "group": "Soccer"
     },
     {
@@ -1008,11 +988,6 @@
     {
       "key": "soccer_india_guwahati_premier_league",
       "name": "India Guwahati Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_india_i_league",
-      "name": "India I League",
       "group": "Soccer"
     },
     {
@@ -1136,6 +1111,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_lebanon_premier_league",
+      "name": "Lebanon Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_leinster_senior_league",
       "name": "Leinster Senior League",
       "group": "Soccer"
@@ -1143,11 +1123,6 @@
     {
       "key": "soccer_liberia_premier_league",
       "name": "Liberia Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_liberia_second_division",
-      "name": "Liberia Second Division",
       "group": "Soccer"
     },
     {
@@ -1191,13 +1166,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_netherlands_derde_divisie",
-      "name": "Netherlands Derde Divisie",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_netherlands_eredivisie_u19",
-      "name": "Netherlands Eredivisie U19",
+      "key": "soccer_myanmar_national_league",
+      "name": "Myanmar National League",
       "group": "Soccer"
     },
     {
@@ -1208,11 +1178,6 @@
     {
       "key": "soccer_netherlands_knvb_cup",
       "name": "Netherlands Knvb Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_netherlands_u21",
-      "name": "Netherlands U21",
       "group": "Soccer"
     },
     {
@@ -1311,18 +1276,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_romania_liga_2",
-      "name": "Romania Liga 2",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_rwanda_national_league",
       "name": "Rwanda National League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_san_marino_coppa_titano",
-      "name": "San Marino Coppa Titano",
       "group": "Soccer"
     },
     {
@@ -1331,13 +1286,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_saudi_arabia_division_2",
-      "name": "Saudi Arabia Division 2",
+      "key": "soccer_saudi_arabia_professional_league",
+      "name": "Saudi Arabia Professional League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_saudi_arabia_professional_league",
-      "name": "Saudi Arabia Professional League",
+      "key": "soccer_saudi_arabia_super_cup",
+      "name": "Saudi Arabia Super Cup",
       "group": "Soccer"
     },
     {
@@ -1436,6 +1391,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_taiwan_mulan_league",
+      "name": "Taiwan Mulan League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_tanzania_first_division",
       "name": "Tanzania First Division",
       "group": "Soccer"
@@ -1466,11 +1426,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_tunisia_2nd_league",
-      "name": "Tunisia 2nd League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
       "group": "Soccer"
@@ -1493,6 +1448,11 @@
     {
       "key": "soccer_turkey_u19_league",
       "name": "Turkey U19 League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_uae_arabian_gulf_league",
+      "name": "UAE Arabian Gulf League",
       "group": "Soccer"
     },
     {
@@ -1621,11 +1581,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_santiago_chi_q",
-      "name": "ITF M15 Santiago CHI Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_singapore_sgp",
       "name": "ITF M15 Singapore Sgp",
       "group": "Tennis"
@@ -1633,11 +1588,6 @@
     {
       "key": "tennis_itf_m25_monastir_tun",
       "name": "ITF M25 Monastir TUN",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_m25_monastir_tun_q",
-      "name": "ITF M25 Monastir TUN Q",
       "group": "Tennis"
     },
     {
@@ -1673,11 +1623,6 @@
     {
       "key": "tennis_itf_w15_mogi_das_cruzes_bra",
       "name": "ITF W15 Mogi Das Cruzes BRA",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_mogi_das_cruzes_bra_q",
-      "name": "ITF W15 Mogi Das Cruzes BRA Q",
       "group": "Tennis"
     },
     {
