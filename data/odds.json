@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T05:01:27.157Z",
+  "generated_at": "2026-12-19T11:55:44.627Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 346,
+    "active_sports": 345,
     "updated_this_run": [
-      "esports_csgo",
-      "esports_cs2"
+      "soccer_el_salvador_primera_division",
+      "soccer_el_salvador_reserve_league"
     ],
     "region": "eu",
     "markets": [
@@ -611,6 +611,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_argentina_womens_league",
+      "name": "Argentina Womens League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_aruba_division_di_honor",
       "name": "Aruba Division Di Honor",
       "group": "Soccer"
@@ -718,11 +723,6 @@
     {
       "key": "soccer_caf_confederations_cup",
       "name": "Caf Confederations Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_cambodia_cup",
-      "name": "Cambodia Cup",
       "group": "Soccer"
     },
     {
@@ -1071,11 +1071,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iraq_first_division",
-      "name": "Iraq First Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_iraq_league_u21",
       "name": "Iraq League U21",
       "group": "Soccer"
@@ -1191,6 +1186,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_malta_fa_trophy",
+      "name": "Malta FA Trophy",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_mauritania_premier_league",
       "name": "Mauritania Premier League",
       "group": "Soccer"
@@ -1208,11 +1208,6 @@
     {
       "key": "soccer_morocco_botola_pro",
       "name": "Morocco Botola Pro",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_league_women",
-      "name": "Myanmar League Women",
       "group": "Soccer"
     },
     {
@@ -1351,6 +1346,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_saudi_arabia_division_2",
+      "name": "Saudi Arabia Division 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_saudi_arabia_professional_league",
       "name": "Saudi Arabia Professional League",
       "group": "Soccer"
@@ -1446,6 +1446,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_suriname_major_league",
+      "name": "Suriname Major League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_switzerland_challenge_league",
       "name": "Switzerland Challenge League",
       "group": "Soccer"
@@ -1503,11 +1508,6 @@
     {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_1st_league",
-      "name": "Turkey 1st League",
       "group": "Soccer"
     },
     {
@@ -1688,11 +1688,6 @@
     {
       "key": "tennis_itf_w15_antalya_tur",
       "name": "ITF W15 Antalya TUR",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_antalya_tur_q",
-      "name": "ITF W15 Antalya TUR Q",
       "group": "Tennis"
     },
     {
