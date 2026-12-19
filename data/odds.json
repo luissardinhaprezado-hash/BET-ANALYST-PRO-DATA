@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T16:57:57.396Z",
+  "generated_at": "2026-12-19T21:12:28.505Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 335,
+    "active_sports": 324,
     "updated_this_run": [
-      "soccer_turkey_tff_first_league",
-      "soccer_turkey_tff_second_league"
+      "soccer_portugal_segunda_liga",
+      "soccer_portugal_taca_de_portugal"
     ],
     "region": "eu",
     "markets": [
@@ -566,11 +566,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_alan_turvey_trophy",
-      "name": "Alan Turvey Trophy",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_albania_super_league",
       "name": "Albania Super League",
       "group": "Soccer"
@@ -658,11 +653,6 @@
     {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_belgium_first_amateur_division",
-      "name": "Belgium First Amateur Division",
       "group": "Soccer"
     },
     {
@@ -761,18 +751,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_copa_de_catalunya",
-      "name": "Copa de Catalunya",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_copa_del_rey",
       "name": "Copa Del Rey",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_coppa_italia",
-      "name": "Coppa Italia",
       "group": "Soccer"
     },
     {
@@ -791,18 +771,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_cyprus_cup",
-      "name": "Cyprus Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_cyprus_division_1",
       "name": "Cyprus Division 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_division_de_honor_juvenil",
-      "name": "Division de Honor Juvenil",
       "group": "Soccer"
     },
     {
@@ -851,16 +821,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_england_fa_wsl_cup",
-      "name": "England FA Wsl Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_league_division_one_south_central",
-      "name": "England Isthmian League Division One South Central",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_england_isthmian_premier_division",
       "name": "England Isthmian Premier Division",
       "group": "Soccer"
@@ -888,11 +848,6 @@
     {
       "key": "soccer_england_national_league_south",
       "name": "England National League South",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_northern_league_division_one",
-      "name": "England Northern League Division One",
       "group": "Soccer"
     },
     {
@@ -993,6 +948,16 @@
     {
       "key": "soccer_honduras_reserve_league",
       "name": "Honduras Reserve League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_hong_kong_1st_division",
+      "name": "Hong Kong 1st Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_hong_kong_2nd_division",
+      "name": "Hong Kong 2nd Division",
       "group": "Soccer"
     },
     {
@@ -1176,11 +1141,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_mauritania_premier_league",
-      "name": "Mauritania Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mexico_liga_mx_femenil",
       "name": "Mexico Liga Mx Femenil",
       "group": "Soccer"
@@ -1233,11 +1193,6 @@
     {
       "key": "soccer_nir_ifa_premiership",
       "name": "Nir Ifa Premiership",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_nir_league_cup",
-      "name": "Nir League Cup",
       "group": "Soccer"
     },
     {
@@ -1393,11 +1348,6 @@
     {
       "key": "soccer_spain_copa_de_la_reina",
       "name": "Spain Copa de La Reina",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_spain_primera_division",
-      "name": "Spain Primera Division",
       "group": "Soccer"
     },
     {
@@ -1558,11 +1508,6 @@
     {
       "key": "soccer_wales_premier_league",
       "name": "Wales Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_women_uefa_champions_league",
-      "name": "Women UEFA Champions League",
       "group": "Soccer"
     },
     {
