@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T17:15:27.712Z",
+  "generated_at": "2026-12-20T21:29:56.870Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 334,
+    "active_sports": 332,
     "updated_this_run": [
-      "soccer_bolivia_professional_football_league",
-      "soccer_bosnia_herzegovina_premier_liga"
+      "soccer_botswana_premier_league",
+      "soccer_brazil_supercopa_do_brasil"
     ],
     "region": "eu",
     "markets": [
@@ -751,11 +751,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_copa_del_rey",
-      "name": "Copa Del Rey",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_costa_rica_primera_division_women",
       "name": "Costa Rica Primera Division Women",
       "group": "Soccer"
@@ -1021,6 +1016,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_indonesia_liga_3",
+      "name": "Indonesia Liga 3",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_iran_pro_league",
       "name": "Iran Pro League",
       "group": "Soccer"
@@ -1116,11 +1116,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_leinster_senior_league",
-      "name": "Leinster Senior League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_liberia_premier_league",
       "name": "Liberia Premier League",
       "group": "Soccer"
@@ -1176,6 +1171,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_myanmar_league_women",
+      "name": "Myanmar League Women",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_myanmar_national_league",
       "name": "Myanmar National League",
       "group": "Soccer"
@@ -1183,11 +1183,6 @@
     {
       "key": "soccer_netherlands_eredivisie_women",
       "name": "Netherlands Eredivisie Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_netherlands_knvb_cup",
-      "name": "Netherlands Knvb Cup",
       "group": "Soccer"
     },
     {
@@ -1253,11 +1248,6 @@
     {
       "key": "soccer_portugal_segunda_liga",
       "name": "Portugal Segunda Liga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_portugal_taca_de_portugal",
-      "name": "Portugal Taca de Portugal",
       "group": "Soccer"
     },
     {
