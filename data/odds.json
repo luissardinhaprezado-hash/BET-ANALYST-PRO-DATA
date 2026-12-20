@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T21:12:28.505Z",
+  "generated_at": "2026-12-20T04:52:04.023Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 324,
+    "active_sports": 329,
     "updated_this_run": [
-      "soccer_portugal_segunda_liga",
-      "soccer_portugal_taca_de_portugal"
+      "tennis_itf_m15_lima_per",
+      "tennis_itf_m15_monastir_tun"
     ],
     "region": "eu",
     "markets": [
@@ -686,8 +686,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_brazil_women_leagues",
-      "name": "Brazil Women Leagues",
+      "key": "soccer_brazil_women_cups",
+      "name": "Brazil Women Cups",
       "group": "Soccer"
     },
     {
@@ -771,8 +771,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_croatia_league_u19",
+      "name": "Croatia League U19",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_cyprus_division_1",
       "name": "Cyprus Division 1",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_division_de_honor_juvenil",
+      "name": "Division de Honor Juvenil",
       "group": "Soccer"
     },
     {
@@ -793,6 +803,11 @@
     {
       "key": "soccer_el_salvador_reserve_league",
       "name": "El Salvador Reserve League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_championship_women",
+      "name": "England Championship Women",
       "group": "Soccer"
     },
     {
@@ -911,6 +926,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ghana_premier_league",
+      "name": "Ghana Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_global_cup_2026",
       "name": "Global Cup 2026",
       "group": "Soccer"
@@ -978,11 +998,6 @@
     {
       "key": "soccer_india_super_league",
       "name": "India Super League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_india_u21_development_league",
-      "name": "India U21 Development League",
       "group": "Soccer"
     },
     {
@@ -1301,6 +1316,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_scotland_premier_league",
+      "name": "Scotland Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_segunda",
       "name": "Segunda",
       "group": "Soccer"
@@ -1543,6 +1563,11 @@
     {
       "key": "tennis_itf_m15_antalya_tur",
       "name": "ITF M15 Antalya TUR",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_m15_bali_ina_q",
+      "name": "ITF M15 Bali Ina Q",
       "group": "Tennis"
     },
     {
