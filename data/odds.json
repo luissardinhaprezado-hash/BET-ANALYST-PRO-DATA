@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T21:29:56.870Z",
+  "generated_at": "2026-12-21T05:27:05.945Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 332,
+    "active_sports": 336,
     "updated_this_run": [
-      "soccer_botswana_premier_league",
-      "soccer_brazil_supercopa_do_brasil"
+      "soccer_club_friendlies",
+      "soccer_colombia_cup"
     ],
     "region": "eu",
     "markets": [
@@ -751,11 +751,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_costa_rica_primera_division_women",
-      "name": "Costa Rica Primera Division Women",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_coupe_de_france",
       "name": "Coupe de France",
       "group": "Soccer"
@@ -896,6 +891,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ethiopia_higher_league",
+      "name": "Ethiopia Higher League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_ethiopia_premier_league",
       "name": "Ethiopia Premier League",
       "group": "Soccer"
@@ -923,6 +923,11 @@
     {
       "key": "soccer_germany_bundesliga_2",
       "name": "Germany Bundesliga 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ghana_division_one",
+      "name": "Ghana Division One",
       "group": "Soccer"
     },
     {
@@ -1461,6 +1466,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_tunisia_2nd_league",
+      "name": "Tunisia 2nd League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
       "group": "Soccer"
@@ -1523,6 +1533,11 @@
     {
       "key": "soccer_uganda_premier_league",
       "name": "Uganda Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_uganda_super_league",
+      "name": "Uganda Super League",
       "group": "Soccer"
     },
     {
@@ -1653,6 +1668,11 @@
     {
       "key": "tennis_itf_w35_lima_per",
       "name": "ITF W35 Lima Per",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w35_pune_ind_q",
+      "name": "ITF W35 Pune IND Q",
       "group": "Tennis"
     },
     {
