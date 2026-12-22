@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T14:59:46.304Z",
+  "generated_at": "2026-12-22T00:27:53.893Z",
   "source": "ParlayAPI",
   "coverage": {
     "active_sports": 333,
     "updated_this_run": [
-      "soccer_uganda_premier_league",
-      "soccer_uganda_super_league"
+      "soccer_wales_faw_championship",
+      "soccer_wales_premier_league"
     ],
     "region": "eu",
     "markets": [
@@ -641,6 +641,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_bangladesh_federation_cup",
+      "name": "Bangladesh Federation Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
       "group": "Soccer"
@@ -1001,6 +1006,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_india_mumbai_elite_division",
+      "name": "India Mumbai Elite Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_india_super_league",
       "name": "India Super League",
       "group": "Soccer"
@@ -1111,11 +1121,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kuwait_premier_league",
-      "name": "Kuwait Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_league_u19",
       "name": "League U19",
       "group": "Soccer"
@@ -1123,11 +1128,6 @@
     {
       "key": "soccer_lebanon_premier_league",
       "name": "Lebanon Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_liberia_premier_league",
-      "name": "Liberia Premier League",
       "group": "Soccer"
     },
     {
@@ -1153,11 +1153,6 @@
     {
       "key": "soccer_maldives_premier_league",
       "name": "Maldives Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_mali_premier_division",
-      "name": "Mali Premier Division",
       "group": "Soccer"
     },
     {
@@ -1228,6 +1223,11 @@
     {
       "key": "soccer_northern_ireland_championship",
       "name": "Northern Ireland Championship",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_northern_ireland_nifl_development_league",
+      "name": "Northern Ireland Nifl Development League",
       "group": "Soccer"
     },
     {
@@ -1456,11 +1456,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_trinidad_tobago_pro_league",
-      "name": "Trinidad Tobago Pro League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_tunisia_2nd_league",
       "name": "Tunisia 2nd League",
       "group": "Soccer"
@@ -1468,6 +1463,11 @@
     {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_turkey_cup",
+      "name": "Turkey Cup",
       "group": "Soccer"
     },
     {
