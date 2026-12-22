@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T13:53:45.391Z",
+  "generated_at": "2026-12-22T22:59:02.485Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 343,
+    "active_sports": 327,
     "updated_this_run": [
-      "soccer_australia_a_league",
-      "soccer_australia_a_league_women"
+      "soccer_brazil_campeonato",
+      "soccer_brazil_serie_b"
     ],
     "region": "eu",
     "markets": [
@@ -516,6 +516,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_international_twenty20_matches",
+      "name": "International Twenty20 Matches",
+      "group": "Cricket"
+    },
+    {
       "key": "cricket_international_twenty20_matches_grade_b",
       "name": "International Twenty20 Matches Grade B",
       "group": "Cricket"
@@ -523,11 +528,6 @@
     {
       "key": "cricket_odi",
       "name": "ODI",
-      "group": "Cricket"
-    },
-    {
-      "key": "cricket_one_day_internationals",
-      "name": "One Day Internationals",
       "group": "Cricket"
     },
     {
@@ -596,23 +596,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_argentina_primera_nacional",
-      "name": "Argentina Primera Nacional",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_argentina_regional",
       "name": "Argentina Regional",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_argentina_trofeo_de_campeones_de_la_liga_profesional",
-      "name": "Argentina Trofeo de Campeones de La Liga Profesional",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_argentina_womens_league",
-      "name": "Argentina Womens League",
       "group": "Soccer"
     },
     {
@@ -656,11 +641,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_belgium_super_league",
-      "name": "Belgium Super League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_bolivia_professional_football_league",
       "name": "Bolivia Professional Football League",
       "group": "Soccer"
@@ -668,11 +648,6 @@
     {
       "key": "soccer_bosnia_herzegovina_premier_liga",
       "name": "Bosnia Herzegovina Premier Liga",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_botswana_premier_league",
-      "name": "Botswana Premier League",
       "group": "Soccer"
     },
     {
@@ -846,11 +821,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_england_isthmian_premier_division",
-      "name": "England Isthmian Premier Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_england_league_one",
       "name": "England League One",
       "group": "Soccer"
@@ -863,21 +833,6 @@
     {
       "key": "soccer_england_national_league",
       "name": "England National League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_national_league_north",
-      "name": "England National League North",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_national_league_south",
-      "name": "England National League South",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_northern_premier_league",
-      "name": "England Northern Premier League",
       "group": "Soccer"
     },
     {
@@ -928,11 +883,6 @@
     {
       "key": "soccer_euro_league_2026",
       "name": "Euro League 2026",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_france_division_1_women",
-      "name": "France Division 1 Women",
       "group": "Soccer"
     },
     {
@@ -1086,11 +1036,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_liga_bet_north_south",
-      "name": "Israel Liga Bet North South",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_israel_liga_leumit",
       "name": "Israel Liga Leumit",
       "group": "Soccer"
@@ -1133,11 +1078,6 @@
     {
       "key": "soccer_japan_football_league",
       "name": "Japan Football League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_jordan_jordan_cup",
-      "name": "Jordan Jordan Cup",
       "group": "Soccer"
     },
     {
@@ -1236,11 +1176,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_netherlands_tweede_divisie",
-      "name": "Netherlands Tweede Divisie",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_nicaragua_primera_division",
       "name": "Nicaragua Primera Division",
       "group": "Soccer"
@@ -1248,16 +1183,6 @@
     {
       "key": "soccer_nigeria_premier_league",
       "name": "Nigeria Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_nir_ifa_premiership",
-      "name": "Nir Ifa Premiership",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_northern_ireland_championship",
-      "name": "Northern Ireland Championship",
       "group": "Soccer"
     },
     {
@@ -1456,11 +1381,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_switzerland_challenge_league",
-      "name": "Switzerland Challenge League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_switzerland_super_league",
       "name": "Switzerland Super League",
       "group": "Soccer"
@@ -1566,13 +1486,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_vietnam_v_league",
-      "name": "Vietnam V League",
+      "key": "soccer_vietnam_championship_u19",
+      "name": "Vietnam Championship U19",
       "group": "Soccer"
     },
     {
-      "key": "soccer_wales_faw_championship",
-      "name": "Wales Faw Championship",
+      "key": "soccer_vietnam_v_league",
+      "name": "Vietnam V League",
       "group": "Soccer"
     },
     {
@@ -3105,47 +3025,6 @@
       "canonical_event_id": "f11ea8d12183e57d",
       "commence_time_reported": true,
       "sport_name": "Czech Republic First Liga",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "47abc6b5a0ba4f99f3fb211402b5b864",
-      "sport_key": "soccer_brazil_campeonato",
-      "sport_title": "Brazil Serie A",
-      "commence_time": "2026-11-05T22:30:00Z",
-      "home_team": "Palmeiras",
-      "away_team": "Remo",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-04T20:39:50Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-04T20:39:50Z",
-              "outcomes": [
-                {
-                  "name": "Palmeiras",
-                  "price": 1.215
-                },
-                {
-                  "name": "Remo",
-                  "price": 12.52
-                },
-                {
-                  "name": "Draw",
-                  "price": 6.89
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793824790000,
-          "stale_seconds": 10677.46
-        }
-      ],
-      "canonical_event_id": "ea38be2f7ffd0b2b",
-      "commence_time_reported": true,
-      "sport_name": "Brazil Serie A",
       "sport_group": "Soccer"
     },
     {
