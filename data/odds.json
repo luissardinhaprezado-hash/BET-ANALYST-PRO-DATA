@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T22:59:02.485Z",
+  "generated_at": "2026-12-23T05:53:04.078Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 327,
+    "active_sports": 321,
     "updated_this_run": [
-      "soccer_brazil_campeonato",
-      "soccer_brazil_serie_b"
+      "soccer_iraq_iraqi_stars_league",
+      "soccer_israel_liga_leumit"
     ],
     "region": "eu",
     "markets": [
@@ -721,11 +721,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_colombia_cup",
-      "name": "Colombia Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_costa_rica_primera_division_women",
       "name": "Costa Rica Primera Division Women",
       "group": "Soccer"
@@ -778,11 +773,6 @@
     {
       "key": "soccer_egypt_premier_league",
       "name": "Egypt Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_el_salvador_primera_division",
-      "name": "El Salvador Primera Division",
       "group": "Soccer"
     },
     {
@@ -951,11 +941,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_honduras_liga_nacional",
-      "name": "Honduras Liga Nacional",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_honduras_reserve_league",
       "name": "Honduras Reserve League",
       "group": "Soccer"
@@ -973,6 +958,11 @@
     {
       "key": "soccer_hong_kong_premier_league",
       "name": "Hong Kong Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_hong_kong_premier_league_u22",
+      "name": "Hong Kong Premier League U22",
       "group": "Soccer"
     },
     {
@@ -1031,6 +1021,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_iraq_first_division",
+      "name": "Iraq First Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_iraq_iraqi_stars_league",
       "name": "Iraq Iraqi Stars League",
       "group": "Soccer"
@@ -1076,8 +1071,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_japan_football_league",
-      "name": "Japan Football League",
+      "key": "soccer_japan_university_championship",
+      "name": "Japan University Championship",
       "group": "Soccer"
     },
     {
@@ -1173,11 +1168,6 @@
     {
       "key": "soccer_netherlands_eredivisie_women",
       "name": "Netherlands Eredivisie Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_nicaragua_primera_division",
-      "name": "Nicaragua Primera Division",
       "group": "Soccer"
     },
     {
@@ -1566,11 +1556,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_singapore_sgp",
-      "name": "ITF M15 Singapore Sgp",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m25_monastir_tun",
       "name": "ITF M25 Monastir TUN",
       "group": "Tennis"
@@ -1581,11 +1566,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m25_tauranga_nzl",
-      "name": "ITF M25 Tauranga Nzl",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_w15_antalya_tur",
       "name": "ITF W15 Antalya TUR",
       "group": "Tennis"
@@ -1593,11 +1573,6 @@
     {
       "key": "tennis_itf_w15_antalya_tur_q",
       "name": "ITF W15 Antalya TUR Q",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_hua_hin_tha",
-      "name": "ITF W15 Hua Hin THA",
       "group": "Tennis"
     },
     {
@@ -1633,11 +1608,6 @@
     {
       "key": "tennis_itf_w50_punta_cana_dom",
       "name": "ITF W50 Punta Cana Dom",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w50_tauranga_nzl",
-      "name": "ITF W50 Tauranga Nzl",
       "group": "Tennis"
     },
     {
