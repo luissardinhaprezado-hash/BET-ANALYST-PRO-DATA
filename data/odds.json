@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T05:56:59.465Z",
+  "generated_at": "2026-12-24T13:43:47.825Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 266,
+    "active_sports": 265,
     "updated_this_run": [
-      "soccer_turkey_super_league_women",
-      "soccer_turkey_tff_first_league"
+      "soccer_saudi_professional_league",
+      "soccer_scotland_championship"
     ],
     "region": "eu",
     "markets": [
@@ -491,16 +491,6 @@
       "group": "Cricket"
     },
     {
-      "key": "cricket_international",
-      "name": "International",
-      "group": "Cricket"
-    },
-    {
-      "key": "cricket_international_icc_cricket_world_cup_qualifiers",
-      "name": "International Icc Cricket World Cup Qualifiers",
-      "group": "Cricket"
-    },
-    {
       "key": "cricket_international_t20",
       "name": "International T20",
       "group": "Cricket"
@@ -656,6 +646,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_cambodia_premier_league",
+      "name": "Cambodia Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_cameroon_elite_one",
       "name": "Cameroon Elite One",
       "group": "Soccer"
@@ -736,6 +731,21 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_national_league",
+      "name": "England National League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_national_league_north",
+      "name": "England National League North",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_national_league_south",
+      "name": "England National League South",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_premier_league_2",
       "name": "England Premier League 2",
       "group": "Soccer"
@@ -811,8 +821,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_greece_super_league_2",
-      "name": "Greece Super League 2",
+      "key": "soccer_hong_kong_canbo_senior_shield",
+      "name": "Hong Kong Canbo Senior Shield",
       "group": "Soccer"
     },
     {
@@ -823,11 +833,6 @@
     {
       "key": "soccer_india_delhi_senior_division",
       "name": "India Delhi Senior Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_india_i_league",
-      "name": "India I League",
       "group": "Soccer"
     },
     {
@@ -856,11 +861,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_indonesia_liga_3",
-      "name": "Indonesia Liga 3",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_iran_azadegan_league",
       "name": "Iran Azadegan League",
       "group": "Soccer"
@@ -883,6 +883,11 @@
     {
       "key": "soccer_iraq_league_u21",
       "name": "Iraq League U21",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_israel_league_u19",
+      "name": "Israel League U19",
       "group": "Soccer"
     },
     {
@@ -941,16 +946,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kenya_premier_league",
-      "name": "Kenya Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_kenya_super_league",
-      "name": "Kenya Super League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_kuwait_prince_emir_cup",
       "name": "Kuwait Prince Emir Cup",
       "group": "Soccer"
@@ -981,8 +976,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_maldives_premier_league",
-      "name": "Maldives Premier League",
+      "key": "soccer_mali_premier_division",
+      "name": "Mali Premier Division",
       "group": "Soccer"
     },
     {
@@ -1013,11 +1008,6 @@
     {
       "key": "soccer_myanmar_league_women",
       "name": "Myanmar League Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_national_league",
-      "name": "Myanmar National League",
       "group": "Soccer"
     },
     {
@@ -1063,11 +1053,6 @@
     {
       "key": "soccer_premier_league_international_cup",
       "name": "Premier League International Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_primavera_championship",
-      "name": "Primavera Championship",
       "group": "Soccer"
     },
     {
@@ -1171,6 +1156,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_taiwan_mulan_league",
+      "name": "Taiwan Mulan League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_tanzania_premier_league",
       "name": "Tanzania Premier League",
       "group": "Soccer"
@@ -1236,6 +1226,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uae_youth_league_u19",
+      "name": "UAE Youth League U19",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uefa_conference_league",
       "name": "UEFA Conference League",
       "group": "Soccer"
@@ -1256,11 +1251,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_uganda_super_league",
-      "name": "Uganda Super League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_vietnam_championship_u19",
       "name": "Vietnam Championship U19",
       "group": "Soccer"
@@ -1271,6 +1261,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_wales_faw_championship",
+      "name": "Wales Faw Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_wales_premier_league",
       "name": "Wales Premier League",
       "group": "Soccer"
@@ -1278,6 +1273,11 @@
     {
       "key": "soccer_zambia_super_league",
       "name": "Zambia Super League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_zambia_women_league",
+      "name": "Zambia Women League",
       "group": "Soccer"
     },
     {
@@ -1328,11 +1328,6 @@
     {
       "key": "tennis_itf_w35_pune_ind",
       "name": "ITF W35 Pune IND",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w35_pune_ind_q",
-      "name": "ITF W35 Pune IND Q",
       "group": "Tennis"
     },
     {
