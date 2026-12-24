@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T22:52:03.411Z",
+  "generated_at": "2026-12-24T05:56:59.465Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 268,
+    "active_sports": 266,
     "updated_this_run": [
-      "soccer_ireland_premier_division",
-      "soccer_italy_serie_a"
+      "soccer_turkey_super_league_women",
+      "soccer_turkey_tff_first_league"
     ],
     "region": "eu",
     "markets": [
@@ -816,11 +816,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_guatemala_liga_nacional",
-      "name": "Guatemala Liga Nacional",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_hong_kong_premier_league_u22",
       "name": "Hong Kong Premier League U22",
       "group": "Soccer"
@@ -1298,11 +1293,6 @@
     {
       "key": "tennis_itf_m15_bali_ina",
       "name": "ITF M15 Bali Ina",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_m15_bali_ina_q",
-      "name": "ITF M15 Bali Ina Q",
       "group": "Tennis"
     },
     {
