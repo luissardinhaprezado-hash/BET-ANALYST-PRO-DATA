@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T13:43:47.825Z",
+  "generated_at": "2026-12-24T22:48:09.801Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 265,
+    "active_sports": 252,
     "updated_this_run": [
-      "soccer_saudi_professional_league",
-      "soccer_scotland_championship"
+      "soccer_jamaica_premier_league",
+      "soccer_japan_emperors_cup"
     ],
     "region": "eu",
     "markets": [
@@ -93,6 +93,16 @@
     {
       "key": "tennis_wta_french_open",
       "name": "WTA French Open",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_atp_australian_open",
+      "name": "ATP Australian Open",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_wta_australian_open",
+      "name": "WTA Australian Open",
       "group": "Tennis"
     },
     {
@@ -561,6 +571,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_algeria_championnat_national_feminin",
+      "name": "Algeria Championnat National Feminin",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_algeria_league_u20",
       "name": "Algeria League U20",
       "group": "Soccer"
@@ -598,11 +613,6 @@
     {
       "key": "soccer_bahrain_2nd_division",
       "name": "Bahrain 2nd Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_bahrain_kings_cup",
-      "name": "Bahrain Kings Cup",
       "group": "Soccer"
     },
     {
@@ -671,11 +681,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_cyprus_division_1",
-      "name": "Cyprus Division 1",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_eccellenza",
       "name": "Eccellenza",
       "group": "Soccer"
@@ -688,11 +693,6 @@
     {
       "key": "soccer_egypt_premier_league",
       "name": "Egypt Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_championship_women",
-      "name": "England Championship Women",
       "group": "Soccer"
     },
     {
@@ -713,11 +713,6 @@
     {
       "key": "soccer_england_fa_cup",
       "name": "England FA Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_league",
-      "name": "England Isthmian League",
       "group": "Soccer"
     },
     {
@@ -746,18 +741,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_england_premier_league_2",
-      "name": "England Premier League 2",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_england_premier_league_cup_u21",
       "name": "England Premier League Cup U21",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_southern_central_league",
-      "name": "England Southern Central League",
       "group": "Soccer"
     },
     {
@@ -793,16 +778,6 @@
     {
       "key": "soccer_gambia_division_2",
       "name": "Gambia Division 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_gambia_gfa_league",
-      "name": "Gambia Gfa League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_ghana_division_one",
-      "name": "Ghana Division One",
       "group": "Soccer"
     },
     {
@@ -901,11 +876,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_liga_leumit",
-      "name": "Israel Liga Leumit",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_israel_premier_league",
       "name": "Israel Premier League",
       "group": "Soccer"
@@ -996,11 +966,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_morocco_championnat_national_de_football",
-      "name": "Morocco Championnat National de Football",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_myanmar_league_cup",
       "name": "Myanmar League Cup",
       "group": "Soccer"
@@ -1013,6 +978,11 @@
     {
       "key": "soccer_nigeria_premier_league",
       "name": "Nigeria Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_nir_ifa_premiership",
+      "name": "Nir Ifa Premiership",
       "group": "Soccer"
     },
     {
@@ -1036,11 +1006,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_portugal_campeonato_de_portugal",
-      "name": "Portugal Campeonato de Portugal",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_portugal_championship_u23",
       "name": "Portugal Championship U23",
       "group": "Soccer"
@@ -1051,16 +1016,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_premier_league_international_cup",
-      "name": "Premier League International Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_qatar_stars_cup",
-      "name": "Qatar Stars Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_recopa_sudamericana",
       "name": "Recopa Sudamericana",
       "group": "Soccer"
@@ -1068,11 +1023,6 @@
     {
       "key": "soccer_regional_league",
       "name": "Regional League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_romania_liga_1",
-      "name": "Romania Liga 1",
       "group": "Soccer"
     },
     {
@@ -1121,18 +1071,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_segunda",
-      "name": "Segunda",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_senegal_league_cup",
       "name": "Senegal League Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_senegal_ligue_2",
-      "name": "Senegal Ligue 2",
       "group": "Soccer"
     },
     {
@@ -1198,11 +1138,6 @@
     {
       "key": "soccer_turkey_super_league_women",
       "name": "Turkey Super League Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_tff_first_league",
-      "name": "Turkey Tff First League",
       "group": "Soccer"
     },
     {
