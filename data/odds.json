@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T22:48:09.801Z",
+  "generated_at": "2026-12-25T05:52:33.107Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 252,
+    "active_sports": 255,
     "updated_this_run": [
-      "soccer_jamaica_premier_league",
-      "soccer_japan_emperors_cup"
+      "soccer_vietnam_championship_u19",
+      "soccer_vietnam_v_league"
     ],
     "region": "eu",
     "markets": [
@@ -486,11 +486,6 @@
       "group": "Disc Golf"
     },
     {
-      "key": "americanfootball_other",
-      "name": "American Football (other competitions)",
-      "group": "American Football"
-    },
-    {
       "key": "basketball_other",
       "name": "Basketball (other competitions)",
       "group": "Basketball"
@@ -541,8 +536,8 @@
       "group": "Mixed Martial Arts"
     },
     {
-      "key": "other_cricket",
-      "name": "Cricket",
+      "key": "other_virtual_basketball",
+      "name": "Virtual Basketball",
       "group": "Other"
     },
     {
@@ -583,11 +578,6 @@
     {
       "key": "soccer_angola_girabola",
       "name": "Angola Girabola",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_aruba_division_di_honor",
-      "name": "Aruba Division Di Honor",
       "group": "Soccer"
     },
     {
@@ -781,6 +771,16 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ghana_division_one",
+      "name": "Ghana Division One",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ghana_premier_league",
+      "name": "Ghana Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_global_cup_2026",
       "name": "Global Cup 2026",
       "group": "Soccer"
@@ -946,6 +946,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_maldives_premier_league",
+      "name": "Maldives Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_mali_premier_division",
       "name": "Mali Premier Division",
       "group": "Soccer"
@@ -973,6 +978,11 @@
     {
       "key": "soccer_myanmar_league_women",
       "name": "Myanmar League Women",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_myanmar_national_league",
+      "name": "Myanmar National League",
       "group": "Soccer"
     },
     {
@@ -1193,6 +1203,11 @@
     {
       "key": "soccer_vietnam_v_league",
       "name": "Vietnam V League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_virtual",
+      "name": "Virtual",
       "group": "Soccer"
     },
     {
