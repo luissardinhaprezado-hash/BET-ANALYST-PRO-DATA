@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T05:52:33.107Z",
+  "generated_at": "2026-12-25T13:36:58.835Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 255,
+    "active_sports": 270,
     "updated_this_run": [
-      "soccer_vietnam_championship_u19",
-      "soccer_vietnam_v_league"
+      "soccer_iraq_iraqi_stars_league",
+      "soccer_iraq_league_u21"
     ],
     "region": "eu",
     "markets": [
@@ -486,6 +486,11 @@
       "group": "Disc Golf"
     },
     {
+      "key": "basketball_nbl",
+      "name": "NBL",
+      "group": "Basketball"
+    },
+    {
       "key": "basketball_other",
       "name": "Basketball (other competitions)",
       "group": "Basketball"
@@ -526,8 +531,43 @@
       "group": "Darts"
     },
     {
+      "key": "icehockey_ahl",
+      "name": "Ahl",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_germany_del",
+      "name": "Germany Del",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_khl",
+      "name": "KHL",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_liiga",
+      "name": "Liiga",
+      "group": "Ice Hockey"
+    },
+    {
       "key": "icehockey_sweden_shl",
       "name": "Sweden Shl",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_switzerland_national_league",
+      "name": "Switzerland National League",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_switzerland_swiss_league",
+      "name": "Switzerland Swiss League",
+      "group": "Ice Hockey"
+    },
+    {
+      "key": "icehockey_world_juniors",
+      "name": "World Juniors",
       "group": "Ice Hockey"
     },
     {
@@ -538,6 +578,11 @@
     {
       "key": "other_virtual_basketball",
       "name": "Virtual Basketball",
+      "group": "Other"
+    },
+    {
+      "key": "other_virtual_tennis",
+      "name": "Virtual Tennis",
       "group": "Other"
     },
     {
@@ -611,11 +656,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bangladesh_federation_cup",
-      "name": "Bangladesh Federation Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
       "group": "Soccer"
@@ -646,6 +686,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_cambodia_league_2",
+      "name": "Cambodia League 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_cambodia_premier_league",
       "name": "Cambodia Premier League",
       "group": "Soccer"
@@ -661,6 +706,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_congo_premier_league",
+      "name": "Congo Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_costa_rica_primera_division_women",
       "name": "Costa Rica Primera Division Women",
       "group": "Soccer"
@@ -668,6 +718,11 @@
     {
       "key": "soccer_costa_rica_segunda_division_women",
       "name": "Costa Rica Segunda Division Women",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_cyprus_division_1",
+      "name": "Cyprus Division 1",
       "group": "Soccer"
     },
     {
@@ -683,11 +738,6 @@
     {
       "key": "soccer_egypt_premier_league",
       "name": "Egypt Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_development_league",
-      "name": "England Development League",
       "group": "Soccer"
     },
     {
@@ -731,8 +781,23 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_northern_league_division_one",
+      "name": "England Northern League Division One",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_northern_premier_league",
+      "name": "England Northern Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_premier_league_cup_u21",
       "name": "England Premier League Cup U21",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_southern_central_league",
+      "name": "England Southern Central League",
       "group": "Soccer"
     },
     {
@@ -951,6 +1016,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_mali_championnat_national",
+      "name": "Mali Championnat National",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_mali_premier_division",
       "name": "Mali Premier Division",
       "group": "Soccer"
@@ -963,6 +1033,11 @@
     {
       "key": "soccer_mexico_liga_mx_femenil",
       "name": "Mexico Liga Mx Femenil",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_morocco_botola_2",
+      "name": "Morocco Botola 2",
       "group": "Soccer"
     },
     {
@@ -996,6 +1071,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_northern_ireland_championship",
+      "name": "Northern Ireland Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_northern_ireland_nifl_development_league",
       "name": "Northern Ireland Nifl Development League",
       "group": "Soccer"
@@ -1023,6 +1103,11 @@
     {
       "key": "soccer_portugal_segunda_liga",
       "name": "Portugal Segunda Liga",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_qatar_stars_cup",
+      "name": "Qatar Stars Cup",
       "group": "Soccer"
     },
     {
@@ -1081,6 +1166,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_segunda",
+      "name": "Segunda",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_senegal_league_cup",
       "name": "Senegal League Cup",
       "group": "Soccer"
@@ -1128,11 +1218,6 @@
     {
       "key": "soccer_thailand_premier_league",
       "name": "Thailand Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_tunisia_2nd_league",
-      "name": "Tunisia 2nd League",
       "group": "Soccer"
     },
     {
@@ -1236,11 +1321,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_antalya_tur_q",
-      "name": "ITF M15 Antalya TUR Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m15_bali_ina",
       "name": "ITF M15 Bali Ina",
       "group": "Tennis"
@@ -1258,11 +1338,6 @@
     {
       "key": "tennis_itf_w15_antalya_tur",
       "name": "ITF W15 Antalya TUR",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_antalya_tur_q",
-      "name": "ITF W15 Antalya TUR Q",
       "group": "Tennis"
     },
     {
