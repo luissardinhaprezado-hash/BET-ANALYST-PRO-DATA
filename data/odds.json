@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T12:53:41.216Z",
+  "generated_at": "2026-12-26T21:43:34.892Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 261,
+    "active_sports": 259,
     "updated_this_run": [
-      "soccer_zambia_super_league",
-      "soccer_zambia_women_league"
+      "soccer_togo_championnat_national_de_premiere_division",
+      "soccer_tunisia_2nd_league"
     ],
     "region": "eu",
     "markets": [
@@ -516,6 +516,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_international_twenty20_matches_women",
+      "name": "International Twenty20 Matches Women",
+      "group": "Cricket"
+    },
+    {
       "key": "darts_pdc",
       "name": "Pdc",
       "group": "Darts"
@@ -566,6 +571,11 @@
       "group": "Mixed Martial Arts"
     },
     {
+      "key": "other_cricket",
+      "name": "Cricket",
+      "group": "Other"
+    },
+    {
       "key": "other_virtual_basketball",
       "name": "Virtual Basketball",
       "group": "Other"
@@ -611,11 +621,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_angola_girabola",
-      "name": "Angola Girabola",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_australia_a_league",
       "name": "Australia A League",
       "group": "Soccer"
@@ -646,13 +651,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_brazil_supercopa_do_brasil",
-      "name": "Brazil Supercopa Do Brasil",
+      "key": "soccer_benin_ligue_1",
+      "name": "Benin Ligue 1",
       "group": "Soccer"
     },
     {
-      "key": "soccer_brazil_women_cups",
-      "name": "Brazil Women Cups",
+      "key": "soccer_brazil_supercopa_do_brasil",
+      "name": "Brazil Supercopa Do Brasil",
       "group": "Soccer"
     },
     {
@@ -663,6 +668,11 @@
     {
       "key": "soccer_bundesliga_2",
       "name": "Bundesliga 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_burkina_faso_league_2",
+      "name": "Burkina Faso League 2",
       "group": "Soccer"
     },
     {
@@ -713,11 +723,6 @@
     {
       "key": "soccer_djibouti_national_league",
       "name": "Djibouti National League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_eccellenza",
-      "name": "Eccellenza",
       "group": "Soccer"
     },
     {
@@ -781,6 +786,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_southern_league_division_one_central",
+      "name": "England Southern League Division One Central",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_southern_south_league",
       "name": "England Southern South League",
       "group": "Soccer"
@@ -801,13 +811,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_euro_league_2026",
-      "name": "Euro League 2026",
+      "key": "soccer_ethiopia_premier_league_women",
+      "name": "Ethiopia Premier League Women",
       "group": "Soccer"
     },
     {
-      "key": "soccer_gambia_division_2",
-      "name": "Gambia Division 2",
+      "key": "soccer_euro_league_2026",
+      "name": "Euro League 2026",
       "group": "Soccer"
     },
     {
@@ -946,11 +956,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_liberia_second_division",
-      "name": "Liberia Second Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ligue_1",
       "name": "Ligue 1",
       "group": "Soccer"
@@ -958,11 +963,6 @@
     {
       "key": "soccer_ligue_2",
       "name": "Ligue 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_malawi_premiership",
-      "name": "Malawi Premiership",
       "group": "Soccer"
     },
     {
@@ -1011,6 +1011,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_myanmar_league_women",
+      "name": "Myanmar League Women",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_myanmar_national_league",
       "name": "Myanmar National League",
       "group": "Soccer"
@@ -1021,8 +1026,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_nigeria_premier_league",
-      "name": "Nigeria Premier League",
+      "key": "soccer_niger_cup",
+      "name": "Niger Cup",
       "group": "Soccer"
     },
     {
@@ -1071,11 +1076,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_saudi_arabia_division_1",
-      "name": "Saudi Arabia Division 1",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_saudi_arabia_division_2",
       "name": "Saudi Arabia Division 2",
       "group": "Soccer"
@@ -1083,11 +1083,6 @@
     {
       "key": "soccer_saudi_arabia_professional_league",
       "name": "Saudi Arabia Professional League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_saudi_arabia_super_cup",
-      "name": "Saudi Arabia Super Cup",
       "group": "Soccer"
     },
     {
@@ -1238,11 +1233,6 @@
     {
       "key": "soccer_uefa_nations_league",
       "name": "UEFA Nations League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uganda_premier_league",
-      "name": "Uganda Premier League",
       "group": "Soccer"
     },
     {
