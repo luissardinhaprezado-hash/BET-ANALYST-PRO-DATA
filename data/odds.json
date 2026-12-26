@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T05:44:41.282Z",
+  "generated_at": "2026-12-26T12:53:41.216Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 265,
+    "active_sports": 261,
     "updated_this_run": [
-      "soccer_ukraine_premier_league",
-      "soccer_other"
+      "soccer_zambia_super_league",
+      "soccer_zambia_women_league"
     ],
     "region": "eu",
     "markets": [
@@ -671,11 +671,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_cambodia_cup",
-      "name": "Cambodia Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_cambodia_league_2",
       "name": "Cambodia League 2",
       "group": "Soccer"
@@ -713,6 +708,11 @@
     {
       "key": "soccer_dfb_pokal",
       "name": "DFB Pokal",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_djibouti_national_league",
+      "name": "Djibouti National League",
       "group": "Soccer"
     },
     {
@@ -831,11 +831,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_greece_league_u19",
-      "name": "Greece League U19",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_hong_kong_canbo_senior_shield",
       "name": "Hong Kong Canbo Senior Shield",
       "group": "Soccer"
@@ -856,11 +851,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_india_u21_development_league",
-      "name": "India U21 Development League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_india_womens_league",
       "name": "India Womens League",
       "group": "Soccer"
@@ -871,18 +861,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iran_azadegan_league",
-      "name": "Iran Azadegan League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_iran_pro_league",
       "name": "Iran Pro League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_iraq_first_division",
-      "name": "Iraq First Division",
       "group": "Soccer"
     },
     {
@@ -918,6 +898,11 @@
     {
       "key": "soccer_israel_state_cup",
       "name": "Israel State Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ivory_coast_ligue_1",
+      "name": "Ivory Coast Ligue 1",
       "group": "Soccer"
     },
     {
@@ -958,11 +943,6 @@
     {
       "key": "soccer_kuwait_prince_emir_cup",
       "name": "Kuwait Prince Emir Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_lebanon_premier_league",
-      "name": "Lebanon Premier League",
       "group": "Soccer"
     },
     {
@@ -1028,11 +1008,6 @@
     {
       "key": "soccer_myanmar_league_cup",
       "name": "Myanmar League Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_league_women",
-      "name": "Myanmar League Women",
       "group": "Soccer"
     },
     {
@@ -1146,6 +1121,16 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_senegal_ligue_2",
+      "name": "Senegal Ligue 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_senegal_premier_league",
+      "name": "Senegal Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_serie_b",
       "name": "Serie B",
       "group": "Soccer"
@@ -1213,11 +1198,6 @@
     {
       "key": "soccer_turkey_cup",
       "name": "Turkey Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_super_league_women",
-      "name": "Turkey Super League Women",
       "group": "Soccer"
     },
     {
