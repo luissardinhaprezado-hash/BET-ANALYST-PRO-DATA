@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T21:43:34.892Z",
+  "generated_at": "2026-12-27T05:35:53.185Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 259,
+    "active_sports": 258,
     "updated_this_run": [
-      "soccer_togo_championnat_national_de_premiere_division",
-      "soccer_tunisia_2nd_league"
+      "darts_pdc",
+      "icehockey_ahl"
     ],
     "region": "eu",
     "markets": [
@@ -521,6 +521,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_new_zealand_super_smash",
+      "name": "New Zealand Super Smash",
+      "group": "Cricket"
+    },
+    {
       "key": "darts_pdc",
       "name": "Pdc",
       "group": "Darts"
@@ -696,18 +701,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_club_friendlies",
-      "name": "Club Friendlies",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_congo_premier_league",
       "name": "Congo Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_costa_rica_segunda_division_women",
-      "name": "Costa Rica Segunda Division Women",
       "group": "Soccer"
     },
     {
