@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T13:04:35.459Z",
+  "generated_at": "2026-12-27T22:09:57.662Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 261,
+    "active_sports": 258,
     "updated_this_run": [
-      "tennis_other",
-      "tennis_utr"
+      "icehockey_switzerland_national_league",
+      "icehockey_switzerland_swiss_league"
     ],
     "region": "eu",
     "markets": [
@@ -601,11 +601,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_albania_super_league",
-      "name": "Albania Super League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_algeria_1st_division",
       "name": "Algeria 1st Division",
       "group": "Soccer"
@@ -681,11 +676,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_burkina_faso_superdivision",
-      "name": "Burkina Faso Superdivision",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_cambodia_league_2",
       "name": "Cambodia League 2",
       "group": "Soccer"
@@ -738,6 +728,16 @@
     {
       "key": "soccer_england_fa_cup",
       "name": "England FA Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_isthmian_league",
+      "name": "England Isthmian League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_isthmian_league_division_one_south_central",
+      "name": "England Isthmian League Division One South Central",
       "group": "Soccer"
     },
     {
@@ -906,11 +906,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_liga_al",
-      "name": "Israel Liga Al",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_israel_liga_bet_north_south",
       "name": "Israel Liga Bet North South",
       "group": "Soccer"
@@ -966,11 +961,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_kuwait_prince_emir_cup",
-      "name": "Kuwait Prince Emir Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ligue_1",
       "name": "Ligue 1",
       "group": "Soccer"
@@ -978,6 +968,11 @@
     {
       "key": "soccer_ligue_2",
       "name": "Ligue 2",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_malawi_premiership",
+      "name": "Malawi Premiership",
       "group": "Soccer"
     },
     {
@@ -1061,11 +1056,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_oman_1st_division",
-      "name": "Oman 1st Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_oman_sultan_cup",
       "name": "Oman Sultan Cup",
       "group": "Soccer"
@@ -1088,6 +1078,11 @@
     {
       "key": "soccer_rwanda_national_league",
       "name": "Rwanda National League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_saudi_arabia_division_1",
+      "name": "Saudi Arabia Division 1",
       "group": "Soccer"
     },
     {
@@ -1123,11 +1118,6 @@
     {
       "key": "soccer_segunda",
       "name": "Segunda",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_senegal_league_cup",
-      "name": "Senegal League Cup",
       "group": "Soccer"
     },
     {
@@ -1203,11 +1193,6 @@
     {
       "key": "soccer_tunisia_ligue_1",
       "name": "Tunisia Ligue 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_cup",
-      "name": "Turkey Cup",
       "group": "Soccer"
     },
     {
