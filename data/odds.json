@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T22:09:57.662Z",
+  "generated_at": "2026-12-28T06:12:39.031Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 258,
+    "active_sports": 260,
     "updated_this_run": [
-      "icehockey_switzerland_national_league",
-      "icehockey_switzerland_swiss_league"
+      "soccer_australia_a_league_women",
+      "soccer_azerbaijan_first_division"
     ],
     "region": "eu",
     "markets": [
@@ -691,6 +691,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_club_friendlies",
+      "name": "Club Friendlies",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_congo_premier_league",
       "name": "Congo Premier League",
       "group": "Soccer"
@@ -796,11 +801,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_english_league_a_2025_26",
-      "name": "English League A 2025 26",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ethiopia_higher_league",
       "name": "Ethiopia Higher League",
       "group": "Soccer"
@@ -813,11 +813,6 @@
     {
       "key": "soccer_ethiopia_premier_league_women",
       "name": "Ethiopia Premier League Women",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_euro_league_2026",
-      "name": "Euro League 2026",
       "group": "Soccer"
     },
     {
@@ -841,11 +836,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_global_cup_2026",
-      "name": "Global Cup 2026",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_greece_cup",
       "name": "Greece Cup",
       "group": "Soccer"
@@ -858,6 +848,11 @@
     {
       "key": "soccer_hong_kong_premier_league_u22",
       "name": "Hong Kong Premier League U22",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_india_delhi_senior_division",
+      "name": "India Delhi Senior Division",
       "group": "Soccer"
     },
     {
@@ -1236,6 +1231,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uganda_premier_league",
+      "name": "Uganda Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_vietnam_championship_u19",
       "name": "Vietnam Championship U19",
       "group": "Soccer"
@@ -1276,6 +1276,11 @@
       "group": "Tennis"
     },
     {
+      "key": "tennis_itf_m15_bali_ina_q",
+      "name": "ITF M15 Bali Ina Q",
+      "group": "Tennis"
+    },
+    {
       "key": "tennis_itf_m15_monastir_tun",
       "name": "ITF M15 Monastir TUN",
       "group": "Tennis"
@@ -1293,6 +1298,11 @@
     {
       "key": "tennis_itf_w35_pune_ind",
       "name": "ITF W35 Pune IND",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_w35_pune_ind_q",
+      "name": "ITF W35 Pune IND Q",
       "group": "Tennis"
     },
     {
