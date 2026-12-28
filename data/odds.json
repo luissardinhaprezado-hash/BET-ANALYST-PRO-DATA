@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T06:12:39.031Z",
+  "generated_at": "2026-12-28T16:36:59.062Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 260,
+    "active_sports": 263,
     "updated_this_run": [
-      "soccer_australia_a_league_women",
-      "soccer_azerbaijan_first_division"
+      "soccer_czech_football_league",
+      "soccer_denmark_superliga"
     ],
     "region": "eu",
     "markets": [
@@ -532,12 +532,12 @@
     },
     {
       "key": "icehockey_ahl",
-      "name": "Ahl",
+      "name": "AHL",
       "group": "Ice Hockey"
     },
     {
       "key": "icehockey_germany_del",
-      "name": "Germany Del",
+      "name": "DEL",
       "group": "Ice Hockey"
     },
     {
@@ -557,12 +557,12 @@
     },
     {
       "key": "icehockey_switzerland_national_league",
-      "name": "Switzerland National League",
+      "name": "National League",
       "group": "Ice Hockey"
     },
     {
       "key": "icehockey_switzerland_swiss_league",
-      "name": "Switzerland Swiss League",
+      "name": "Swiss League",
       "group": "Ice Hockey"
     },
     {
@@ -591,6 +591,16 @@
       "group": "Other"
     },
     {
+      "key": "rugbyunion_premiership",
+      "name": "Premiership",
+      "group": "Rugby Union"
+    },
+    {
+      "key": "rugbyunion_six_nations",
+      "name": "Six Nations",
+      "group": "Rugby Union"
+    },
+    {
       "key": "soccer_afc_champions_league_elite",
       "name": "AFC Champions League Elite",
       "group": "Soccer"
@@ -608,11 +618,6 @@
     {
       "key": "soccer_algeria_2nd_division",
       "name": "Algeria 2nd Division",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_algeria_championnat_national_feminin",
-      "name": "Algeria Championnat National Feminin",
       "group": "Soccer"
     },
     {
@@ -698,6 +703,11 @@
     {
       "key": "soccer_congo_premier_league",
       "name": "Congo Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_coppa_italia",
+      "name": "Coppa Italia",
       "group": "Soccer"
     },
     {
@@ -891,11 +901,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iraq_league_u21",
-      "name": "Iraq League U21",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_israel_league_u19",
       "name": "Israel League U19",
       "group": "Soccer"
@@ -953,6 +958,11 @@
     {
       "key": "soccer_jordan_women_league",
       "name": "Jordan Women League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_libya_premier_league",
+      "name": "Libya Premier League",
       "group": "Soccer"
     },
     {
@@ -1021,11 +1031,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_myanmar_national_league",
-      "name": "Myanmar National League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_nations_league_matches",
       "name": "Nations League Matches",
       "group": "Soccer"
@@ -1048,6 +1053,11 @@
     {
       "key": "soccer_northern_ireland_championship",
       "name": "Northern Ireland Championship",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_oman_professional_league",
+      "name": "Oman Professional League",
       "group": "Soccer"
     },
     {
@@ -1151,8 +1161,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_tanzania_premier_league",
-      "name": "Tanzania Premier League",
+      "key": "soccer_tanzania_fa_cup",
+      "name": "Tanzania FA Cup",
       "group": "Soccer"
     },
     {
@@ -1191,6 +1201,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_turkey_super_cup",
+      "name": "Turkey Super Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_turkey_u19_league",
       "name": "Turkey U19 League",
       "group": "Soccer"
@@ -1201,6 +1216,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_uae_cup_u21",
+      "name": "UAE Cup U21",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_uae_division_1",
       "name": "UAE Division 1",
       "group": "Soccer"
@@ -1208,11 +1228,6 @@
     {
       "key": "soccer_uae_reserve_league",
       "name": "UAE Reserve League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uae_youth_league_u19",
-      "name": "UAE Youth League U19",
       "group": "Soccer"
     },
     {
@@ -53696,6 +53711,258 @@
       "canonical_event_id": "fd9a3df915502e40",
       "commence_time_reported": true,
       "sport_name": "Other Soccer",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "86aae08deefbd87b240d257b10bb34a2",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-19T18:00:00Z",
+      "home_team": "Silkeborg",
+      "away_team": "Randers FC",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "Silkeborg",
+                  "price": 2.55
+                },
+                {
+                  "name": "Randers FC",
+                  "price": 2.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "ffdea79e877e53d3",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "2edc42766fa243162a0f296676c65bc2",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-21T17:00:00Z",
+      "home_team": "FC Copenhaga",
+      "away_team": "Viborg",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "FC Copenhaga",
+                  "price": 1.73
+                },
+                {
+                  "name": "Viborg",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "6bc2d412e902ed28",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "afd0d0c2e3fbcf14cace58b51945d943",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-21T15:00:00Z",
+      "home_team": "Midtjylland",
+      "away_team": "Odense BK",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "Midtjylland",
+                  "price": 1.481
+                },
+                {
+                  "name": "Odense BK",
+                  "price": 5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "83441831bddf2335",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "24f93f3ae45ab98cc3d9176aaa501cdf",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-21T13:00:00Z",
+      "home_team": "Nordsjalland",
+      "away_team": "AC Horsens",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "Nordsjalland",
+                  "price": 1.38
+                },
+                {
+                  "name": "AC Horsens",
+                  "price": 5.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.65
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "9ce51e0f250feaf7",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "420334394eb494a4b1e1f5d02ad6a45c",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-21T13:00:00Z",
+      "home_team": "Sonderjyske",
+      "away_team": "AGF Aarhus",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "Sonderjyske",
+                  "price": 3.8
+                },
+                {
+                  "name": "AGF Aarhus",
+                  "price": 1.769
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "660f4d1104f5b779",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "31709a82cd4273440e378b65ec986487",
+      "sport_key": "soccer_denmark_superliga",
+      "sport_title": "Denmark Superliga",
+      "commence_time": "2027-02-22T18:00:00Z",
+      "home_team": "Lyngby",
+      "away_team": "Brondby",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-28T16:36:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T16:36:54Z",
+              "outcomes": [
+                {
+                  "name": "Lyngby",
+                  "price": 3.3
+                },
+                {
+                  "name": "Brondby",
+                  "price": 1.952
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 5
+            }
+          ],
+          "last_update_ms": 1798475815659,
+          "stale_seconds": 3.33
+        }
+      ],
+      "canonical_event_id": "5625e05b823c109e",
+      "commence_time_reported": true,
+      "sport_name": "Denmark Superliga",
       "sport_group": "Soccer"
     }
   ],
