@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T16:36:59.062Z",
+  "generated_at": "2026-12-29T01:48:01.745Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 263,
+    "active_sports": 265,
     "updated_this_run": [
-      "soccer_czech_football_league",
-      "soccer_denmark_superliga"
+      "icehockey_switzerland_national_league",
+      "icehockey_switzerland_swiss_league"
     ],
     "region": "eu",
     "markets": [
@@ -601,6 +601,16 @@
       "group": "Rugby Union"
     },
     {
+      "key": "rugbyunion_top_14",
+      "name": "Top 14",
+      "group": "Rugby Union"
+    },
+    {
+      "key": "rugbyunion_united_rugby_championship",
+      "name": "United Rugby Championship",
+      "group": "Rugby Union"
+    },
+    {
       "key": "soccer_afc_champions_league_elite",
       "name": "AFC Champions League Elite",
       "group": "Soccer"
@@ -641,13 +651,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bahrain_2nd_division",
-      "name": "Bahrain 2nd Division",
+      "key": "soccer_bahrain_premier_league",
+      "name": "Bahrain Premier League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_bahrain_premier_league",
-      "name": "Bahrain Premier League",
+      "key": "soccer_bangladesh_federation_cup",
+      "name": "Bangladesh Federation Cup",
       "group": "Soccer"
     },
     {
@@ -991,11 +1001,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_mali_championnat_national",
-      "name": "Mali Championnat National",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mali_premier_division",
       "name": "Mali Premier Division",
       "group": "Soccer"
@@ -1298,6 +1303,11 @@
     {
       "key": "tennis_itf_m15_monastir_tun",
       "name": "ITF M15 Monastir TUN",
+      "group": "Tennis"
+    },
+    {
+      "key": "tennis_itf_m25_bali_ina",
+      "name": "ITF M25 Bali Ina",
       "group": "Tennis"
     },
     {
