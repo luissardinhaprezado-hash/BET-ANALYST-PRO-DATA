@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T06:09:39.114Z",
+  "generated_at": "2026-12-30T14:10:45.000Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 263,
+    "active_sports": 267,
     "updated_this_run": [
-      "soccer_hungary_nb1",
-      "soccer_ireland_premier_division"
+      "soccer_maldives_premier_league",
+      "soccer_mali_championnat_national"
     ],
     "region": "eu",
     "markets": [
@@ -18,6 +18,21 @@
     {
       "key": "baseball_mlb",
       "name": "MLB",
+      "group": "Baseball"
+    },
+    {
+      "key": "baseball_ncaa",
+      "name": "NCAA Baseball",
+      "group": "Baseball"
+    },
+    {
+      "key": "baseball_npb",
+      "name": "NPB",
+      "group": "Baseball"
+    },
+    {
+      "key": "baseball_kbo",
+      "name": "KBO",
       "group": "Baseball"
     },
     {
@@ -527,7 +542,7 @@
     },
     {
       "key": "darts_pdc",
-      "name": "Pdc",
+      "name": "PDC",
       "group": "Darts"
     },
     {
@@ -577,7 +592,7 @@
     },
     {
       "key": "motorsports_f1",
-      "name": "F1",
+      "name": "Formula 1",
       "group": "Motorsports"
     },
     {
@@ -666,6 +681,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_bangladesh_premier_league",
+      "name": "Bangladesh Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_benin_ligue_1",
       "name": "Benin Ligue 1",
       "group": "Soccer"
@@ -693,11 +713,6 @@
     {
       "key": "soccer_cambodia_cup",
       "name": "Cambodia Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_cambodia_league_2",
-      "name": "Cambodia League 2",
       "group": "Soccer"
     },
     {
@@ -826,23 +841,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_ethiopia_higher_league",
-      "name": "Ethiopia Higher League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ethiopia_premier_league",
       "name": "Ethiopia Premier League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_ethiopia_premier_league_women",
-      "name": "Ethiopia Premier League Women",
+      "key": "soccer_friendlies_u20",
+      "name": "Friendlies U20",
       "group": "Soccer"
     },
     {
-      "key": "soccer_friendlies_u20",
-      "name": "Friendlies U20",
+      "key": "soccer_gambia_division_2",
+      "name": "Gambia Division 2",
       "group": "Soccer"
     },
     {
@@ -863,6 +873,11 @@
     {
       "key": "soccer_greece_cup",
       "name": "Greece Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_hong_kong_premier_league",
+      "name": "Hong Kong Premier League",
       "group": "Soccer"
     },
     {
@@ -918,6 +933,16 @@
     {
       "key": "soccer_israel_league_u19",
       "name": "Israel League U19",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_israel_liga_bet_north_south",
+      "name": "Israel Liga Bet North South",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_israel_liga_leumit",
+      "name": "Israel Liga Leumit",
       "group": "Soccer"
     },
     {
@@ -988,6 +1013,11 @@
     {
       "key": "soccer_maldives_premier_league",
       "name": "Maldives Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_mali_championnat_national",
+      "name": "Mali Championnat National",
       "group": "Soccer"
     },
     {
@@ -1063,6 +1093,11 @@
     {
       "key": "soccer_portugal_segunda_liga",
       "name": "Portugal Segunda Liga",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_portugal_taca_de_portugal",
+      "name": "Portugal Taca de Portugal",
       "group": "Soccer"
     },
     {
@@ -1156,16 +1191,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_division_2",
-      "name": "Thailand Division 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_thailand_division_3_cup",
-      "name": "Thailand Division 3 Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_thailand_league_cup",
       "name": "Thailand League Cup",
       "group": "Soccer"
@@ -1178,11 +1203,6 @@
     {
       "key": "soccer_trinidad_tobago_pro_league",
       "name": "Trinidad Tobago Pro League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_tunisia_ligue_1",
-      "name": "Tunisia Ligue 1",
       "group": "Soccer"
     },
     {
@@ -1203,11 +1223,6 @@
     {
       "key": "soccer_uae_cup_u21",
       "name": "UAE Cup U21",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uae_division_1",
-      "name": "UAE Division 1",
       "group": "Soccer"
     },
     {
@@ -1258,6 +1273,11 @@
     {
       "key": "soccer_zambia_super_league",
       "name": "Zambia Super League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_zambia_women_league",
+      "name": "Zambia Women League",
       "group": "Soccer"
     },
     {
