@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T14:10:45.000Z",
+  "generated_at": "2026-12-30T23:33:33.779Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 267,
+    "active_sports": 255,
     "updated_this_run": [
-      "soccer_maldives_premier_league",
-      "soccer_mali_championnat_national"
+      "esports_csgo",
+      "esports_cs2"
     ],
     "region": "eu",
     "markets": [
@@ -526,11 +526,6 @@
       "group": "Cricket"
     },
     {
-      "key": "cricket_international_twenty20_matches",
-      "name": "International Twenty20 Matches",
-      "group": "Cricket"
-    },
-    {
       "key": "cricket_international_twenty20_matches_women",
       "name": "International Twenty20 Matches Women",
       "group": "Cricket"
@@ -631,16 +626,6 @@
       "group": "Rugby Union"
     },
     {
-      "key": "soccer_afc_champions_league_elite",
-      "name": "AFC Champions League Elite",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_albania_super_cup",
-      "name": "Albania Super Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_algeria_1st_division",
       "name": "Algeria 1st Division",
       "group": "Soccer"
@@ -671,11 +656,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bahrain_premier_league",
-      "name": "Bahrain Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_bangladesh_federation_cup",
       "name": "Bangladesh Federation Cup",
       "group": "Soccer"
@@ -683,11 +663,6 @@
     {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_benin_ligue_1",
-      "name": "Benin Ligue 1",
       "group": "Soccer"
     },
     {
@@ -733,6 +708,11 @@
     {
       "key": "soccer_congo_premier_league",
       "name": "Congo Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_copa_de_catalunya",
+      "name": "Copa de Catalunya",
       "group": "Soccer"
     },
     {
@@ -841,6 +821,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ethiopia_higher_league",
+      "name": "Ethiopia Higher League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_ethiopia_premier_league",
       "name": "Ethiopia Premier League",
       "group": "Soccer"
@@ -863,11 +848,6 @@
     {
       "key": "soccer_ghana_division_one",
       "name": "Ghana Division One",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_ghana_premier_league",
-      "name": "Ghana Premier League",
       "group": "Soccer"
     },
     {
@@ -936,6 +916,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_israel_liga_al",
+      "name": "Israel Liga Al",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_israel_liga_bet_north_south",
       "name": "Israel Liga Bet North South",
       "group": "Soccer"
@@ -951,18 +936,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_state_cup",
-      "name": "Israel State Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ivory_coast_ligue_1",
       "name": "Ivory Coast Ligue 1",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_ivory_coast_ligue_2",
-      "name": "Ivory Coast Ligue 2",
       "group": "Soccer"
     },
     {
@@ -1011,11 +986,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_maldives_premier_league",
-      "name": "Maldives Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mali_championnat_national",
       "name": "Mali Championnat National",
       "group": "Soccer"
@@ -1026,18 +996,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_maranhense_super_cup",
-      "name": "Maranhense Super Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mauritania_premier_league",
       "name": "Mauritania Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_morocco_botola_2",
-      "name": "Morocco Botola 2",
       "group": "Soccer"
     },
     {
@@ -1156,21 +1116,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_senegal_premier_league",
-      "name": "Senegal Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_serie_b",
-      "name": "Serie B",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_sierra_leone_premier_league",
-      "name": "Sierra Leone Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_super_cup",
       "name": "Super Cup",
       "group": "Soccer"
@@ -1258,11 +1203,6 @@
     {
       "key": "soccer_virtual",
       "name": "Virtual",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_wales_faw_championship",
-      "name": "Wales Faw Championship",
       "group": "Soccer"
     },
     {
