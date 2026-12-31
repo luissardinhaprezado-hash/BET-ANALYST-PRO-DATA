@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T14:23:54.527Z",
+  "generated_at": "2026-12-31T23:29:49.041Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 260,
+    "active_sports": 250,
     "updated_this_run": [
-      "soccer_england_efl_cup",
-      "soccer_england_fa_cup"
+      "soccer_ecuador_liga_pro",
+      "soccer_england_championship"
     ],
     "region": "eu",
     "markets": [
@@ -766,18 +766,8 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_england_isthmian_league",
-      "name": "England Isthmian League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_england_isthmian_league_division_one_south_central",
       "name": "England Isthmian League Division One South Central",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_isthmian_premier_division",
-      "name": "England Isthmian Premier Division",
       "group": "Soccer"
     },
     {
@@ -808,11 +798,6 @@
     {
       "key": "soccer_england_northern_premier_league",
       "name": "England Northern Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_england_southern_central_league",
-      "name": "England Southern Central League",
       "group": "Soccer"
     },
     {
@@ -853,11 +838,6 @@
     {
       "key": "soccer_gambia_gfa_league",
       "name": "Gambia Gfa League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_ghana_division_one",
-      "name": "Ghana Division One",
       "group": "Soccer"
     },
     {
@@ -941,11 +921,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_ivory_coast_ligue_1",
-      "name": "Ivory Coast Ligue 1",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_jamaica_premier_league",
       "name": "Jamaica Premier League",
       "group": "Soccer"
@@ -1001,11 +976,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_mali_premier_division",
-      "name": "Mali Premier Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_mauritania_premier_league",
       "name": "Mauritania Premier League",
       "group": "Soccer"
@@ -1033,16 +1003,6 @@
     {
       "key": "soccer_nations_league_matches",
       "name": "Nations League Matches",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_niger_cup",
-      "name": "Niger Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_nigeria_premier_league",
-      "name": "Nigeria Premier League",
       "group": "Soccer"
     },
     {
@@ -1086,11 +1046,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_qatar_stars_cup",
-      "name": "Qatar Stars Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_recopa_sudamericana",
       "name": "Recopa Sudamericana",
       "group": "Soccer"
@@ -1113,11 +1068,6 @@
     {
       "key": "soccer_saudi_arabia_professional_league",
       "name": "Saudi Arabia Professional League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_scotland_highland_league",
-      "name": "Scotland Highland League",
       "group": "Soccer"
     },
     {
@@ -56464,6 +56414,1518 @@
       "canonical_event_id": "995002a8fa510061",
       "commence_time_reported": true,
       "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "6f7aac0ff131a99e8a3c3dd213ca7a11",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Birmingham",
+      "away_team": "Portsmouth",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Birmingham",
+                  "price": 1.769
+                },
+                {
+                  "name": "Portsmouth",
+                  "price": 4.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Birmingham",
+                  "price": 1.699
+                },
+                {
+                  "name": "Portsmouth",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Birmingham",
+                  "price": 1.769
+                },
+                {
+                  "name": "Portsmouth",
+                  "price": 4.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Birmingham",
+                  "price": 1.769
+                },
+                {
+                  "name": "Portsmouth",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "4e4fa9455f486d39",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f9664bf2b48489adbf4d582864ea0477",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Bristol City",
+      "away_team": "West Ham",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Bristol City",
+                  "price": 5
+                },
+                {
+                  "name": "West Ham",
+                  "price": 1.649
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Bristol City",
+                  "price": 4.6
+                },
+                {
+                  "name": "West Ham",
+                  "price": 1.556
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Bristol City",
+                  "price": 4.9
+                },
+                {
+                  "name": "West Ham",
+                  "price": 1.649
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Bristol City",
+                  "price": 4.9
+                },
+                {
+                  "name": "West Ham",
+                  "price": 1.629
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "f8a76317143e7757",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "10530bbc08583b4d29ef230ce7424023",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T17:30:00Z",
+      "home_team": "Burnley",
+      "away_team": "Sheffield United",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Burnley",
+                  "price": 3.1
+                },
+                {
+                  "name": "Sheffield United",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Burnley",
+                  "price": 2.8
+                },
+                {
+                  "name": "Sheffield United",
+                  "price": 2.17
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Burnley",
+                  "price": 3.1
+                },
+                {
+                  "name": "Sheffield United",
+                  "price": 2.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Burnley",
+                  "price": 2.95
+                },
+                {
+                  "name": "Sheffield United",
+                  "price": 2.28
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "c14bb789c64d8ebc",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "b18ae276c4c06b7ca301ef1c55254f0e",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Derby County",
+      "away_team": "Blackburn Rovers",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Derby County",
+                  "price": 2.35
+                },
+                {
+                  "name": "Blackburn Rovers",
+                  "price": 2.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Derby County",
+                  "price": 2.18
+                },
+                {
+                  "name": "Blackburn Rovers",
+                  "price": 2.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.15
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Derby County",
+                  "price": 2.32
+                },
+                {
+                  "name": "Blackburn Rovers",
+                  "price": 3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Derby County",
+                  "price": 2.3
+                },
+                {
+                  "name": "Blackburn Rovers",
+                  "price": 2.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "19993a794efce8f2",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "666135a7858a01c7635ca27e682a0c9c",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Middlesbrough",
+      "away_team": "Preston North End",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Middlesbrough",
+                  "price": 1.321
+                },
+                {
+                  "name": "Preston North End",
+                  "price": 8.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.75
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Middlesbrough",
+                  "price": 1.2
+                },
+                {
+                  "name": "Preston North End",
+                  "price": 9
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.5
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Middlesbrough",
+                  "price": 1.3
+                },
+                {
+                  "name": "Preston North End",
+                  "price": 8.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.65
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Middlesbrough",
+                  "price": 1.25
+                },
+                {
+                  "name": "Preston North End",
+                  "price": 10
+                },
+                {
+                  "name": "Draw",
+                  "price": 6
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "63dbf25fd312d260",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "6939a991c0e21bcccdd1351f6bd8fe51",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T12:30:00Z",
+      "home_team": "Millwall",
+      "away_team": "Wolves",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Millwall",
+                  "price": 3.3
+                },
+                {
+                  "name": "Wolves",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Millwall",
+                  "price": 3.35
+                },
+                {
+                  "name": "Wolves",
+                  "price": 1.885
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Millwall",
+                  "price": 3.35
+                },
+                {
+                  "name": "Wolves",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Millwall",
+                  "price": 3.55
+                },
+                {
+                  "name": "Wolves",
+                  "price": 1.962
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "bda658a4604efb28",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "4e77f071030def83154bc28c419a4378",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Norwich City",
+      "away_team": "Lincoln City",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Norwich City",
+                  "price": 1.629
+                },
+                {
+                  "name": "Lincoln City",
+                  "price": 5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Norwich City",
+                  "price": 1.549
+                },
+                {
+                  "name": "Lincoln City",
+                  "price": 4.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Norwich City",
+                  "price": 1.641
+                },
+                {
+                  "name": "Lincoln City",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Norwich City",
+                  "price": 1.606
+                },
+                {
+                  "name": "Lincoln City",
+                  "price": 5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "721aa04c08e8da48",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "342c0807b9730f857a62f34bad9afe9f",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Southampton",
+      "away_team": "Cardiff City",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Southampton",
+                  "price": 1.98
+                },
+                {
+                  "name": "Cardiff City",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Southampton",
+                  "price": 1.877
+                },
+                {
+                  "name": "Cardiff City",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Southampton",
+                  "price": 1.971
+                },
+                {
+                  "name": "Cardiff City",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Southampton",
+                  "price": 1.952
+                },
+                {
+                  "name": "Cardiff City",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "efffd7f07c4059bb",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "50797d098d2140514d1896203efb8824",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Swansea City",
+      "away_team": "Charlton Athletic",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Swansea City",
+                  "price": 1.571
+                },
+                {
+                  "name": "Charlton Athletic",
+                  "price": 5.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.33
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Swansea City",
+                  "price": 1.5
+                },
+                {
+                  "name": "Charlton Athletic",
+                  "price": 5.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Swansea City",
+                  "price": 1.549
+                },
+                {
+                  "name": "Charlton Athletic",
+                  "price": 5.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Swansea City",
+                  "price": 1.556
+                },
+                {
+                  "name": "Charlton Athletic",
+                  "price": 5.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "d600573a59571f09",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f91143daba0a73a9831a6dffa5ae5f8c",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Watford",
+      "away_team": "Queens Park Rangers",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Watford",
+                  "price": 2.88
+                },
+                {
+                  "name": "Queens Park Rangers",
+                  "price": 2.38
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Watford",
+                  "price": 2.7
+                },
+                {
+                  "name": "Queens Park Rangers",
+                  "price": 2.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Watford",
+                  "price": 2.85
+                },
+                {
+                  "name": "Queens Park Rangers",
+                  "price": 2.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Watford",
+                  "price": 2.88
+                },
+                {
+                  "name": "Queens Park Rangers",
+                  "price": 2.32
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "39bf7d796ba9ed8e",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "e88bc839194574ed0b04812a2b9313d2",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "West Bromwich",
+      "away_team": "Stoke City",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "West Bromwich",
+                  "price": 2.25
+                },
+                {
+                  "name": "Stoke City",
+                  "price": 3.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "West Bromwich",
+                  "price": 2.08
+                },
+                {
+                  "name": "Stoke City",
+                  "price": 3.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.1
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "West Bromwich",
+                  "price": 2.27
+                },
+                {
+                  "name": "Stoke City",
+                  "price": 3.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "West Bromwich",
+                  "price": 2.18
+                },
+                {
+                  "name": "Stoke City",
+                  "price": 3.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "e650925a9ab6cc25",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "3ff2115f4fd34a4ee3d316a642418fa9",
+      "sport_key": "soccer_england_championship",
+      "sport_title": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "home_team": "Wrexham",
+      "away_team": "Bolton",
+      "bookmakers": [
+        {
+          "key": "bwin",
+          "title": "bwin",
+          "last_update": "2026-12-31T23:28:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:28:52Z",
+              "outcomes": [
+                {
+                  "name": "Wrexham",
+                  "price": 1.952
+                },
+                {
+                  "name": "Bolton",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 56.8
+            }
+          ],
+          "last_update_ms": 1798759732129,
+          "stale_seconds": 56.67
+        },
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2026-12-31T23:27:53Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:27:52Z",
+              "outcomes": [
+                {
+                  "name": "Wrexham",
+                  "price": 1.758
+                },
+                {
+                  "name": "Bolton",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 116.8
+            }
+          ],
+          "last_update_ms": 1798759673813,
+          "stale_seconds": 114.99
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T23:29:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:07Z",
+              "outcomes": [
+                {
+                  "name": "Wrexham",
+                  "price": 1.971
+                },
+                {
+                  "name": "Bolton",
+                  "price": 3.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 41.8
+            }
+          ],
+          "last_update_ms": 1798759767964,
+          "stale_seconds": 20.84
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2026-12-31T23:29:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T23:29:33Z",
+              "outcomes": [
+                {
+                  "name": "Wrexham",
+                  "price": 1.833
+                },
+                {
+                  "name": "Bolton",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 15.8
+            }
+          ],
+          "last_update_ms": 1798759773809,
+          "stale_seconds": 14.99
+        }
+      ],
+      "canonical_event_id": "8a28eeb6bcd6d47e",
+      "commence_time_reported": true,
+      "sport_name": "Championship",
       "sport_group": "Soccer"
     }
   ],
