@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T06:08:29.392Z",
+  "generated_at": "2026-12-31T14:23:54.527Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 255,
+    "active_sports": 260,
     "updated_this_run": [
-      "esports_valorant",
-      "esports_cod"
+      "soccer_england_efl_cup",
+      "soccer_england_fa_cup"
     ],
     "region": "eu",
     "markets": [
@@ -536,6 +536,11 @@
       "group": "Cricket"
     },
     {
+      "key": "cricket_odi",
+      "name": "ODI",
+      "group": "Cricket"
+    },
+    {
       "key": "darts_pdc",
       "name": "PDC",
       "group": "Darts"
@@ -831,6 +836,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_ethiopia_premier_league_women",
+      "name": "Ethiopia Premier League Women",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_friendlies_u20",
       "name": "Friendlies U20",
       "group": "Soccer"
@@ -883,11 +893,6 @@
     {
       "key": "soccer_india_womens_league",
       "name": "India Womens League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_indonesia_liga_1",
-      "name": "Indonesia Liga 1",
       "group": "Soccer"
     },
     {
@@ -946,6 +951,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_japan_cup",
+      "name": "Japan Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_japan_emperors_cup",
       "name": "Japan Emperors Cup",
       "group": "Soccer"
@@ -961,11 +971,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_libya_premier_league",
-      "name": "Libya Premier League",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_ligue_1",
       "name": "Ligue 1",
       "group": "Soccer"
@@ -978,6 +983,11 @@
     {
       "key": "soccer_malawi_premiership",
       "name": "Malawi Premiership",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_malaysia_liga_a1_semi_pro",
+      "name": "Malaysia Liga A1 Semi Pro",
       "group": "Soccer"
     },
     {
@@ -1006,13 +1016,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_morocco_championnat_national_de_football",
-      "name": "Morocco Championnat National de Football",
+      "key": "soccer_myanmar_league_2",
+      "name": "Myanmar League 2",
       "group": "Soccer"
     },
     {
       "key": "soccer_myanmar_league_women",
       "name": "Myanmar League Women",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_myanmar_national_league",
+      "name": "Myanmar National League",
       "group": "Soccer"
     },
     {
@@ -1058,6 +1073,16 @@
     {
       "key": "soccer_portugal_taca_de_portugal",
       "name": "Portugal Taca de Portugal",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_primera_division_rfef",
+      "name": "Primera Division RFEF",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_qatar_emir_cup",
+      "name": "Qatar Emir Cup",
       "group": "Soccer"
     },
     {
@@ -1116,13 +1141,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_serie_c",
+      "name": "Serie C",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_super_cup",
       "name": "Super Cup",
       "group": "Soccer"
     },
     {
-      "key": "soccer_tanzania_fa_cup",
-      "name": "Tanzania FA Cup",
+      "key": "soccer_syria_premier_league",
+      "name": "Syria Premier League",
       "group": "Soccer"
     },
     {
@@ -1151,6 +1181,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_tunisia_ligue_1",
+      "name": "Tunisia Ligue 1",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_turkey_super_cup",
       "name": "Turkey Super Cup",
       "group": "Soccer"
@@ -1166,18 +1201,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_uae_cup_u21",
-      "name": "UAE Cup U21",
+      "key": "soccer_uae_division_1",
+      "name": "UAE Division 1",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_uae_second_division",
+      "name": "UAE Second Division",
       "group": "Soccer"
     },
     {
       "key": "soccer_uae_youth_league_u19",
       "name": "UAE Youth League U19",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_uefa_conference_league",
-      "name": "UEFA Conference League",
       "group": "Soccer"
     },
     {
@@ -1221,14 +1256,9 @@
       "group": "Soccer"
     },
     {
-      "key": "tennis_itf_m15_antalya_tur",
-      "name": "ITF M15 Antalya TUR",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_m15_bali_ina_q",
-      "name": "ITF M15 Bali Ina Q",
-      "group": "Tennis"
+      "key": "soccer_zanzibar_mapinduzi_cup",
+      "name": "Zanzibar Mapinduzi Cup",
+      "group": "Soccer"
     },
     {
       "key": "tennis_itf_m15_monastir_tun",
@@ -1253,11 +1283,6 @@
     {
       "key": "tennis_itf_m25_marrakech_mar_q",
       "name": "ITF M25 Marrakech MAR Q",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w15_antalya_tur",
-      "name": "ITF W15 Antalya TUR",
       "group": "Tennis"
     },
     {
@@ -55011,6 +55036,1434 @@
       "canonical_event_id": "973bb211b7243083",
       "commence_time_reported": true,
       "sport_name": "Bundesliga",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "7fc537906b36b3e3f30e0551ec0760d0",
+      "sport_key": "soccer_england_efl_cup",
+      "sport_title": "soccer_england_efl_cup",
+      "commence_time": "2027-01-12T20:00:00Z",
+      "home_team": "Everton",
+      "away_team": "Manchester City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Everton",
+                  "price": 3.9
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ],
+              "age_seconds": 26.5
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 4.81
+        }
+      ],
+      "canonical_event_id": "3ef9f0cd5e216588",
+      "commence_time_reported": true,
+      "sport_name": "England EFL Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "4e03edb3b6ea065da2fbe839e4b6602b",
+      "sport_key": "soccer_england_efl_cup",
+      "sport_title": "soccer_england_efl_cup",
+      "commence_time": "2027-01-13T20:00:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Crystal Palace",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Liverpool",
+                  "price": 1.429
+                },
+                {
+                  "name": "Crystal Palace",
+                  "price": 5.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ],
+              "age_seconds": 26.5
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 4.81
+        }
+      ],
+      "canonical_event_id": "46960b0454a48740",
+      "commence_time_reported": true,
+      "sport_name": "England EFL Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a0e3797ad74abe9a5f518c85aaa2592b",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-08T19:45:00Z",
+      "home_team": "Bradford City",
+      "away_team": "Arsenal",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Bradford City",
+                  "price": 11
+                },
+                {
+                  "name": "Arsenal",
+                  "price": 1.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.7
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "eea57e7608a3acea",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f65ab467262ba91e6567cb24559e1ed6",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-08T19:30:00Z",
+      "home_team": "Leicester City",
+      "away_team": "Wigan Athletic",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Leicester City",
+                  "price": 1.51
+                },
+                {
+                  "name": "Wigan Athletic",
+                  "price": 4.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "1237346737bf48d3",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "9b37d84be329a0720304b7d7c6b354e5",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-08T19:30:00Z",
+      "home_team": "Southampton",
+      "away_team": "Millwall",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Southampton",
+                  "price": 1.82
+                },
+                {
+                  "name": "Millwall",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "06195ecfcda0a7bc",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "47fc764d6c1d70dd0470e6f1dd0c502a",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-08T19:30:00Z",
+      "home_team": "Wolves",
+      "away_team": "Everton",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Wolves",
+                  "price": 2.85
+                },
+                {
+                  "name": "Everton",
+                  "price": 2.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "1b84d2e313966502",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "2f2c372f34c669189fef3d9dce6c227c",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T17:45:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Bristol City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Aston Villa",
+                  "price": 1.16
+                },
+                {
+                  "name": "Bristol City",
+                  "price": 11
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.5
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "dccc9b7e37f64dec",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a1a12ed04ec4add479f376f5424bc224",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Barnet",
+      "away_team": "York City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Barnet",
+                  "price": 1.971
+                },
+                {
+                  "name": "York City",
+                  "price": 3.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "ea95113f3c3f8712",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "14a7b305c3697c0ea2d1615c990d3f55",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Blackpool",
+      "away_team": "Queens Park Rangers",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Blackpool",
+                  "price": 4.65
+                },
+                {
+                  "name": "Queens Park Rangers",
+                  "price": 1.559
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "ef7a70466556a21d",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "048c12617746e6147a6c1cc62fff2679",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T12:15:00Z",
+      "home_team": "Bolton",
+      "away_team": "Burnley",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Bolton",
+                  "price": 2.42
+                },
+                {
+                  "name": "Burnley",
+                  "price": 2.55
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "46d002c20af0dfe1",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "b0f01c1b86a4c288166fe0b52e4bd2b3",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Charlton Athletic",
+      "away_team": "Rotherham United",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Charlton Athletic",
+                  "price": 1.37
+                },
+                {
+                  "name": "Rotherham United",
+                  "price": 6.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "d2c61648066766db",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "c18372a91a4015c8a2b574660a06de63",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Crewe Alexandra",
+      "away_team": "Notts County",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Crewe Alexandra",
+                  "price": 3.15
+                },
+                {
+                  "name": "Notts County",
+                  "price": 1.917
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "39410efab6c696fd",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "18d281769af96cd5439243cc9448fd0b",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T20:00:00Z",
+      "home_team": "Exeter",
+      "away_team": "Manchester City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Exeter",
+                  "price": 14
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.09
+                },
+                {
+                  "name": "Draw",
+                  "price": 8.6
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "882bbec681f60612",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "db6c3050c4c46cf8d1c7b2585b8eb65a",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brighton",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Fulham",
+                  "price": 3.85
+                },
+                {
+                  "name": "Brighton",
+                  "price": 1.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "b38d4f9a6fcddf2b",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "b2cb28ba517e5e9e012ef1e0a05a15c9",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Ipswich Town",
+      "away_team": "Bournemouth",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Ipswich Town",
+                  "price": 3.9
+                },
+                {
+                  "name": "Bournemouth",
+                  "price": 1.719
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "f3f836b4302a19cd",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "f406c97835224cc29142983367b04525",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T17:45:00Z",
+      "home_team": "Leeds United",
+      "away_team": "Crystal Palace",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Leeds United",
+                  "price": 1.541
+                },
+                {
+                  "name": "Crystal Palace",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "53b4aa0ba871e8ec",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "dd17ec636ca10dbe9da4aff72ff88f60",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Leyton Orient",
+      "away_team": "Chesterfield",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Leyton Orient",
+                  "price": 2.1
+                },
+                {
+                  "name": "Chesterfield",
+                  "price": 2.95
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "bd344db535f869bb",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "d5be8337edf4ba533047ec962bb451e6",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Luton Town",
+      "away_team": "Portsmouth",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Luton Town",
+                  "price": 2.67
+                },
+                {
+                  "name": "Portsmouth",
+                  "price": 2.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "f16e2f0e86613ecb",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "8b0578863c5496e3dd8cd3bfdf8bfdc2",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Cardiff City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Milton Keynes Dons",
+                  "price": 2.7
+                },
+                {
+                  "name": "Cardiff City",
+                  "price": 2.25
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "bc3054381503769f",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "b3d984665e9d1b1f59b9f6b3d751b398",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T12:15:00Z",
+      "home_team": "Newport County",
+      "away_team": "Swansea City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Newport County",
+                  "price": 5.35
+                },
+                {
+                  "name": "Swansea City",
+                  "price": 1.469
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "c9c1a5f78ce83275",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "0415dee99023f0852a7bc594600c3af1",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T17:15:00Z",
+      "home_team": "Nottingham Forest",
+      "away_team": "Liverpool",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Nottingham Forest",
+                  "price": 3.1
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "b9b731690cbefc26",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "d1c61d7ba553453bcae265402a015b9a",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T15:00:00Z",
+      "home_team": "Sheffield United",
+      "away_team": "Lincoln City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Sheffield United",
+                  "price": 1.769
+                },
+                {
+                  "name": "Lincoln City",
+                  "price": 3.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "4cf4fdf63812fda1",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1b4190cbc7f46112ae5ab38dd00e0195",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T12:15:00Z",
+      "home_team": "Shrewsbury Town",
+      "away_team": "Birmingham",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Shrewsbury Town",
+                  "price": 5.85
+                },
+                {
+                  "name": "Birmingham",
+                  "price": 1.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "159be7250546dcf9",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "262fcca806640312b927181151fda4aa",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T12:15:00Z",
+      "home_team": "Sunderland",
+      "away_team": "Middlesbrough",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Sunderland",
+                  "price": 2.12
+                },
+                {
+                  "name": "Middlesbrough",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "cc080f99f26b6609",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "61fa8d5d327a8f0cca6c698002f7094f",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-09T17:15:00Z",
+      "home_team": "Wrexham",
+      "away_team": "Watford",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Wrexham",
+                  "price": 1.709
+                },
+                {
+                  "name": "Watford",
+                  "price": 4.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "accf020edac458a7",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "401cedc8e53516343d4b96d77c5d6fc0",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "Brentford",
+      "away_team": "Hull City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Brentford",
+                  "price": 1.469
+                },
+                {
+                  "name": "Hull City",
+                  "price": 5.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.25
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "f9a758ef838a4784",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "8cafe78413df4a0d7f96e304ae0dfee9",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T16:30:00Z",
+      "home_team": "Chelsea",
+      "away_team": "Manchester United",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Chelsea",
+                  "price": 1.847
+                },
+                {
+                  "name": "Manchester United",
+                  "price": 3.45
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.7
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "7e2b53c155bedcd2",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "901c6a265923a43c90ecf2ff264ccb86",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T12:00:00Z",
+      "home_team": "Coventry City",
+      "away_team": "Barrow",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Coventry City",
+                  "price": 1.16
+                },
+                {
+                  "name": "Barrow",
+                  "price": 9.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 6.9
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "5c43f22f3b7c9e8b",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "41702cfaf76117d55122594103a39966",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "Grimsby Town",
+      "away_team": "Reading",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Grimsby Town",
+                  "price": 3
+                },
+                {
+                  "name": "Reading",
+                  "price": 2.05
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "814ae60dae3b9816",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "ea5569bf04ffe726d52aadb1f1e74b6f",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T13:30:00Z",
+      "home_team": "Mansfield Town",
+      "away_team": "Tottenham",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Mansfield Town",
+                  "price": 8.4
+                },
+                {
+                  "name": "Tottenham",
+                  "price": 1.22
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.85
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "de995a1f9aca7048",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "3d9d2132fdcee4977ddf1c59ab142455",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "Norwich City",
+      "away_team": "Derby County",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Norwich City",
+                  "price": 1.621
+                },
+                {
+                  "name": "Derby County",
+                  "price": 4.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "d5cf7dd67371fc07",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "2796a2f2ede8bf8660a22dc90014876f",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "Preston North End",
+      "away_team": "West Ham",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Preston North End",
+                  "price": 4.8
+                },
+                {
+                  "name": "West Ham",
+                  "price": 1.541
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "760523fdd48ad58a",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "65fda617e3c1ba730184ffa4e520ba83",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-10T14:30:00Z",
+      "home_team": "West Bromwich",
+      "away_team": "Stoke City",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "West Bromwich",
+                  "price": 2.02
+                },
+                {
+                  "name": "Stoke City",
+                  "price": 3.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "e46247f00170914f",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1bef12aaf9a61868b63741ef278848f6",
+      "sport_key": "soccer_england_fa_cup",
+      "sport_title": "soccer_england_fa_cup",
+      "commence_time": "2027-01-11T19:30:00Z",
+      "home_team": "Blackburn Rovers",
+      "away_team": "Newcastle United",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2026-12-31T14:23:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T14:23:27Z",
+              "outcomes": [
+                {
+                  "name": "Blackburn Rovers",
+                  "price": 6
+                },
+                {
+                  "name": "Newcastle United",
+                  "price": 1.37
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
+                }
+              ],
+              "age_seconds": 27.1
+            }
+          ],
+          "last_update_ms": 1798727028652,
+          "stale_seconds": 5.46
+        }
+      ],
+      "canonical_event_id": "995002a8fa510061",
+      "commence_time_reported": true,
+      "sport_name": "England FA Cup",
       "sport_group": "Soccer"
     }
   ],
