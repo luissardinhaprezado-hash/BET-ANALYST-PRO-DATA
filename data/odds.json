@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T06:43:14.600Z",
+  "generated_at": "2027-01-01T19:46:02.479Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 250,
+    "active_sports": 255,
     "updated_this_run": [
-      "soccer_usa_mls",
-      "soccer_uefa_champs_league"
+      "soccer_chile_campeonato",
+      "soccer_china_superleague"
     ],
     "region": "eu",
     "markets": [
@@ -596,11 +596,6 @@
       "group": "Motorsports"
     },
     {
-      "key": "other_cricket",
-      "name": "Cricket",
-      "group": "Other"
-    },
-    {
       "key": "other_virtual_basketball",
       "name": "Virtual Basketball",
       "group": "Other"
@@ -661,13 +656,23 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_bangladesh_federation_cup",
-      "name": "Bangladesh Federation Cup",
+      "key": "soccer_bangladesh_premier_league",
+      "name": "Bangladesh Premier League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_bangladesh_premier_league",
-      "name": "Bangladesh Premier League",
+      "key": "soccer_brazil_campeonato_pernambucano",
+      "name": "Brazil Campeonato Pernambucano",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_copa_sao_paulo_u20",
+      "name": "Brazil Copa Sao Paulo U20",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_copa_sao_paulo_u20_do_not_use",
+      "name": "Brazil Copa Sao Paulo U20 Do Not Use",
       "group": "Soccer"
     },
     {
@@ -766,8 +771,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_isthmian_league",
+      "name": "England Isthmian League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_isthmian_league_division_one_south_central",
       "name": "England Isthmian League Division One South Central",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_isthmian_premier_division",
+      "name": "England Isthmian Premier Division",
       "group": "Soccer"
     },
     {
@@ -796,8 +811,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_england_northern_league_division_one",
+      "name": "England Northern League Division One",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_england_northern_premier_league",
       "name": "England Northern Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_southern_central_league",
+      "name": "England Southern Central League",
       "group": "Soccer"
     },
     {
@@ -861,23 +886,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_india_mumbai_elite_division",
-      "name": "India Mumbai Elite Division",
+      "key": "soccer_india_i_league",
+      "name": "India I League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_india_super_league",
+      "name": "India Super League",
       "group": "Soccer"
     },
     {
       "key": "soccer_india_u21_development_league",
       "name": "India U21 Development League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_india_womens_league",
-      "name": "India Womens League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_iran_pro_league",
-      "name": "Iran Pro League",
       "group": "Soccer"
     },
     {
@@ -893,11 +913,6 @@
     {
       "key": "soccer_iraq_league_u21",
       "name": "Iraq League U21",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_israel_league_u19",
-      "name": "Israel League U19",
       "group": "Soccer"
     },
     {
@@ -961,6 +976,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_malawi_super_league",
+      "name": "Malawi Super League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_malaysia_liga_a1_semi_pro",
       "name": "Malaysia Liga A1 Semi Pro",
       "group": "Soccer"
@@ -988,11 +1008,6 @@
     {
       "key": "soccer_myanmar_league_2",
       "name": "Myanmar League 2",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_myanmar_league_women",
-      "name": "Myanmar League Women",
       "group": "Soccer"
     },
     {
@@ -1026,6 +1041,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_portugal_liga_portugal_3",
+      "name": "Portugal Liga Portugal 3",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_portugal_segunda_liga",
       "name": "Portugal Segunda Liga",
       "group": "Soccer"
@@ -1036,6 +1056,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_primavera_championship",
+      "name": "Primavera Championship",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_primera_division_rfef",
       "name": "Primera Division RFEF",
       "group": "Soccer"
@@ -1043,6 +1068,11 @@
     {
       "key": "soccer_qatar_emir_cup",
       "name": "Qatar Emir Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_qatar_league_3",
+      "name": "Qatar League 3",
       "group": "Soccer"
     },
     {
@@ -1086,13 +1116,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_senegal_ligue_2",
-      "name": "Senegal Ligue 2",
+      "key": "soccer_serie_c",
+      "name": "Serie C",
       "group": "Soccer"
     },
     {
-      "key": "soccer_serie_c",
-      "name": "Serie C",
+      "key": "soccer_sierra_leone_premier_league",
+      "name": "Sierra Leone Premier League",
       "group": "Soccer"
     },
     {
@@ -1103,6 +1133,11 @@
     {
       "key": "soccer_syria_premier_league",
       "name": "Syria Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_taiwan_mulan_league",
+      "name": "Taiwan Mulan League",
       "group": "Soccer"
     },
     {
@@ -1186,8 +1221,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_vietnam_cup",
+      "name": "Vietnam Cup",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_virtual",
       "name": "Virtual",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_wales_faw_championship",
+      "name": "Wales Faw Championship",
       "group": "Soccer"
     },
     {
@@ -1216,11 +1261,6 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m15_monastir_tun_q",
-      "name": "ITF M15 Monastir TUN Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_m25_bali_ina",
       "name": "ITF M25 Bali Ina",
       "group": "Tennis"
@@ -1231,28 +1271,13 @@
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_m25_marrakech_mar_q",
-      "name": "ITF M25 Marrakech MAR Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_w15_monastir_tun",
       "name": "ITF W15 Monastir TUN",
       "group": "Tennis"
     },
     {
-      "key": "tennis_itf_w15_monastir_tun_q",
-      "name": "ITF W15 Monastir TUN Q",
-      "group": "Tennis"
-    },
-    {
       "key": "tennis_itf_w35_pune_ind",
       "name": "ITF W35 Pune IND",
-      "group": "Tennis"
-    },
-    {
-      "key": "tennis_itf_w35_pune_ind_q",
-      "name": "ITF W35 Pune IND Q",
       "group": "Tennis"
     },
     {
