@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T23:29:49.041Z",
+  "generated_at": "2027-01-01T06:43:14.600Z",
   "source": "ParlayAPI",
   "coverage": {
     "active_sports": 250,
     "updated_this_run": [
-      "soccer_ecuador_liga_pro",
-      "soccer_england_championship"
+      "soccer_usa_mls",
+      "soccer_uefa_champs_league"
     ],
     "region": "eu",
     "markets": [
@@ -2640,1361 +2640,6 @@
       "canonical_event_id": "f11ea8d12183e57d",
       "commence_time_reported": true,
       "sport_name": "Czech Republic First Liga",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "40ac9e166998eb83178cc11a0e22ca55",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "CF Montréal",
-      "away_team": "Vancouver Whitecaps",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "CF Montreal",
-                  "price": 4.43
-                },
-                {
-                  "name": "Vancouver Whitecaps",
-                  "price": 1.654
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.41
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.826,
-                  "point": 3.25
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 3.25
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "CF Montreal",
-                  "price": 2.04,
-                  "point": 0.75
-                },
-                {
-                  "name": "Vancouver Whitecaps",
-                  "price": 1.813,
-                  "point": -0.75
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:43:23Z",
-              "outcomes": [
-                {
-                  "name": "CF Montréal",
-                  "price": 4.9
-                },
-                {
-                  "name": "Vancouver Whitecaps",
-                  "price": 1.565
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.3
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "85491c10d6cb7662",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "9303fba12712b45fb806ded056765ebf",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "Chicago Fire",
-      "away_team": "Columbus Crew",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Chicago Fire",
-                  "price": 1.98
-                },
-                {
-                  "name": "Columbus Crew",
-                  "price": 3.34
-                },
-                {
-                  "name": "Draw",
-                  "price": 4
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:41:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.901,
-                  "point": 3.25
-                },
-                {
-                  "name": "Under",
-                  "price": 1.917,
-                  "point": 3.25
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:41:44Z",
-              "outcomes": [
-                {
-                  "name": "Chicago Fire",
-                  "price": 1.98,
-                  "point": -0.5
-                },
-                {
-                  "name": "Columbus Crew",
-                  "price": 1.855,
-                  "point": 0.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:43:23Z",
-              "outcomes": [
-                {
-                  "name": "Chicago Fire",
-                  "price": 1.962
-                },
-                {
-                  "name": "Columbus Crew",
-                  "price": 3.3
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.85
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "a2302b41344fb02e",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "b7134b37a61adbf34735556864e4ed11",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "D.C. United",
-      "away_team": "New York City FC",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "D.C. United",
-                  "price": 3.04
-                },
-                {
-                  "name": "New York City",
-                  "price": 2.24
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.806,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 2.03,
-                  "point": 2.75
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "D.C. United",
-                  "price": 1.885,
-                  "point": 0.25
-                },
-                {
-                  "name": "New York City",
-                  "price": 1.952,
-                  "point": -0.25
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:45:12Z",
-              "outcomes": [
-                {
-                  "name": "D.C. United",
-                  "price": 2.95
-                },
-                {
-                  "name": "New York City FC",
-                  "price": 2.23
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "23a68eb470dbb15a",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "7bea9e1784f45728b49dfd94944ed68b",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "FC Cincinnati",
-      "away_team": "Nashville SC",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "FC Cincinnati",
-                  "price": 2.58
-                },
-                {
-                  "name": "Nashville SC",
-                  "price": 2.47
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.85
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:41:44Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.885,
-                  "point": 3.25
-                },
-                {
-                  "name": "Under",
-                  "price": 1.935,
-                  "point": 3.25
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:41:44Z",
-              "outcomes": [
-                {
-                  "name": "FC Cincinnati",
-                  "price": 1.962,
-                  "point": 0
-                },
-                {
-                  "name": "Nashville SC",
-                  "price": 1.877,
-                  "point": 0
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:45:12Z",
-              "outcomes": [
-                {
-                  "name": "FC Cincinnati",
-                  "price": 2.5
-                },
-                {
-                  "name": "Nashville SC",
-                  "price": 2.45
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.8
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "8db91daf8a374ac9",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "7c301ac6a76c8bfbfb6a6b7c0604bde8",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "Inter Miami CF",
-      "away_team": "Charlotte FC",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:45:12Z",
-              "outcomes": [
-                {
-                  "name": "Inter Miami CF",
-                  "price": 1.377
-                },
-                {
-                  "name": "Charlotte FC",
-                  "price": 6.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Inter Miami",
-                  "price": 1.379
-                },
-                {
-                  "name": "Charlotte FC",
-                  "price": 6.39
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.6
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:30Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.917,
-                  "point": 4
-                },
-                {
-                  "name": "Under",
-                  "price": 1.901,
-                  "point": 4
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:30Z",
-              "outcomes": [
-                {
-                  "name": "Inter Miami",
-                  "price": 1.943,
-                  "point": -1.5
-                },
-                {
-                  "name": "Charlotte FC",
-                  "price": 1.885,
-                  "point": 1.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "0e76573789bc4994",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "847b29e14b9e852c5beb408e5b10aa87",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "New York Red Bulls",
-      "away_team": "Atlanta United FC",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:47:23Z",
-              "outcomes": [
-                {
-                  "name": "New York Red Bulls",
-                  "price": 1.917
-                },
-                {
-                  "name": "Atlanta United FC",
-                  "price": 3.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.1
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "New York Red Bulls",
-                  "price": 1.847
-                },
-                {
-                  "name": "Atlanta United",
-                  "price": 3.59
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.25
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.901,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.917,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "New York Red Bulls",
-                  "price": 1.847,
-                  "point": -0.5
-                },
-                {
-                  "name": "Atlanta United",
-                  "price": 1.99,
-                  "point": 0.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "04bab1ea12ec2ef6",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "7870122b8e8333b6a3c88b99b45b797b",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "Orlando City",
-      "away_team": "New England Revolution",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Orlando City",
-                  "price": 1.952
-                },
-                {
-                  "name": "New England Revolution",
-                  "price": 3.22
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.32
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.87,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.952,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Orlando City",
-                  "price": 1.952,
-                  "point": -0.5
-                },
-                {
-                  "name": "New England Revolution",
-                  "price": 1.877,
-                  "point": 0.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T18:16:04Z",
-              "outcomes": [
-                {
-                  "name": "Orlando City",
-                  "price": 1.855
-                },
-                {
-                  "name": "New England Revolution",
-                  "price": 3.4
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.2
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "1b278274e1c1606e",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "1221851d6a7ffb68f1043357a43d8334",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-07T21:00:00Z",
-      "home_team": "Philadelphia Union",
-      "away_team": "Toronto FC",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Philadelphia Union",
-                  "price": 1.441
-                },
-                {
-                  "name": "Toronto FC",
-                  "price": 5.88
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.12
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.962,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.862,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Philadelphia Union",
-                  "price": 1.926,
-                  "point": -1.25
-                },
-                {
-                  "name": "Toronto FC",
-                  "price": 1.909,
-                  "point": 1.25
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T16:44:31Z",
-              "outcomes": [
-                {
-                  "name": "Philadelphia Union",
-                  "price": 1.408
-                },
-                {
-                  "name": "Toronto FC",
-                  "price": 6.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.9
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        }
-      ],
-      "canonical_event_id": "84fad4417cecfea3",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "5f644f00f277274135c073d380e57e96",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "Austin FC",
-      "away_team": "Portland Timbers",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Austin FC",
-                  "price": 4.26
-                },
-                {
-                  "name": "Portland Timbers",
-                  "price": 1.694
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.31
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.99,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.833,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Austin FC",
-                  "price": 1.962,
-                  "point": 0.75
-                },
-                {
-                  "name": "Portland Timbers",
-                  "price": 1.877,
-                  "point": -0.75
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "41816aad3eac8edd",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "a24d4d364c8fc2546642252001513eff",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "FC Dallas",
-      "away_team": "Colorado Rapids",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "FC Dallas",
-                  "price": 2.04
-                },
-                {
-                  "name": "Colorado Rapids",
-                  "price": 3.32
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.82
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:30Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.806,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 2.03,
-                  "point": 2.75
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:30Z",
-              "outcomes": [
-                {
-                  "name": "FC Dallas",
-                  "price": 2.04,
-                  "point": -0.5
-                },
-                {
-                  "name": "Colorado Rapids",
-                  "price": 1.806,
-                  "point": 0.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "62c7db2c8e8ece6f",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "df2ecbc4e2621ec13f89edbcaebe743b",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "Houston Dynamo",
-      "away_team": "St Louis City SC",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Houston Dynamo",
-                  "price": 2.62
-                },
-                {
-                  "name": "St Louis City SC",
-                  "price": 2.58
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.52
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.82,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 2.01,
-                  "point": 2.75
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Houston Dynamo",
-                  "price": 1.935,
-                  "point": 0
-                },
-                {
-                  "name": "St Louis City SC",
-                  "price": 1.901,
-                  "point": 0
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "a39d3fa552650d8a",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "69fc2201486e175af6b2a346854e2da1",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "Minnesota United FC",
-      "away_team": "San Jose Earthquakes",
-      "bookmakers": [
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-05T19:53:07Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T16:44:31Z",
-              "outcomes": [
-                {
-                  "name": "Minnesota United FC",
-                  "price": 1.699
-                },
-                {
-                  "name": "San Jose Earthquakes",
-                  "price": 4.1
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.2
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1793908387558,
-          "stale_seconds": 50.62
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Minnesota United",
-                  "price": 1.714
-                },
-                {
-                  "name": "San Jose Earthquakes",
-                  "price": 4.13
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.32
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.01,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.813,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Minnesota United",
-                  "price": 1.901,
-                  "point": -0.75
-                },
-                {
-                  "name": "San Jose Earthquakes",
-                  "price": 1.935,
-                  "point": 0.75
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "48329e71b08a1d33",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "00718d7f5e8b37c252f833dc5d265dfc",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "Real Salt Lake",
-      "away_team": "Los Angeles Galaxy",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Real Salt Lake",
-                  "price": 1.725
-                },
-                {
-                  "name": "Los Angeles Galaxy",
-                  "price": 4.15
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.24
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.855,
-                  "point": 3.25
-                },
-                {
-                  "name": "Under",
-                  "price": 1.971,
-                  "point": 3.25
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Real Salt Lake",
-                  "price": 1.935,
-                  "point": -0.75
-                },
-                {
-                  "name": "Los Angeles Galaxy",
-                  "price": 1.901,
-                  "point": 0.75
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "8c1a08da9f60b25a",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "6ff048c2ff1e750f3d1d27c79f796aa3",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "San Diego FC",
-      "away_team": "Sporting Kansas City",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "San Diego FC",
-                  "price": 1.461
-                },
-                {
-                  "name": "Sporting Kansas City",
-                  "price": 5.38
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.28
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.99,
-                  "point": 4
-                },
-                {
-                  "name": "Under",
-                  "price": 1.833,
-                  "point": 4
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "San Diego FC",
-                  "price": 1.909,
-                  "point": -1.25
-                },
-                {
-                  "name": "Sporting Kansas City",
-                  "price": 1.926,
-                  "point": 1.25
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "3a34aa6a73652a49",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "5ca4d7e91504e12bc9f69eca65ddf96a",
-      "sport_key": "soccer_usa_mls",
-      "sport_title": "MLS",
-      "commence_time": "2026-11-08T00:00:00Z",
-      "home_team": "Seattle Sounders",
-      "away_team": "Los Angeles FC",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-05T19:49:13Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-05T19:49:13Z",
-              "outcomes": [
-                {
-                  "name": "Seattle Sounders",
-                  "price": 1.926
-                },
-                {
-                  "name": "Los Angeles FC",
-                  "price": 3.62
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.86
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.935,
-                  "point": 3
-                },
-                {
-                  "name": "Under",
-                  "price": 1.885,
-                  "point": 3
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-05T19:33:27Z",
-              "outcomes": [
-                {
-                  "name": "Seattle Sounders",
-                  "price": 1.926,
-                  "point": -0.5
-                },
-                {
-                  "name": "Los Angeles FC",
-                  "price": 1.909,
-                  "point": 0.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1793908153000,
-          "stale_seconds": 285.18
-        }
-      ],
-      "canonical_event_id": "0ab698b7a0245501",
-      "commence_time_reported": true,
-      "sport_name": "MLS",
       "sport_group": "Soccer"
     },
     {
@@ -28737,1015 +27382,6 @@
       "canonical_event_id": "cd839a637449d55e",
       "commence_time_reported": true,
       "sport_name": "Ligue 1",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "73fd712f7c478cd9e7e5d4109483959b",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Atlético Madrid",
-      "away_team": "Viking Stavanger",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Atlético Madrid",
-                  "price": 1.06
-                },
-                {
-                  "name": "Viking Stavanger",
-                  "price": 19
-                },
-                {
-                  "name": "Draw",
-                  "price": 9
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Atlético Madrid",
-                  "price": 1.12
-                },
-                {
-                  "name": "Viking Stavanger",
-                  "price": 16
-                },
-                {
-                  "name": "Draw",
-                  "price": 10
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Atlético Madrid",
-                  "price": 1.11
-                },
-                {
-                  "name": "Viking Stavanger",
-                  "price": 26
-                },
-                {
-                  "name": "Draw",
-                  "price": 11.5
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        }
-      ],
-      "canonical_event_id": "40f4a66cf5bb91e6",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "a94d35e689538a01049f52fccad1fb72",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Club Brugge",
-      "away_team": "Liverpool",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Club Brugge",
-                  "price": 4
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.565
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.35
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Club Brugge",
-                  "price": 4.55
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.629
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.55
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Club Brugge",
-                  "price": 4.5
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.658
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.9
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.8,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 3.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "96999979332f84fe",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "4b46e4bfbcc1e4d1a52035855be440cf",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Inter",
-      "away_team": "VfB Stuttgart",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Inter",
-                  "price": 1.364
-                },
-                {
-                  "name": "VfB Stuttgart",
-                  "price": 5.6
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.9
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Inter",
-                  "price": 1.42
-                },
-                {
-                  "name": "VfB Stuttgart",
-                  "price": 6
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Inter",
-                  "price": 1.435
-                },
-                {
-                  "name": "VfB Stuttgart",
-                  "price": 6.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.6
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.847,
-                  "point": 3.75
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 3.75
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "d4967417e5c27f99",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "db78736c7377d8c4ccdfaaeaf28fee2f",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Lille",
-      "away_team": "Bayern Munich",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Lille",
-                  "price": 5.1
-                },
-                {
-                  "name": "Bayern Munich",
-                  "price": 1.513
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.85
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Lille",
-                  "price": 5.2
-                },
-                {
-                  "name": "Bayern Munich",
-                  "price": 1.641
-                },
-                {
-                  "name": "Draw",
-                  "price": 4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Lille",
-                  "price": 5.8
-                },
-                {
-                  "name": "Bayern Munich",
-                  "price": 1.606
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.3
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.8,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 2.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "681e33e27733d8f5",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "bc9ab5d567d2f5382d102a677f0883dd",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "PSG",
-      "away_team": "Roma",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "PSG",
-                  "price": 1.408
-                },
-                {
-                  "name": "Roma",
-                  "price": 5.4
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "PSG",
-                  "price": 1.51
-                },
-                {
-                  "name": "Roma",
-                  "price": 5.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.7
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "PSG",
-                  "price": 1.488
-                },
-                {
-                  "name": "Roma",
-                  "price": 6.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 5.1
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        }
-      ],
-      "canonical_event_id": "01753beaaef5afd8",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "641e8cfde79221b9fbb5fd1db57b7aa9",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T17:45:00Z",
-      "home_team": "Sabah FK",
-      "away_team": "FC Barcelona",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Sabah FK",
-                  "price": 20
-                },
-                {
-                  "name": "FC Barcelona",
-                  "price": 1.04
-                },
-                {
-                  "name": "Draw",
-                  "price": 10.5
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Sabah FK",
-                  "price": 22
-                },
-                {
-                  "name": "FC Barcelona",
-                  "price": 1.08
-                },
-                {
-                  "name": "Draw",
-                  "price": 12
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Sabah FK",
-                  "price": 30
-                },
-                {
-                  "name": "FC Barcelona",
-                  "price": 1.09
-                },
-                {
-                  "name": "Draw",
-                  "price": 14
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        }
-      ],
-      "canonical_event_id": "2a022a92b2f4df6c",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "4b2b87b111ce624adc1c752862db4ccf",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Shakhtar Donetsk",
-      "away_team": "Fenerbahçe",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Shakhtar Donetsk",
-                  "price": 2.63
-                },
-                {
-                  "name": "Fenerbahçe",
-                  "price": 2.32
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.25
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Shakhtar Donetsk",
-                  "price": 2.82
-                },
-                {
-                  "name": "Fenerbahçe",
-                  "price": 2.45
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Shakhtar Donetsk",
-                  "price": 2.88
-                },
-                {
-                  "name": "Fenerbahçe",
-                  "price": 2.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.6
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.02,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 1.826,
-                  "point": 2.75
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "58951bf59cf5caee",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "d1fc5caf565a51970ecc0bb7fa4b3406",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T17:45:00Z",
-      "home_team": "Slavia Prague",
-      "away_team": "Villarreal",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Slavia Prague",
-                  "price": 2.95
-                },
-                {
-                  "name": "Villarreal",
-                  "price": 2.06
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Slavia Prague",
-                  "price": 3.2
-                },
-                {
-                  "name": "Villarreal",
-                  "price": 2.15
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.65
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Slavia Prague",
-                  "price": 3.25
-                },
-                {
-                  "name": "Villarreal",
-                  "price": 2.23
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.8
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.826,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 2.02,
-                  "point": 2.75
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "2dcb84fdb75e5679",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
-      "sport_group": "Soccer"
-    },
-    {
-      "id": "ebf9091cc1112a6940ae1ed6a76911fc",
-      "sport_key": "soccer_uefa_champs_league",
-      "sport_title": "UEFA Champions League",
-      "commence_time": "2026-11-25T20:00:00Z",
-      "home_team": "Sporting Lisbon",
-      "away_team": "Manchester United",
-      "bookmakers": [
-        {
-          "key": "pmu",
-          "title": "PMU",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Sporting Lisbon",
-                  "price": 2.43
-                },
-                {
-                  "name": "Manchester United",
-                  "price": 2.43
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.45
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "superbet",
-          "title": "Superbet",
-          "last_update": "2026-11-25T08:23:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:23:16Z",
-              "outcomes": [
-                {
-                  "name": "Sporting Lisbon",
-                  "price": 2.6
-                },
-                {
-                  "name": "Manchester United",
-                  "price": 2.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.65
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594997033,
-          "stale_seconds": 18.04
-        },
-        {
-          "key": "unibet",
-          "title": "Unibet",
-          "last_update": "2026-11-25T08:22:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T08:22:31Z",
-              "outcomes": [
-                {
-                  "name": "Sporting Lisbon",
-                  "price": 2.63
-                },
-                {
-                  "name": "Manchester United",
-                  "price": 2.63
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.8
-                }
-              ]
-            }
-          ],
-          "topped_up": true,
-          "last_update_ms": 1795594953335,
-          "stale_seconds": 61.74
-        },
-        {
-          "key": "bet365",
-          "title": "bet365",
-          "last_update": "2026-11-25T08:20:53Z",
-          "markets": [
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T08:20:52Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.05,
-                  "point": 3.25
-                },
-                {
-                  "name": "Under",
-                  "price": 1.8,
-                  "point": 3.25
-                }
-              ]
-            }
-          ],
-          "last_update_ms": 1795594853497,
-          "stale_seconds": 161.58
-        }
-      ],
-      "canonical_event_id": "3dfcbd5f068e25c4",
-      "commence_time_reported": true,
-      "sport_name": "UEFA Champions League",
       "sport_group": "Soccer"
     },
     {
@@ -57926,6 +55562,1770 @@
       "canonical_event_id": "8a28eeb6bcd6d47e",
       "commence_time_reported": true,
       "sport_name": "Championship",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "5e0344f062511160dd46152f04fdccec",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "AEK Athens",
+      "away_team": "Roma",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "AEK Athens",
+                  "price": 3.75
+                },
+                {
+                  "name": "Roma",
+                  "price": 1.699
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "AEK Athens",
+                  "price": 3.85
+                },
+                {
+                  "name": "Roma",
+                  "price": 1.709
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "AEK Athens",
+                  "price": 4.1
+                },
+                {
+                  "name": "Roma",
+                  "price": 1.806
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "0d936c28f72ede6d",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "4532e072520b9ad299f50fd1bf44357c",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Borussia Dortmund",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Aston Villa",
+                  "price": 1.877
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Aston Villa",
+                  "price": 1.952
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Aston Villa",
+                  "price": 2
+                },
+                {
+                  "name": "Borussia Dortmund",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "450f7857b0a7a584",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "ea19f20d5bfd868bab69427b07c845ee",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T17:45:00Z",
+      "home_team": "Bodø/Glimt",
+      "away_team": "Atlético Madrid",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Bodø/Glimt",
+                  "price": 3.7
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.699
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.85
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Bodø/Glimt",
+                  "price": 3.8
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.73
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.9
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Bodø/Glimt",
+                  "price": 4.1
+                },
+                {
+                  "name": "Atlético Madrid",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.3
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "19b11e4f8899102e",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "5711e702a6eed5980a150bde2b656581",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "FC Porto",
+      "away_team": "Slavia Prague",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "FC Porto",
+                  "price": 1.5
+                },
+                {
+                  "name": "Slavia Prague",
+                  "price": 4.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.1
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "FC Porto",
+                  "price": 1.51
+                },
+                {
+                  "name": "Slavia Prague",
+                  "price": 4.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.25
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "FC Porto",
+                  "price": 1.571
+                },
+                {
+                  "name": "Slavia Prague",
+                  "price": 5.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "e7443329863bd3b6",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "832a541410ce5903a253c47b815378fd",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T17:45:00Z",
+      "home_team": "Galatasaray",
+      "away_team": "Feyenoord",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Galatasaray",
+                  "price": 1.606
+                },
+                {
+                  "name": "Feyenoord",
+                  "price": 4.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Galatasaray",
+                  "price": 1.699
+                },
+                {
+                  "name": "Feyenoord",
+                  "price": 4
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Galatasaray",
+                  "price": 1.709
+                },
+                {
+                  "name": "Feyenoord",
+                  "price": 4.5
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "f28ed28de8043973",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "dc98525c049e664772c0b7606efa03f4",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "Inter",
+      "away_team": "Liverpool",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Inter",
+                  "price": 2.23
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.65
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Inter",
+                  "price": 2.25
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Inter",
+                  "price": 2.38
+                },
+                {
+                  "name": "Liverpool",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "add6eadd358323d5",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "6de5367e6896bace3c8a3cc2136bbdba",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "Lille",
+      "away_team": "Slovan Bratislava",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Lille",
+                  "price": 1.1
+                },
+                {
+                  "name": "Slovan Bratislava",
+                  "price": 15
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.5
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Lille",
+                  "price": 1.11
+                },
+                {
+                  "name": "Slovan Bratislava",
+                  "price": 13
+                },
+                {
+                  "name": "Draw",
+                  "price": 7.6
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Lille",
+                  "price": 1.149
+                },
+                {
+                  "name": "Slovan Bratislava",
+                  "price": 20
+                },
+                {
+                  "name": "Draw",
+                  "price": 9
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "1c0703e22c100bc1",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "08127f2e9cef39c12fb1b89496f33a53",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "Real Madrid",
+      "away_team": "LASK",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.07
+                },
+                {
+                  "name": "LASK",
+                  "price": 16
+                },
+                {
+                  "name": "Draw",
+                  "price": 9
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.09
+                },
+                {
+                  "name": "LASK",
+                  "price": 13
+                },
+                {
+                  "name": "Draw",
+                  "price": 9.1
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.12
+                },
+                {
+                  "name": "LASK",
+                  "price": 21
+                },
+                {
+                  "name": "Draw",
+                  "price": 11
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "8527028206270470",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "116ada8c76bf468a98b142a2bf232888",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-19T20:00:00Z",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Club Brugge",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 1.787
+                },
+                {
+                  "name": "Club Brugge",
+                  "price": 3.3
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 1.901
+                },
+                {
+                  "name": "Club Brugge",
+                  "price": 3.2
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "VfB Stuttgart",
+                  "price": 1.893
+                },
+                {
+                  "name": "Club Brugge",
+                  "price": 3.6
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "878fdd40c5f79e8f",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "9014ed84d5b8974e6fcf02c67c6ca8c7",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Como",
+      "away_team": "PSG",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 3.05
+                },
+                {
+                  "name": "PSG",
+                  "price": 1.971
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 3
+                },
+                {
+                  "name": "PSG",
+                  "price": 2.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Como",
+                  "price": 3.3
+                },
+                {
+                  "name": "PSG",
+                  "price": 2.12
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "790d7ae84dceda43",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "86ea86899176d180f528d0f4d4df7bdd",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T17:45:00Z",
+      "home_team": "Fenerbahçe",
+      "away_team": "Villarreal",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Fenerbahçe",
+                  "price": 2.25
+                },
+                {
+                  "name": "Villarreal",
+                  "price": 2.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Fenerbahçe",
+                  "price": 2.25
+                },
+                {
+                  "name": "Villarreal",
+                  "price": 2.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.35
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Fenerbahçe",
+                  "price": 2.43
+                },
+                {
+                  "name": "Villarreal",
+                  "price": 2.9
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "ec5a358e6507d90f",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a689c1301ce5acca96b2469c6676fc76",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Lens",
+      "away_team": "Manchester City",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Lens",
+                  "price": 5.8
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.364
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.7
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Lens",
+                  "price": 6
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Lens",
+                  "price": 6.75
+                },
+                {
+                  "name": "Manchester City",
+                  "price": 1.435
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.3
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "088ee2c99317f4b2",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "708189278b22b57713bd1f50b266e1e6",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Manchester United",
+      "away_team": "Bayern Munich",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Manchester United",
+                  "price": 3.05
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.917
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Manchester United",
+                  "price": 3.05
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 1.971
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.8
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Manchester United",
+                  "price": 3.3
+                },
+                {
+                  "name": "Bayern Munich",
+                  "price": 2.04
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.2
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "c0d2a8908995d13c",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "5340c36ab94574f90a17caff3eb5a4c9",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "RB Leipzig",
+      "away_team": "Shakhtar Donetsk",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.444
+                },
+                {
+                  "name": "Shakhtar Donetsk",
+                  "price": 5.1
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.429
+                },
+                {
+                  "name": "Shakhtar Donetsk",
+                  "price": 5.35
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.6
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "RB Leipzig",
+                  "price": 1.526
+                },
+                {
+                  "name": "Shakhtar Donetsk",
+                  "price": 5.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.9
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "bea3f41b99e737f7",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "27b302a131dc69107f729608db1ba0f0",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Real Betis",
+      "away_team": "Arsenal",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Real Betis",
+                  "price": 3.9
+                },
+                {
+                  "name": "Arsenal",
+                  "price": 1.709
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Real Betis",
+                  "price": 4
+                },
+                {
+                  "name": "Arsenal",
+                  "price": 1.769
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Real Betis",
+                  "price": 4.35
+                },
+                {
+                  "name": "Arsenal",
+                  "price": 1.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.95
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "f776355f4b0b40cb",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "718339d0a03e50e6ad4d92e10d6b6d72",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T17:45:00Z",
+      "home_team": "Sabah FK",
+      "away_team": "Napoli",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Sabah FK",
+                  "price": 6.5
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.339
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.8
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Sabah FK",
+                  "price": 6.2
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.34
+                },
+                {
+                  "name": "Draw",
+                  "price": 5
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Sabah FK",
+                  "price": 7.5
+                },
+                {
+                  "name": "Napoli",
+                  "price": 1.408
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.4
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "6f04a1865cfe2839",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "1530663fb4aaa78439ee1797ecdcb7fb",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Sporting Lisbon",
+      "away_team": "FC Barcelona",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Sporting Lisbon",
+                  "price": 4.75
+                },
+                {
+                  "name": "FC Barcelona",
+                  "price": 1.455
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.5
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Sporting Lisbon",
+                  "price": 4.6
+                },
+                {
+                  "name": "FC Barcelona",
+                  "price": 1.51
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.45
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Sporting Lisbon",
+                  "price": 5.4
+                },
+                {
+                  "name": "FC Barcelona",
+                  "price": 1.549
+                },
+                {
+                  "name": "Draw",
+                  "price": 5
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "61279fe45b91c2ff",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "77cd33da93e6e5f753861d6014a6ab80",
+      "sport_key": "soccer_uefa_champs_league",
+      "sport_title": "UEFA Champions League",
+      "commence_time": "2027-01-20T20:00:00Z",
+      "home_team": "Viking Stavanger",
+      "away_team": "PSV Eindhoven",
+      "bookmakers": [
+        {
+          "key": "pmu",
+          "title": "PMU",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:47Z",
+              "outcomes": [
+                {
+                  "name": "Viking Stavanger",
+                  "price": 2.8
+                },
+                {
+                  "name": "PSV Eindhoven",
+                  "price": 1.952
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 87
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        },
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-01T06:43:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:42:10Z",
+              "outcomes": [
+                {
+                  "name": "Viking Stavanger",
+                  "price": 3
+                },
+                {
+                  "name": "PSV Eindhoven",
+                  "price": 1.952
+                },
+                {
+                  "name": "Draw",
+                  "price": 4
+                }
+              ],
+              "age_seconds": 64
+            }
+          ],
+          "last_update_ms": 1798785791689,
+          "stale_seconds": 2.34
+        },
+        {
+          "key": "unibet",
+          "title": "Unibet",
+          "last_update": "2027-01-01T06:41:49Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-01T06:41:48Z",
+              "outcomes": [
+                {
+                  "name": "Viking Stavanger",
+                  "price": 3.05
+                },
+                {
+                  "name": "PSV Eindhoven",
+                  "price": 2.08
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.4
+                }
+              ],
+              "age_seconds": 86
+            }
+          ],
+          "last_update_ms": 1798785709819,
+          "stale_seconds": 84.21
+        }
+      ],
+      "canonical_event_id": "2dfcb0d65450a7d4",
+      "commence_time_reported": true,
+      "sport_name": "UEFA Champions League",
       "sport_group": "Soccer"
     }
   ],
