@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T19:46:02.479Z",
+  "generated_at": "2027-01-02T05:58:44.885Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 255,
+    "active_sports": 259,
     "updated_this_run": [
-      "soccer_chile_campeonato",
-      "soccer_china_superleague"
+      "cricket_ipl",
+      "cricket_test_match"
     ],
     "region": "eu",
     "markets": [
@@ -656,6 +656,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_bahrain_2nd_division",
+      "name": "Bahrain 2nd Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
       "group": "Soccer"
@@ -826,11 +831,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_england_southern_league_division_one_central",
-      "name": "England Southern League Division One Central",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_england_southern_south_league",
       "name": "England Southern South League",
       "group": "Soccer"
@@ -936,6 +936,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_israel_state_cup_u19",
+      "name": "Israel State Cup U19",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_jamaica_premier_league",
       "name": "Jamaica Premier League",
       "group": "Soccer"
@@ -958,6 +963,11 @@
     {
       "key": "soccer_jordan_shield_cup_u21",
       "name": "Jordan Shield Cup U21",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_jordan_women_league",
+      "name": "Jordan Women League",
       "group": "Soccer"
     },
     {
@@ -1001,6 +1011,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_morocco_botola_2",
+      "name": "Morocco Botola 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_morocco_botola_pro",
       "name": "Morocco Botola Pro",
       "group": "Soccer"
@@ -1028,11 +1043,6 @@
     {
       "key": "soccer_northern_ireland_championship",
       "name": "Northern Ireland Championship",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_northern_ireland_intermediate_league_1st_division",
-      "name": "Northern Ireland Intermediate League 1st Division",
       "group": "Soccer"
     },
     {
@@ -1101,6 +1111,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_scotland_highland_league",
+      "name": "Scotland Highland League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_scotland_league_one",
       "name": "Scotland League One",
       "group": "Soccer"
@@ -1111,8 +1126,18 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_scotland_lowland_league",
+      "name": "Scotland Lowland League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_segunda",
       "name": "Segunda",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_serie_b",
+      "name": "Serie B",
       "group": "Soccer"
     },
     {
@@ -1158,11 +1183,6 @@
     {
       "key": "soccer_thailand_premier_league",
       "name": "Thailand Premier League",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_trinidad_tobago_pro_league",
-      "name": "Trinidad Tobago Pro League",
       "group": "Soccer"
     },
     {
