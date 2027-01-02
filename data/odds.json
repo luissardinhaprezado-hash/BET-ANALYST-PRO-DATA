@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T05:58:44.885Z",
+  "generated_at": "2027-01-02T13:33:21.699Z",
   "source": "ParlayAPI",
   "coverage": {
-    "active_sports": 259,
+    "active_sports": 265,
     "updated_this_run": [
-      "cricket_ipl",
-      "cricket_test_match"
+      "soccer_cyprus_division_1",
+      "soccer_cyprus_division_2"
     ],
     "region": "eu",
     "markets": [
@@ -631,11 +631,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_algeria_2nd_division",
-      "name": "Algeria 2nd Division",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_algeria_championnat_national_feminin",
       "name": "Algeria Championnat National Feminin",
       "group": "Soccer"
@@ -663,6 +658,16 @@
     {
       "key": "soccer_bangladesh_premier_league",
       "name": "Bangladesh Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_campeonato_cearense",
+      "name": "Brazil Campeonato Cearense",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_brazil_campeonato_mineiro",
+      "name": "Brazil Campeonato Mineiro",
       "group": "Soccer"
     },
     {
@@ -701,11 +706,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_cambodia_cup",
-      "name": "Cambodia Cup",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_cambodia_premier_league",
       "name": "Cambodia Premier League",
       "group": "Soccer"
@@ -741,6 +741,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_cyprus_division_2",
+      "name": "Cyprus Division 2",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_dfb_pokal",
       "name": "DFB Pokal",
       "group": "Soccer"
@@ -768,6 +773,11 @@
     {
       "key": "soccer_england_efl_cup",
       "name": "England EFL Cup",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_england_efl_trophy",
+      "name": "England EFL Trophy",
       "group": "Soccer"
     },
     {
@@ -876,11 +886,6 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_hong_kong_premier_league_u22",
-      "name": "Hong Kong Premier League U22",
-      "group": "Soccer"
-    },
-    {
       "key": "soccer_india_delhi_senior_division",
       "name": "India Delhi Senior Division",
       "group": "Soccer"
@@ -911,13 +916,13 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_iraq_league_u21",
-      "name": "Iraq League U21",
+      "key": "soccer_israel_liga_al",
+      "name": "Israel Liga Al",
       "group": "Soccer"
     },
     {
-      "key": "soccer_israel_liga_al",
-      "name": "Israel Liga Al",
+      "key": "soccer_israel_liga_alef_north_south",
+      "name": "Israel Liga Alef North South",
       "group": "Soccer"
     },
     {
@@ -938,6 +943,11 @@
     {
       "key": "soccer_israel_state_cup_u19",
       "name": "Israel State Cup U19",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_ivory_coast_ligue_1",
+      "name": "Ivory Coast Ligue 1",
       "group": "Soccer"
     },
     {
@@ -1006,6 +1016,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_mali_premier_division",
+      "name": "Mali Premier Division",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_mauritania_premier_league",
       "name": "Mauritania Premier League",
       "group": "Soccer"
@@ -1043,6 +1058,11 @@
     {
       "key": "soccer_northern_ireland_championship",
       "name": "Northern Ireland Championship",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_oman_1st_division",
+      "name": "Oman 1st Division",
       "group": "Soccer"
     },
     {
@@ -1136,6 +1156,11 @@
       "group": "Soccer"
     },
     {
+      "key": "soccer_senegal_premier_league",
+      "name": "Senegal Premier League",
+      "group": "Soccer"
+    },
+    {
       "key": "soccer_serie_b",
       "name": "Serie B",
       "group": "Soccer"
@@ -1148,6 +1173,11 @@
     {
       "key": "soccer_sierra_leone_premier_league",
       "name": "Sierra Leone Premier League",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_south_africa_abc_motsepe_league",
+      "name": "South Africa Abc Motsepe League",
       "group": "Soccer"
     },
     {
@@ -1176,13 +1206,18 @@
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_league_cup",
-      "name": "Thailand League Cup",
+      "key": "soccer_thailand_premier_league",
+      "name": "Thailand Premier League",
       "group": "Soccer"
     },
     {
-      "key": "soccer_thailand_premier_league",
-      "name": "Thailand Premier League",
+      "key": "soccer_togo_championnat_national_de_premiere_division",
+      "name": "Togo Championnat National de Premiere Division",
+      "group": "Soccer"
+    },
+    {
+      "key": "soccer_trinidad_tobago_pro_league",
+      "name": "Trinidad Tobago Pro League",
       "group": "Soccer"
     },
     {
@@ -1193,11 +1228,6 @@
     {
       "key": "soccer_turkey_super_cup",
       "name": "Turkey Super Cup",
-      "group": "Soccer"
-    },
-    {
-      "key": "soccer_turkey_u19_league",
-      "name": "Turkey U19 League",
       "group": "Soccer"
     },
     {
@@ -57371,6 +57401,300 @@
       "canonical_event_id": "2dfcb0d65450a7d4",
       "commence_time_reported": true,
       "sport_name": "UEFA Champions League",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "21c940cd44a4fd24b55f654ddc2c46e3",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-02T15:00:00Z",
+      "home_team": "APOEL Nicosia",
+      "away_team": "Anorthosis Famagusta",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "APOEL Nicosia",
+                  "price": 1.42
+                },
+                {
+                  "name": "Anorthosis Famagusta",
+                  "price": 6.4
+                },
+                {
+                  "name": "Draw",
+                  "price": 4.35
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "d5dcb3cabdff31de",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "43b013593d7fdd8ee7dc6aea4308e172",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-02T17:00:00Z",
+      "home_team": "Nea Salamina Famagusta",
+      "away_team": "AEL Limassol",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "Nea Salamina Famagusta",
+                  "price": 3
+                },
+                {
+                  "name": "AEL Limassol",
+                  "price": 2.27
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "4615890bc5fe4301",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "01f15257772a1bcb903c15db448e4f9c",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-02T16:00:00Z",
+      "home_team": "Pafos",
+      "away_team": "AEK Larnaca",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "Pafos",
+                  "price": 2.2
+                },
+                {
+                  "name": "AEK Larnaca",
+                  "price": 3.15
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.25
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "c6af0eb537f64342",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "a99fe10f8def6cbb8aba765f71fb0851",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-03T17:00:00Z",
+      "home_team": "Apollon Limassol",
+      "away_team": "Omonia Nicosia",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "Apollon Limassol",
+                  "price": 3.7
+                },
+                {
+                  "name": "Omonia Nicosia",
+                  "price": 1.877
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "12af1cdbfaa22003",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "0f12a1628f7cb848e88ecea3d44a941c",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-03T13:00:00Z",
+      "home_team": "Omonia Aradippou",
+      "away_team": "Karmiotissa",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "Omonia Aradippou",
+                  "price": 1.901
+                },
+                {
+                  "name": "Karmiotissa",
+                  "price": 3.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.45
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "46539a5f0baf6ea3",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "dc74dbf0b7a135bb86b3d234101e3702",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-03T15:00:00Z",
+      "home_team": "PAC Omonia 29M",
+      "away_team": "Olympiakos Nicosia",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "PAC Omonia 29M",
+                  "price": 3.45
+                },
+                {
+                  "name": "Olympiakos Nicosia",
+                  "price": 1.971
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "bea83878b1a799b0",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
+      "sport_group": "Soccer"
+    },
+    {
+      "id": "939af2ffc8ff1c6f53fe0569eb4022c7",
+      "sport_key": "soccer_cyprus_division_1",
+      "sport_title": "soccer_cyprus_division_1",
+      "commence_time": "2027-01-04T17:00:00Z",
+      "home_team": "Aris Limassol",
+      "away_team": "Krasava Ypsonas",
+      "bookmakers": [
+        {
+          "key": "superbet",
+          "title": "Superbet",
+          "last_update": "2027-01-02T13:32:59Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T13:31:55Z",
+              "outcomes": [
+                {
+                  "name": "Aris Limassol",
+                  "price": 1.24
+                },
+                {
+                  "name": "Krasava Ypsonas",
+                  "price": 8.7
+                },
+                {
+                  "name": "Draw",
+                  "price": 5.85
+                }
+              ],
+              "age_seconds": 85.7
+            }
+          ],
+          "last_update_ms": 1798896779163,
+          "stale_seconds": 21.54
+        }
+      ],
+      "canonical_event_id": "e24bdd0d0c201828",
+      "commence_time_reported": true,
+      "sport_name": "Cyprus Division 1",
       "sport_group": "Soccer"
     }
   ],
